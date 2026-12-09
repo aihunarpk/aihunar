@@ -1,0 +1,604 @@
+export interface ModuleItem {
+  code: string;
+  title: string;
+  lessons: string[];
+}
+
+export interface OutcomeItem {
+  emoji: string;
+  title: string;
+  priceRange: string;
+  description: string;
+}
+
+export interface IncomeCard {
+  iconName: "camera" | "mic" | "trending" | "crown";
+  title: string;
+  range: string;
+  description: string;
+}
+
+export interface RoadmapStep {
+  tag: string;
+  stepNumber: string;
+  title: string;
+  description: string;
+}
+
+export interface TestimonialItem {
+  name: string;
+  city: string;
+  role: string;
+  quote: string;
+  earnings: string;
+}
+
+export interface CommunityReview {
+  id: string;
+  author: string;
+  handle: string;
+  title: string;
+  note: string;
+  tag: string;
+  dateLabel: string;
+  highlightMetric?: string;
+}
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export const MODULES: ModuleItem[] = [
+  {
+    code: "Module 01",
+    title: "Welcome to the Future",
+    lessons: [
+      "Course Roadmap: What you'll learn, how you'll practice, and when you'll ship",
+      "Tools Setup: The exact lightweight AI creative stack you need",
+    ],
+  },
+  {
+    code: "Module 02",
+    title: "Understanding How Modern AI Works",
+    lessons: [
+      "How LLMs think and reason — practical mental models without jargon",
+      "ChatGPT vs Claude vs Gemini: When to use each model for creative scripts",
+      "Building reusable Custom GPTs, Skills, and Studio Projects",
+    ],
+  },
+  {
+    code: "Module 03",
+    title: "Prompt Engineering — Where the Real Leverage Lives",
+    lessons: [
+      "Structured prompting frameworks for predictable creative output",
+      "Writing visual prompts: Lighting, camera lens, skin texture, mood & framing",
+      "Why custom prompt systems beat generic templates",
+      "Voice-to-Prompt workflow: Turning raw ideas into production prompts",
+    ],
+  },
+  {
+    code: "Module 04",
+    title: "AI Image Generation — Photorealistic Production",
+    lessons: [
+      "Top image models of 2026 — free & low-cost workflows compared",
+      "Ultra-realistic AI portraits: Skin texture, pores & natural lighting secrets",
+      "AI Product Photography: Skincare, perfume, apparel — studio shoots from home",
+      "Character Consistency: Keeping the exact same face across every scene",
+    ],
+  },
+  {
+    code: "Module 05",
+    title: "AI Voice & Audio — Studio Sound Without a Mic",
+    lessons: [
+      "Generating natural-sounding commercial voiceovers with ElevenLabs",
+      "Voice cloning & pacing control for hooks and storytelling",
+      "Multi-language voice pipelines: English, Urdu, Roman Urdu & Arabic",
+      "Layering music beds, SFX, and clean mastering for ad retention",
+    ],
+  },
+  {
+    code: "Module 06",
+    title: "AI Video Generation — Lights, Camera, Zero Crew",
+    lessons: [
+      "Kling, Runway, Seedance & Veo — matching each model to the right shot",
+      "Text-to-Video camera choreography: Push-ins, tracking shots, slow motion",
+      "Image-to-Video animation: Bringing your product and model shots to life",
+      "Talking Avatars & Lip-Sync: Full UGC ad pipeline from script to final render",
+      "Bonus workflow: Building mini AI creative tools with Google Flows",
+    ],
+  },
+  {
+    code: "Module 07",
+    title: "Editing & Final Ad Assembly — Raw Clips to High-Converting Ads",
+    lessons: [
+      "CapCut & Premiere retention editing: Pacing, jump cuts & kinetic captions",
+      "Assembling product + avatar + voice + motion into one cohesive commercial",
+      "The Viral Reel Formula: 3-second hook → proof/story → irresistible CTA",
+      "Full breakdown: Building a paid client ad from brief to final export",
+    ],
+  },
+  {
+    code: "Module 08",
+    title: "AI Influencers & Faceless Content Systems",
+    lessons: [
+      "Designing a consistent AI persona: Face, tone, wardrobe & content pillars",
+      "Faceless channel architecture: Niche selection and batch production",
+      "High-retention viral formats: Cinematic explainers, POVs & micro-stories",
+    ],
+  },
+  {
+    code: "Module 09",
+    title: "Client Acquisition & Monetization — Turn Skill Into Income",
+    lessons: [
+      "5 AI creative income streams ranked by speed to first client",
+      "Cold outreach scripts, portfolio teardowns & DM frameworks that get replies",
+      "Zero-budget local & international brand prospecting strategies",
+      "Case study: Recovering your bootcamp fee with your very first project",
+      "Cost-cutting tool stack strategies & digital product packaging",
+    ],
+  },
+  {
+    code: "Module 10",
+    title: "Reverse-Engineering Viral Videos Shot-by-Shot",
+    lessons: [
+      "Decoding winning ads: Hook structure, pacing rhythm & visual transitions",
+      "Recreating any reference style with AI: Reference → Prompt → Output",
+      "Trend hunting system across TikTok, Instagram Reels & YouTube Shorts",
+    ],
+  },
+];
+
+export const OUTCOMES: OutcomeItem[] = [
+  {
+    emoji: "📸",
+    title: "AI Product Photography",
+    priceRange: "$300–$800",
+    description: "Studio-quality shots for any brand.",
+  },
+  {
+    emoji: "🎬",
+    title: "UGC Talking Ads",
+    priceRange: "$500–$2,000",
+    description: "Avatars that sell on Meta & TikTok.",
+  },
+  {
+    emoji: "🧠",
+    title: "AI Influencer Builds",
+    priceRange: "$2,000–$15,000",
+    description: "Faceless personas with real income.",
+  },
+  {
+    emoji: "🛍️",
+    title: "E-com Creative Sets",
+    priceRange: "$400–$1,200",
+    description: "Full product creative kits per drop.",
+  },
+  {
+    emoji: "💬",
+    title: "Multi-language Ads",
+    priceRange: "$300–$900",
+    description: "Urdu, English, Arabic — one render.",
+  },
+  {
+    emoji: "🎨",
+    title: "Brand Style Systems",
+    priceRange: "$600–$1,500",
+    description: "Consistent AI aesthetic per brand.",
+  },
+  {
+    emoji: "🎙️",
+    title: "AI Voiceover Reels",
+    priceRange: "$200–$600",
+    description: "Hooks + voice + visuals — done.",
+  },
+  {
+    emoji: "📈",
+    title: "Performance Creative",
+    priceRange: "$1,000–$5,000",
+    description: "Iterative test creatives for ad spend.",
+  },
+];
+
+export const INCLUDED_BONUSES: string[] = [
+  "200+ proven AI prompts pack",
+  "Cost-cutting tool stack hack",
+  "Pakistan payment guide (Payoneer, Wise)",
+  "Free Client Acquisition Ebook",
+  "Private WhatsApp support group",
+];
+
+export const INCOME_POTENTIAL: IncomeCard[] = [
+  {
+    iconName: "camera",
+    title: "AI Product Photography",
+    range: "$300 – $800",
+    description:
+      "Studio-grade product shots without a studio. Local + e-commerce clients.",
+  },
+  {
+    iconName: "mic",
+    title: "UGC Talking Ad Videos",
+    range: "$500 – $2,000",
+    description:
+      "Realistic AI avatars reading scripts for brand ads on Meta & TikTok.",
+  },
+  {
+    iconName: "trending",
+    title: "Monthly Brand Retainer",
+    range: "$1,000 – $5,000",
+    description:
+      "Recurring content packages — 8 to 30 assets per brand per month.",
+  },
+  {
+    iconName: "crown",
+    title: "Faceless AI Influencer",
+    range: "$2,000 – $15,000",
+    description:
+      "Build a viral AI persona. Brand deals, affiliate, sponsorships.",
+  },
+];
+
+export const ROADMAP_STEPS: RoadmapStep[] = [
+  {
+    tag: "Day 1–5",
+    stepNumber: "01",
+    title: "Foundations",
+    description: "Master the AI stack — prompts, tools, workflows.",
+  },
+  {
+    tag: "Day 6–10",
+    stepNumber: "02",
+    title: "First Asset",
+    description: "Ship your first paid AI ad. Build your portfolio.",
+  },
+  {
+    tag: "Day 10–13",
+    stepNumber: "03",
+    title: "First Client",
+    description: "Outreach scripts + DMs. Sign your first paying brand.",
+  },
+  {
+    tag: "Day 14",
+    stepNumber: "04",
+    title: "Scale",
+    description: "Retainer + faceless brand. $1K–$5K monthly target.",
+  },
+];
+
+export const TESTIMONIALS: TestimonialItem[] = [
+  {
+    name: "Ahmed Raza",
+    city: "Karachi",
+    role: "Freelancer",
+    quote:
+      "First time a practical skill started paying back immediately. Earned Rs. 45K in my very first month.",
+    earnings: "Rs. 45K",
+  },
+  {
+    name: "Fatima Sheikh",
+    city: "Lahore",
+    role: "Student",
+    quote:
+      "Started the bootcamp and signed a local skincare brand within 3 weeks. Mind blown!",
+    earnings: "Rs. 28K",
+  },
+  {
+    name: "Bilal Ahmed",
+    city: "Islamabad",
+    role: "Business Owner",
+    quote:
+      "Learned it for my own e-commerce store, now I also produce ad sets for clients. Game changer.",
+    earnings: "$1.2K",
+  },
+  {
+    name: "Ayesha Khan",
+    city: "Karachi",
+    role: "Creator",
+    quote:
+      "The faceless influencer module is gold. Hit 80K+ followers in just 2 months of consistent uploads.",
+    earnings: "80K +",
+  },
+  {
+    name: "Hassan Ali",
+    city: "Faisalabad",
+    role: "Beginner",
+    quote:
+      "Started from zero. Everything is explained step-by-step in simple language so you can execute right away.",
+    earnings: "Rs. 35K",
+  },
+  {
+    name: "Maria Tariq",
+    city: "Multan",
+    role: "Freelancer",
+    quote:
+      "Landed a recurring brand retainer locked at $800/month. Easily the best ROI decision this year.",
+    earnings: "$800",
+  },
+  {
+    name: "Usman Javed",
+    city: "Rawalpindi",
+    role: "Student",
+    quote:
+      "Zero fluff, 100% screen-share execution. Every workflow is shown click by click.",
+    earnings: "Rs. 52K",
+  },
+  {
+    name: "Zainab Iqbal",
+    city: "Lahore",
+    role: "Creator",
+    quote:
+      "AI product shots transformed my portfolio page. Brands now reach out to me directly.",
+    earnings: "Rs. 65K",
+  },
+  {
+    name: "Sana Khan",
+    city: "Karachi",
+    role: "Freelancer",
+    quote:
+      "Closed Rs. 28K worth of creative work in my first week applying the outreach scripts.",
+    earnings: "Rs. 28K",
+  },
+  {
+    name: "Talha Mehmood",
+    city: "Peshawar",
+    role: "Business Owner",
+    quote:
+      "Cut my e-commerce brand's video ad production cost by 70% while shipping twice as fast.",
+    earnings: "Saved 70%",
+  },
+  {
+    name: "Rabia Aslam",
+    city: "Sialkot",
+    role: "Beginner",
+    quote:
+      "The community and mentor feedback loop is super supportive. Doubts get cleared fast.",
+    earnings: "Rs. 22K",
+  },
+  {
+    name: "Imran Qureshi",
+    city: "Karachi",
+    role: "Dollar Earner",
+    quote:
+      "Closed a $2K/month international client retainer using the UGC ad pipeline from Module 06.",
+    earnings: "$2K/mo",
+  },
+  {
+    name: "Hira Yousuf",
+    city: "Lahore",
+    role: "Student",
+    quote:
+      "In my final semester and earning more from AI video ads than a typical starter internship.",
+    earnings: "Rs. 38K",
+  },
+  {
+    name: "Saad Anwar",
+    city: "Karachi",
+    role: "Freelancer",
+    quote:
+      "Much better than waiting on crowded freelance marketplaces — direct brand outreach works.",
+    earnings: "$1.5K",
+  },
+  {
+    name: "Nimra Hassan",
+    city: "Islamabad",
+    role: "Creator",
+    quote:
+      "AI avatar ads are still wide open locally. Early movers are capturing huge demand.",
+    earnings: "Rs. 70K",
+  },
+  {
+    name: "Hamza Tariq",
+    city: "Lahore",
+    role: "Beginner",
+    quote:
+      "Most cloud tools run right from a browser or mobile phone — you don't need an expensive rig.",
+    earnings: "Rs. 18K",
+  },
+  {
+    name: "Aisha Noor",
+    city: "Karachi",
+    role: "Dollar Earner",
+    quote:
+      "The Wise & Payoneer international payout setup guide saved me weeks of guesswork.",
+    earnings: "$900",
+  },
+  {
+    name: "Faisal Mehboob",
+    city: "Multan",
+    role: "Business Owner",
+    quote:
+      "I now produce all my store's social video ads in-house and saved 80% of our agency spend.",
+    earnings: "Saved 80%",
+  },
+];
+
+export const COMMUNITY_REVIEWS: CommunityReview[] = [
+  {
+    id: "rev-1",
+    author: "Hafiz Muhammad Ramzan",
+    handle: "@ramzan_ai",
+    title: "From Struggling With Prompts to End-to-End AI Video Ads",
+    note: "Getting consistent results from AI tools used to feel impossible. With the step-by-step character consistency, scripting, and voiceover workflows inside AI Hunar, I just shipped my first full commercial video.",
+    tag: "Student Result",
+    dateLabel: "2 days ago",
+    highlightMetric: "Full Ad Shipped",
+  },
+  {
+    id: "rev-2",
+    author: "Sadiq Rahman",
+    handle: "@sadiq_creates",
+    title: "I Never Thought I'd Learn to Create AI Videos This Fast",
+    note: "Started completely confused. Followed each module in order and practiced alongside the screen recordings. By Module 03 I was already turning client briefs into polished AI video concepts.",
+    tag: "Student Result",
+    dateLabel: "4 days ago",
+    highlightMetric: "Module 03 Win",
+  },
+  {
+    id: "rev-3",
+    author: "Hasaan Ajmal",
+    handle: "@hasaan_studio",
+    title: "Repeat Client Order on the Same Day",
+    note: "Delivered the first AI product ad and the client loved it so much they booked a second video the same afternoon. Skills from the bootcamp convert directly into real client work.",
+    tag: "Client Work",
+    dateLabel: "5 days ago",
+    highlightMetric: "2x Order",
+  },
+  {
+    id: "rev-4",
+    author: "Bushra Bano",
+    handle: "@bushra_digital",
+    title: "First Order From an International Customer",
+    note: "After finishing just 3 modules, I landed my first international client and earned more than double the bootcamp fee on day one.",
+    tag: "Student Result",
+    dateLabel: "1 week ago",
+    highlightMetric: "2x Fee Recovered",
+  },
+  {
+    id: "rev-5",
+    author: "Babar Zafar",
+    handle: "@babar_ai",
+    title: "Clear, Practical & Zero-Fluff Teaching Style",
+    note: "Every module breaks down complex AI tools into simple, repeatable steps anyone can follow without a technical background.",
+    tag: "Course Quality",
+    dateLabel: "1 week ago",
+  },
+  {
+    id: "rev-6",
+    author: "Jaffer Hussain",
+    handle: "@jaffer_media",
+    title: "Best Place to Learn Commercial AI Video Creation",
+    note: "Researched dozens of courses before joining AI Hunar. The depth on character consistency, lip-sync, and client acquisition is unmatched.",
+    tag: "New Student",
+    dateLabel: "2 weeks ago",
+  },
+  {
+    id: "rev-7",
+    author: "Muhammad Bilal",
+    handle: "@bilal_ads",
+    title: "Mentor Support That Actually Cares",
+    note: "Whenever I got stuck on a render or client brief, the community feedback got me unstuck the same day.",
+    tag: "Mentorship",
+    dateLabel: "2 weeks ago",
+  },
+  {
+    id: "rev-8",
+    author: "Amina Siddiqui",
+    handle: "@amina_ugc",
+    title: "First Realistic AI Avatar Ad for a Real Brand",
+    note: "Placed an AI brand ambassador seamlessly into a real retail product showcase — the client couldn't believe it was generated in under an hour.",
+    tag: "Client Work",
+    dateLabel: "3 weeks ago",
+    highlightMetric: "First Paid Ad",
+  },
+];
+
+export const HOME_FAQS: FaqItem[] = [
+  {
+    question: "Do I need a high-end laptop?",
+    answer:
+      "No. Most of the workflow runs on cloud-based AI platforms and works smoothly on mid-range laptops or even mobile devices.",
+  },
+  {
+    question: "I'm a complete beginner — will this work?",
+    answer:
+      "Yes. Module 01 starts from absolute zero with clear step-by-step walkthroughs in simple English and Roman Urdu friendly explanations.",
+  },
+  {
+    question: "What if I don't find the course right for me?",
+    answer:
+      "We offer a 2-Day Refund Policy — if the bootcamp isn't the right fit, request a full refund within 2 days, no questions asked.",
+  },
+  {
+    question: "How much time do I need per day?",
+    answer:
+      "1–2 hours daily is enough to finish in 10 days. Everything is self-paced with lifetime access.",
+  },
+  {
+    question: "What language is the training delivered in?",
+    answer:
+      "Easy-to-follow Roman Urdu + English explanations tailored for Pakistani and global creators.",
+  },
+  {
+    question: "How do I get paid by international clients?",
+    answer:
+      "Module 09 and the bonus pack include a complete setup guide for Wise, Payoneer, and local bank withdrawals.",
+  },
+  {
+    question: "Will I get support after enrollment?",
+    answer:
+      "Yes. You get private community access, weekly Q&A threads, and direct mentor feedback on your ads.",
+  },
+  {
+    question: "When does the next batch start?",
+    answer:
+      "Cohorts are rolling — as soon as your enrollment is verified, you get immediate access to the full LMS.",
+  },
+];
+
+export const ENROLL_FAQS: FaqItem[] = [
+  {
+    question: "How will I receive the course?",
+    answer:
+      "You will receive an invite link to the AI Hunar Learning Management System (LMS) via email, where all 10 modules and bonus packs are hosted.",
+  },
+  {
+    question: "Is this a 2026 updated course?",
+    answer:
+      "Yes, this is the fully updated 2026 edition featuring the latest AI image, voice, and video generation pipelines.",
+  },
+  {
+    question: "Is this a recorded course?",
+    answer:
+      "Yes, all sessions are recorded in HD so you can learn on your own schedule from mobile or PC, anywhere and anytime.",
+  },
+  {
+    question: "How will you update the course?",
+    answer:
+      "AI evolves weekly. Whenever a better model or workflow drops, outdated lessons are replaced automatically in your portal at no extra cost.",
+  },
+  {
+    question: "Who will answer my questions?",
+    answer:
+      "You can post questions and ad drafts inside the private AI Hunar community where senior creators and mentors actively review your work.",
+  },
+  {
+    question: "What is the refund policy?",
+    answer:
+      "2-Day Refund Policy — if you feel the course isn't for you within 48 hours of enrollment, you get a 100% full refund, no questions asked.",
+  },
+];
+
+export const FULL_FAQS: FaqItem[] = [
+  ...ENROLL_FAQS,
+  {
+    question: "What is the fee and how do I pay?",
+    answer:
+      "The current launch fee is PKR 2,900. Head to the Enroll page, enter your details, transfer via EasyPaisa or SadaPay, and upload your payment screenshot for instant verification.",
+  },
+  {
+    question: "How long is the course and how much time do I need daily?",
+    answer:
+      "The curriculum spans 10 modules (~10 hours of focused lessons). Most students complete it in 10 days at 1 hour/day.",
+  },
+  {
+    question: "Do I need prior editing experience or paid tools to start?",
+    answer:
+      "No prior experience is needed, and we specifically cover free & cost-cutting tool stacks so you can start generating ads immediately.",
+  },
+  {
+    question: "How long do I have access?",
+    answer:
+      "You receive lifetime access to all lectures, prompt packs, and future 2026+ curriculum updates.",
+  },
+  {
+    question: "Will I be able to earn from this skill?",
+    answer:
+      "The bootcamp teaches commercial AI video workflows used by agencies and faceless creators. Results depend on consistent practice and outreach.",
+  },
+  {
+    question: "How can I contact support before enrolling?",
+    answer:
+      "You can message us anytime via the WhatsApp button on screen or visit the Contact page.",
+  },
+];

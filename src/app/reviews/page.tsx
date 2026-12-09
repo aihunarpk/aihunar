@@ -1,0 +1,83 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { Footer } from "@/components/Footer";
+import { Navbar } from "@/components/Navbar";
+import { SectionHeading } from "@/components/SectionHeading";
+import { TestimonialsCarousel } from "@/components/TestimonialsCarousel";
+import { COMMUNITY_REVIEWS } from "@/data/bootcamp";
+import { SITE_CONFIG, SLOTS_FILLED_TEXT } from "@/lib/site-config";
+
+export const metadata: Metadata = {
+  title: `Student Reviews — ${SITE_CONFIG.bootcampName}`,
+  description: `Real student reviews from the ${SITE_CONFIG.bootcampName} community — first AI ad orders, learning wins, and mentor support experiences.`,
+};
+
+export default function ReviewsPage() {
+  return (
+    <div className="min-h-screen bg-background text-foreground">
+      <Navbar variant="back" backLabel="Back to Course" />
+
+      <main>
+        <section className="px-4 py-14 sm:px-6 sm:py-20">
+          <div className="mx-auto max-w-5xl">
+            <SectionHeading
+              eyebrow="Student Reviews"
+              title="Real Community Wins & Feedback"
+              subtitle={`Verified highlights from our ${SLOTS_FILLED_TEXT} creator community at ${SITE_CONFIG.brandName}.`}
+            />
+
+            <div className="mt-10 grid gap-5 sm:grid-cols-2">
+              {COMMUNITY_REVIEWS.map((rev) => (
+                <article
+                  key={rev.id}
+                  className="flex flex-col justify-between rounded-2xl border border-border bg-white p-6 shadow-sm transition hover:shadow-md"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <h2 className="font-display text-base font-bold text-foreground sm:text-lg">
+                        {rev.title}
+                      </h2>
+                      <span className="shrink-0 rounded-full bg-secondary px-2.5 py-0.5 text-[11px] font-semibold text-muted-foreground">
+                        {rev.tag}
+                      </span>
+                    </div>
+                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                      {rev.note}
+                    </p>
+                  </div>
+                  <div className="mt-4 flex items-center justify-between border-t border-border pt-3 text-xs text-muted-foreground">
+                    <span className="font-semibold text-foreground">
+                      {rev.author} ({rev.handle})
+                    </span>
+                    {rev.highlightMetric ? (
+                      <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 font-semibold text-emerald-700">
+                        {rev.highlightMetric}
+                      </span>
+                    ) : (
+                      <span>{rev.dateLabel}</span>
+                    )}
+                  </div>
+                </article>
+              ))}
+            </div>
+
+            <div className="mt-10 text-center">
+              <Link
+                href="/enroll"
+                className="gradient-brand inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02]"
+              >
+                Enroll Now - {SITE_CONFIG.pricePkrCode}{" "}
+                <ArrowRight className="h-5 w-5" />
+              </Link>
+            </div>
+          </div>
+        </section>
+
+        <TestimonialsCarousel />
+      </main>
+
+      <Footer />
+    </div>
+  );
+}
