@@ -1,6 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, Flame } from "lucide-react";
-import { BrandLogo } from "@/components/BrandLogo";
 import {
   SITE_CONFIG,
   SLOTS_FILLED_TEXT,
@@ -20,16 +20,15 @@ export function Navbar({
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/85 backdrop-blur-xl">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6 sm:py-3">
-        <Link href="/" className="flex items-center gap-2.5">
-          <BrandLogo className="h-8 w-8 sm:h-9 sm:w-9" />
-          <div className="leading-tight">
-            <div className="font-display text-sm font-bold tracking-tight sm:text-base">
-              {SITE_CONFIG.brandName}
-            </div>
-            <div className="-mt-0.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-primary">
-              AI Bootcamp
-            </div>
-          </div>
+        <Link href="/" className="flex items-center" aria-label={SITE_CONFIG.brandName}>
+          <Image
+            src="/aihunar-logo.png"
+            alt={`${SITE_CONFIG.brandName} logo`}
+            width={563}
+            height={282}
+            priority
+            className="h-10 w-auto rounded-lg shadow-sm sm:h-12"
+          />
         </Link>
 
         {variant === "home" ? (
