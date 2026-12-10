@@ -25,6 +25,7 @@ import { Navbar } from "@/components/Navbar";
 import { SectionHeading } from "@/components/SectionHeading";
 import { TestimonialsCarousel } from "@/components/TestimonialsCarousel";
 import { VideoShowcase } from "@/components/VideoShowcase";
+import { MadeWithAiVideos } from "@/components/MadeWithAiVideos";
 import {
   COMMUNITY_REVIEWS,
   HOME_FAQS,
@@ -292,6 +293,18 @@ export default function HomePage() {
             ))}
           </div>
         </div>
+
+        {/* Made With AI video samples */}
+        <section id="made-with-ai" className="px-4 py-16 sm:px-6 sm:py-20">
+          <div className="mx-auto max-w-6xl">
+            <SectionHeading
+              eyebrow="Made With AI"
+              title="Watch what you will learn to make"
+              subtitle="Every video here was made with AI. Tap any video for sound."
+            />
+            <MadeWithAiVideos />
+          </div>
+        </section>
 
         {/* 4. Launch Offer Card */}
         <section id="enroll" className="px-4 py-16 sm:px-6 sm:py-24">
