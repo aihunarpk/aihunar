@@ -1,3 +1,16 @@
+export interface PaymentMethod {
+  id: string;
+  label: string;
+  /** Second line under the method name, e.g. bank name or "Mobile wallet". */
+  subtitle: string;
+  title: string;
+  number: string;
+  fieldLabel: string;
+  extraLabel?: string;
+  extraNumber?: string;
+  hint: string;
+}
+
 export const SITE_CONFIG = {
   brandName: "AI Hunar",
   bootcampName: "AI Hunar Bootcamp",
@@ -9,18 +22,18 @@ export const SITE_CONFIG = {
   slotsTotal: 7000,
 
   // Pricing
-  pricePkr: 2900,
-  pricePkrFormatted: "Rs. 2,900",
-  pricePkrCode: "PKR 2,900",
+  pricePkr: 2499,
+  pricePkrFormatted: "Rs. 2,499",
+  pricePkrCode: "PKR 2,499",
   originalPricePkrFormatted: "Rs. 7,999",
-  discountLabel: "63% OFF",
+  discountLabel: "69% OFF",
   nextPricePkrFormatted: "PKR 9,000",
   priceUsdFormatted: "$10",
 
   // Support & Community (replace with your live numbers & links)
-  whatsappSupportNumber: "+923000000000",
-  whatsappVerifyPhone: "923000000000",
-  whatsappDisplayPhone: "0300-0000000",
+  whatsappSupportNumber: "923068187063",
+  whatsappVerifyPhone: "923068187063",
+  whatsappDisplayPhone: "0306 8187063",
   supportEmail: "support@aipulse.com",
   mentorName: "AI Hunar Mentors",
 
@@ -28,25 +41,38 @@ export const SITE_CONFIG = {
   heroYoutubeId: "oxlf7CQxPP4",
   trainingYoutubeId: "7fAQ797b3ZM",
 
-  // Manual Payment Accounts (replace with your verified business accounts)
+  // Manual Payment Accounts
   paymentMethods: [
     {
       id: "easypaisa",
       label: "EasyPaisa",
-      number: "0300-0000000",
-      title: "AI Hunar Digital",
-      hint: "EasyPaisa mobile account transfer",
+      subtitle: "Mobile wallet",
+      title: "Haris Khan",
+      number: "0344 6808763",
       fieldLabel: "Account Number",
+      hint: "EasyPaisa mobile wallet transfer",
     },
     {
-      id: "sadapay",
-      label: "SadaPay",
-      number: "PK00SADA0000000000000000",
-      title: "AI Hunar Digital",
-      hint: "SadaPay transfer (IBAN)",
-      fieldLabel: "IBAN",
+      id: "jazzcash",
+      label: "JazzCash",
+      subtitle: "Mobile wallet",
+      title: "Haris Khan",
+      number: "0306 8187063",
+      fieldLabel: "Account Number",
+      hint: "JazzCash mobile wallet transfer",
     },
-  ],
+    {
+      id: "allied-bank",
+      label: "Bank Transfer",
+      subtitle: "Allied Bank Limited (ABL) · Branch code 0865",
+      title: "Haris Khan",
+      number: "PK39 ABPA 0010 0546 7732 0037",
+      fieldLabel: "IBAN",
+      extraLabel: "Account Number",
+      extraNumber: "08650010054677320037",
+      hint: "Bank transfer from any bank app using the IBAN or account number",
+    },
+  ] as readonly PaymentMethod[],
 } as const;
 
 export const SLOTS_REMAINING = SITE_CONFIG.slotsTotal - SITE_CONFIG.slotsFilled;
