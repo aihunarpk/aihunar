@@ -184,7 +184,7 @@ export default function HomePage() {
             </span>
 
             <h1 className="mx-auto mt-3 max-w-4xl text-balance text-center font-display text-[26px] font-bold leading-[1.15] tracking-tight sm:text-3xl md:text-4xl">
-              Become an <span className="text-gradient">AI Video Creator</span>{" "}
+              Become an <span className="text-highlight">AI Video Creator</span>{" "}
               in next 10 Days — Start Earning Online with a High-Demand Skill
             </h1>
 
@@ -276,7 +276,7 @@ export default function HomePage() {
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="font-display text-xl font-bold leading-tight text-foreground sm:text-2xl md:text-3xl">
               A strong community of{" "}
-              <span className="text-gradient">
+              <span className="text-highlight">
                 {SLOTS_FILLED_TEXT} AI Creators
               </span>
             </h2>
@@ -876,7 +876,7 @@ export default function HomePage() {
           <div className="mx-auto max-w-4xl text-center">
             <Zap className="mx-auto h-10 w-10 text-primary" />
             <h2 className="mt-5 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl">
-              Start <span className="text-gradient">today.</span>
+              Start <span className="text-highlight">today.</span>
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-base text-muted-foreground sm:text-lg">
               {SITE_CONFIG.pricePkrFormatted} today. Lifetime access. 2-Day

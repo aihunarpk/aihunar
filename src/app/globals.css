@@ -99,6 +99,17 @@ body {
   background-clip: text;
 }
 
+/* Highlighted words inside a heading: white text on a navy pill, wraps cleanly. */
+.text-highlight {
+  color: #ffffff;
+  background-image: linear-gradient(135deg, #011141, #1a3a8f);
+  padding: 0.05em 0.35em;
+  border-radius: 0.35em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  box-shadow: 0 6px 18px -8px rgba(1, 17, 65, 0.55);
+}
+
 .shadow-glow {
   box-shadow: 0 20px 60px -20px #01114166;
 }
