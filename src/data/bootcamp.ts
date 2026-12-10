@@ -468,7 +468,7 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     author: "Hasaan Ajmal",
     handle: "Community post",
     title: "Repeated Client — Alhamdulillah!",
-    note: "Hasaan Ajmal ka feedback: Client ko pehli video itni pasand aayi ke unhone same day 2nd video ka order de diya — Allah ke karam se repeated client mil gaya. TechPulse bootcamp se seekhe hue skills directly real client work mein convert ho rahe hain.",
+    note: "Hasaan Ajmal ka feedback: Client ko pehli video itni pasand aayi ke unhone same day 2nd video ka order de diya — Allah ke karam se repeated client mil gaya. AI Hunar bootcamp se seekhe hue skills directly real client work mein convert ho rahe hain.",
     tag: "Client Work",
     dateLabel: "",
     highlightMetric: "2x Order",
@@ -515,7 +515,7 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     author: "Allah Bachaya",
     handle: "Community post",
     title: "Excellent Experience So Far",
-    note: "Allah Bachaya ka feedback: pehle do lectures highly informative rahe — AI tools aur techniques clear aur practical tareeqe se samjhe gaye. Engaging teaching approach ne learning genuinely enjoyable bana di — great work TechPulse team!",
+    note: "Allah Bachaya ka feedback: pehle do lectures highly informative rahe — AI tools aur techniques clear aur practical tareeqe se samjhe gaye. Engaging teaching approach ne learning genuinely enjoyable bana di — great work AI Hunar team!",
     tag: "Feedback",
     dateLabel: "",
     screenshot: {

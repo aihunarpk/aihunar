@@ -269,22 +269,12 @@ export default function HomePage() {
               <Image
                 src="/proof/community.webp"
                 alt="Our private community feed with pinned announcements, giveaway winners and student order posts"
-                width={1390}
-                height={1132}
+                width={990}
+                height={1066}
                 sizes="(min-width: 768px) 768px, 100vw"
                 className="h-auto w-full"
               />
             </figure>
-            <div className="mt-3 flex items-center justify-center gap-2 text-xs font-medium text-muted-foreground">
-              Community hosted on
-              <Image
-                src="/proof/skool-logo.png"
-                alt="Skool"
-                width={400}
-                height={133}
-                className="h-4 w-auto"
-              />
-            </div>
 
             <div className="mt-5 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Link
