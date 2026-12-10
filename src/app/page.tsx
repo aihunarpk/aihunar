@@ -136,7 +136,7 @@ export default function HomePage() {
       <main>
         {/* 1. Hero + VSL */}
         <section id="top" className="relative overflow-hidden">
-          <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_30%_0%,rgba(37,99,235,0.12),transparent_55%),radial-gradient(circle_at_80%_30%,rgba(6,182,212,0.10),transparent_55%)]" />
+          <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_30%_0%,rgba(1,17,65,0.10),transparent_55%),radial-gradient(circle_at_80%_30%,rgba(1,17,65,0.06),transparent_55%)]" />
           <div className="absolute inset-0 -z-10 bg-[linear-gradient(rgba(15,23,42,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(15,23,42,0.04)_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]" />
 
           <div className="mx-auto max-w-6xl px-4 pt-6 pb-8 text-center sm:px-6 sm:pt-8 sm:pb-10 md:pt-6 md:pb-10">
@@ -596,7 +596,7 @@ export default function HomePage() {
             </div>
 
             <div className="mt-10 rounded-2xl border border-border bg-navy p-6 text-white sm:p-8">
-              <div className="text-xs font-bold uppercase tracking-wider text-accent">
+              <div className="text-xs font-bold uppercase tracking-wider text-gold">
                 + Bonuses included
               </div>
               <div className="mt-4 grid gap-3 sm:grid-cols-2">
@@ -605,7 +605,7 @@ export default function HomePage() {
                     key={bonus}
                     className="flex items-start gap-2.5 text-sm"
                   >
-                    <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
+                    <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
                     <span>{bonus}</span>
                   </div>
                 ))}
@@ -736,15 +736,15 @@ export default function HomePage() {
         {/* 14. Urgency Navy Band */}
         <section className="bg-navy px-4 py-20 text-white sm:px-6">
           <div className="mx-auto max-w-4xl text-center">
-            <Clock className="mx-auto h-10 w-10 text-accent" />
+            <Clock className="mx-auto h-10 w-10 text-gold" />
             <h2 className="mt-5 font-display text-3xl font-bold leading-tight sm:text-5xl">
               Every day you wait is a day{" "}
-              <span className="text-gradient">someone else</span> takes your
+              <span className="text-gold">someone else</span> takes your
               client.
             </h2>
             <Link
               href="/aivideostraining"
-              className="gradient-brand mt-8 inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.03]"
+              className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-base font-semibold text-navy shadow-lg transition-transform hover:scale-[1.03]"
             >
               Enroll Now <ArrowRight className="h-5 w-5" />
             </Link>
@@ -753,7 +753,7 @@ export default function HomePage() {
 
         {/* 15. Final Light Radial CTA */}
         <section className="relative overflow-hidden px-4 py-24 sm:px-6">
-          <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_50%_50%,rgba(37,99,235,0.15),transparent_60%)]" />
+          <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_50%_50%,rgba(1,17,65,0.10),transparent_60%)]" />
           <div className="mx-auto max-w-4xl text-center">
             <Zap className="mx-auto h-10 w-10 text-primary" />
             <h2 className="mt-5 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl">

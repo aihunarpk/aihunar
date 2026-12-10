@@ -128,7 +128,7 @@ export function LmsDashboardMockup() {
             {SITE_CONFIG.brandName} LMS Portal
           </span>
         </div>
-        <span className="rounded-full bg-white/10 px-2 py-0.5 text-[10px] text-cyan">
+        <span className="rounded-full bg-white/10 px-2 py-0.5 text-[10px] text-white">
           10 Modules Unlocked
         </span>
       </div>

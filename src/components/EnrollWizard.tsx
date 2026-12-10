@@ -59,7 +59,7 @@ export function EnrollWizard() {
           <div className="flex items-center gap-1.5">
             <span className="h-2.5 w-2.5 rounded-full bg-primary/80" />
             <span className="h-2.5 w-2.5 rounded-full bg-gold" />
-            <span className="h-2.5 w-2.5 rounded-full bg-cyan" />
+            <span className="h-2.5 w-2.5 rounded-full bg-navy/40" />
           </div>
           <div className="text-xs font-medium text-foreground/70">
             Enroll · Step {step} of 3
@@ -643,7 +643,7 @@ function StepThreeUpload({
               className="relative w-full max-w-sm overflow-hidden rounded-2xl bg-white shadow-2xl"
               onClick={(e) => e.stopPropagation()}
             >
-              <div className="relative bg-gradient-to-r from-purple-600 to-blue-600 px-5 py-4 pr-14">
+              <div className="relative bg-gradient-to-r from-[#011141] to-[#0d2266] px-5 py-4 pr-14">
                 <h2 className="text-base font-bold leading-snug text-white">
                   Almost Done!
                 </h2>
