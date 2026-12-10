@@ -12,7 +12,9 @@ import {
   Flame,
   GraduationCap,
   Lock,
+  MessageCircle,
   MicVocal,
+  MonitorPlay,
   Rocket,
   Sparkles,
   TrendingUp,
@@ -49,6 +51,27 @@ const INCOME_ICONS = {
   trending: TrendingUp,
   crown: Crown,
 } as const;
+
+const WHAT_YOU_GET = [
+  {
+    icon: MonitorPlay,
+    title: "8 Video Modules",
+    description:
+      "Recorded lessons with every module fully explained. You get the Google Drive link on your email to watch at your own pace.",
+  },
+  {
+    icon: MessageCircle,
+    title: "Lifetime Community Guidance",
+    description:
+      "Join our WhatsApp group for life — ask questions, share your work, get feedback and stay updated as AI tools change.",
+  },
+  {
+    icon: GraduationCap,
+    title: "Personal Learning From the Mentor",
+    description:
+      "Learn directly from the mentor behind AI Hunar, with personal guidance when you get stuck.",
+  },
+];
 
 export default function HomePage() {
   const marqueeItems = [
@@ -303,6 +326,41 @@ export default function HomePage() {
               subtitle="Every video here was made with AI. Tap any video for sound."
             />
             <MadeWithAiVideos />
+          </div>
+        </section>
+
+        {/* What You Get */}
+        <section
+          id="what-you-get"
+          className="bg-secondary/40 px-4 py-16 sm:px-6 sm:py-20"
+        >
+          <div className="mx-auto max-w-6xl">
+            <SectionHeading
+              eyebrow="What You Get"
+              title="More than just videos"
+              subtitle="You don't learn alone. You get the lessons, the community and the mentor."
+            />
+
+            <div className="mt-10 grid gap-4 sm:gap-5 md:grid-cols-3">
+              {WHAT_YOU_GET.map(({ icon: Icon, title, description }) => (
+                <div
+                  key={title}
+                  className="flex gap-4 rounded-2xl border border-border bg-white p-5 shadow-sm transition-all hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg sm:p-6 md:flex-col"
+                >
+                  <div className="gradient-brand flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-white shadow-glow">
+                    <Icon className="h-6 w-6" />
+                  </div>
+                  <div>
+                    <h3 className="font-display text-lg font-bold leading-snug">
+                      {title}
+                    </h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground sm:text-[15px]">
+                      {description}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         </section>
 
