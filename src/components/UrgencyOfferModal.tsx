@@ -122,9 +122,8 @@ export function UrgencyOfferModal() {
 
           <div className="rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 text-center">
             <div className="flex items-baseline justify-center gap-2">
-              <span className="text-lg font-semibold text-green-600">PKR</span>
               <span className="text-3xl font-extrabold text-green-600">
-                2,900
+                {SITE_CONFIG.pricePkrCode}
               </span>
               <span className="text-base text-gray-400 line-through">
                 {SITE_CONFIG.nextPricePkrFormatted}

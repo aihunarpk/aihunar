@@ -29,6 +29,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { TestimonialsCarousel } from "@/components/TestimonialsCarousel";
 import { VideoShowcase } from "@/components/VideoShowcase";
 import { MadeWithAiVideos } from "@/components/MadeWithAiVideos";
+import { EnrollSteps } from "@/components/EnrollSteps";
 import {
   COMMUNITY_REVIEWS,
   HOME_FAQS,
@@ -473,6 +474,14 @@ export default function HomePage() {
               </div>
             </div>
           </div>
+        </section>
+
+        {/* Enroll In 3 Simple Steps */}
+        <section
+          id="how-to-enroll"
+          className="bg-secondary/40 px-4 py-16 sm:px-6 sm:py-20"
+        >
+          <EnrollSteps />
         </section>
 
         {/* 5. Batch Success Highlights */}

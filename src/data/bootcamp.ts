@@ -819,7 +819,7 @@ export const FULL_FAQS: FaqItem[] = [
   {
     question: "What is the fee and how do I pay?",
     answer:
-      "The current launch fee is PKR 2,900. Head to the Enroll page, enter your details, transfer via EasyPaisa or SadaPay, and upload your payment screenshot for instant verification.",
+      "The current launch fee is PKR 2,499. Head to the Enroll page, enter your details, send the fee by EasyPaisa, JazzCash or bank transfer, and upload your payment screenshot for instant verification.",
   },
   {
     question: "How long is the course and how much time do I need daily?",

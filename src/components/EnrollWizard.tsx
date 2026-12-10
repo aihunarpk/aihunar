@@ -335,7 +335,13 @@ function StepTwoPayment({
       </p>
 
       {/* Method Selector Tabs */}
-      <div className="mt-4 flex flex-wrap items-center gap-2">
+      <div
+        className={
+          SITE_CONFIG.paymentMethods.length > 1
+            ? "mt-4 flex flex-wrap items-center gap-2"
+            : "hidden"
+        }
+      >
         {SITE_CONFIG.paymentMethods.map((m) => (
           <button
             key={m.id}
@@ -363,6 +369,9 @@ function StepTwoPayment({
             <div className="font-display text-sm font-semibold text-foreground sm:text-base">
               {method.label}
             </div>
+            <div className="text-xs text-muted-foreground">
+              {method.subtitle}
+            </div>
           </div>
           <span className="inline-flex shrink-0 items-center gap-1 rounded-full border border-emerald-500/40 bg-emerald-500/10 px-2 py-1 text-[10px] font-semibold text-emerald-600">
             <Check className="h-3 w-3" /> Verified
@@ -383,7 +392,18 @@ function StepTwoPayment({
           copyKey="acc"
           copiedKey={copiedKey}
           onCopy={handleCopy}
+          copyValue={method.number.replace(/\s/g, "")}
         />
+
+        {method.extraLabel && method.extraNumber && (
+          <CopyRow
+            label={method.extraLabel}
+            value={method.extraNumber}
+            copyKey="accno"
+            copiedKey={copiedKey}
+            onCopy={handleCopy}
+          />
+        )}
 
         <div className="flex items-center justify-between gap-3 py-3">
           <div>
@@ -506,7 +526,7 @@ function StepThreeUpload({
       } else {
         setShowManualFallback(true);
         setVerifyError(
-          `This screenshot could not be auto-verified. Please upload the original receipt from EasyPaisa or SadaPay.${
+          `This screenshot could not be auto-verified. Please upload the original receipt from EasyPaisa, JazzCash or your bank app.${
             json.reason ? ` (${json.reason})` : ""
           }`
         );
@@ -838,9 +858,11 @@ function CopyRow({
   copyKey,
   copiedKey,
   onCopy,
+  copyValue,
 }: {
   label: string;
   value: string;
+  copyValue?: string;
   copyKey: string;
   copiedKey: string | null;
   onCopy: (key: string, val: string) => void;
@@ -858,7 +880,7 @@ function CopyRow({
       </div>
       <button
         type="button"
-        onClick={() => onCopy(copyKey, value)}
+        onClick={() => onCopy(copyKey, copyValue ?? value)}
         className="inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-full border border-border bg-secondary px-3 py-1.5 text-xs font-medium text-foreground/80 transition-colors hover:bg-background"
       >
         {isCopied ? (
