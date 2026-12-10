@@ -28,7 +28,6 @@ export const SITE_CONFIG = {
   originalPricePkrFormatted: "Rs. 7,999",
   discountLabel: "69% OFF",
   nextPricePkrFormatted: "PKR 9,000",
-  priceUsdFormatted: "$10",
 
   // Support & Community (replace with your live numbers & links)
   whatsappSupportNumber: "923068187063",

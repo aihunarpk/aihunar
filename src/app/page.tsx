@@ -185,12 +185,14 @@ export default function HomePage() {
 
             <h1 className="mx-auto mt-3 max-w-4xl text-balance text-center font-display text-[26px] font-bold leading-[1.15] tracking-tight sm:text-3xl md:text-4xl">
               Become an <span className="text-highlight">AI Video Creator</span>{" "}
-              in next 10 Days — Start Earning Online with a High-Demand Skill
+              in next 10 Days —{" "}
+              <span className="whitespace-nowrap">Phone se AI videos banao.</span>{" "}
+              <span className="whitespace-nowrap">Dollars mein kamao.</span>
             </h1>
 
             <p className="mx-auto mt-2.5 max-w-2xl text-balance text-center text-sm leading-snug text-muted-foreground sm:text-base">
-              Scale your own faceless pages or offer AI video ad services to
-              clients, using proven workflows that deliver real income.
+              Join 6,500+ students already turning AI videos into income from
+              home.
             </p>
 
             <div className="mt-3 flex justify-center">
@@ -240,7 +242,7 @@ export default function HomePage() {
               {[
                 { value: "10", label: "Modules" },
                 { value: "Learn at your own Pace", label: "" },
-                { value: SITE_CONFIG.priceUsdFormatted, label: "Today Only" },
+                { value: SITE_CONFIG.pricePkrCode, label: "Today Only" },
               ].map((stat) => (
                 <div
                   key={stat.value}
