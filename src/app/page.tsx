@@ -32,6 +32,7 @@ import { MadeWithAiVideos } from "@/components/MadeWithAiVideos";
 import { EnrollSteps } from "@/components/EnrollSteps";
 import {
   COMMUNITY_REVIEWS,
+  FULL_FAQS,
   HOME_FAQS,
   INCLUDED_BONUSES,
   INCOME_POTENTIAL,
@@ -57,45 +58,45 @@ const INCOME_ICONS = {
 const WHAT_YOU_GET = [
   {
     icon: MonitorPlay,
-    title: "10 Video Modules",
+    title: "10 Step-by-Step Video Modules",
     description:
-      "Recorded lessons with every module fully explained. You get the Google Drive link on your email to watch at your own pace.",
+      "Every lesson recorded and explained screen by screen. The Google Drive link lands in your email, so you can watch on your phone, at your own speed, as many times as you like.",
   },
   {
     icon: MessageCircle,
-    title: "Lifetime Community Guidance",
+    title: "A WhatsApp Community for Life",
     description:
-      "Join our WhatsApp group for life — ask questions, share your work, get feedback and stay updated as AI tools change.",
+      "Post your questions, share your work and get honest feedback from people on the same journey. Hear first when a new AI tool changes the game. Your seat never expires.",
   },
   {
     icon: GraduationCap,
-    title: "Personal Learning From the Mentor",
+    title: "Direct Guidance From the Mentor",
     description:
-      "Learn directly from the mentor behind AI Hunar, with personal guidance when you get stuck.",
+      "Learn from the mentor who built AI Hunar. When you hit a wall, you get personal guidance, not a copy-paste reply.",
   },
 ];
 
 const LEARNING_ALONE = [
-  "Random YouTube tutorials in the wrong order",
-  "Paying for AI tools without knowing how to use them",
-  "No one to check your work or answer questions",
-  "No clear idea how to find paying clients",
+  "Jumping between random YouTube videos with no clear order",
+  "Paying for AI tools, then not knowing what to do with them",
+  "Nobody to review your work or answer your questions",
+  "Skill aa gayi, par clients kahan se milenge? No plan",
 ];
 
 const WITH_AI_HUNAR = [
-  "10 modules in the right order, from zero to client-ready",
-  "Exact workflows, prompt formulas and templates",
-  "Lifetime WhatsApp community and personal mentor guidance",
-  "A clear path to your first paying client",
+  "10 modules in the exact order you need, from zero to client-ready",
+  "Ready-to-use workflows, prompt formulas and templates",
+  "A lifetime WhatsApp community plus personal mentor guidance",
+  "A step-by-step plan to land your first paying client",
 ];
 
 export default function HomePage() {
   const marqueeItems = [
-    `Intro Price ${SITE_CONFIG.pricePkrFormatted}`,
-    `${SLOTS_FILLED_TEXT} of ${SLOTS_TOTAL_TEXT} Slots Filled`,
-    `${SLOTS_FILLED_TEXT} students enrolled`,
-    "Price increasing soon",
-    "Free hidden methods included",
+    `Launch price ${SITE_CONFIG.pricePkrFormatted}`,
+    `Only ${SLOTS_REMAINING} of ${SLOTS_TOTAL_TEXT} seats left`,
+    `${SLOTS_FILLED_TEXT} creators already inside`,
+    `Price goes up to ${SITE_CONFIG.nextPricePkrFormatted} soon`,
+    "Free bonus: premium AI tools without the monthly bill",
   ];
   const repeatedMarquee = [...marqueeItems, ...marqueeItems, ...marqueeItems];
 
@@ -139,32 +140,32 @@ export default function HomePage() {
     {
       icon: Sparkles,
       title: "Beginner",
-      description: "Zero experience? Start here. Simple step-by-step lessons.",
+      description: "Never touched AI? Perfect. We start from zero, one simple step at a time.",
     },
     {
       icon: Briefcase,
       title: "Freelancer",
-      description: "Add AI to your stack and 3x your rates.",
+      description: "Add AI video to your services and charge premium rates.",
     },
     {
       icon: Users,
       title: "Business Owner",
-      description: "Cut creative costs and ship ads in-house.",
+      description: "Make your own ads in-house and stop overpaying agencies.",
     },
     {
       icon: DollarSign,
       title: "Dollar Earner",
-      description: "International clients with Wise/Payoneer payouts.",
+      description: "Work with international clients and get paid through Wise or Payoneer.",
     },
     {
       icon: GraduationCap,
       title: "Student",
-      description: "Side income while you study. Mobile-friendly.",
+      description: "Earn on the side while you study, right from your phone.",
     },
     {
       icon: Rocket,
       title: "Creator",
-      description: "Build a faceless brand that scales globally.",
+      description: "Build a faceless brand that grows worldwide.",
     },
   ];
 
@@ -197,8 +198,8 @@ export default function HomePage() {
 
             <div className="mt-3 flex justify-center">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-primary/25 bg-primary/5 px-3 py-1 text-[11px] font-semibold text-primary shadow-sm sm:text-xs">
-                <span className="animate-bounce">👇</span> Watch this 3-minute
-                video below
+                <span className="animate-bounce">👇</span> Pehle ye 3-minute
+                video dekhein
               </span>
             </div>
 
@@ -216,21 +217,21 @@ export default function HomePage() {
                 href="/aivideostraining"
                 className="gradient-brand inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-2.5 text-sm font-semibold text-white shadow-glow transition-transform hover:scale-[1.03] sm:w-auto sm:text-base"
               >
-                Enroll Now <ArrowRight className="h-5 w-5" />
+                Start Learning Today <ArrowRight className="h-5 w-5" />
               </Link>
               <a
                 href="#modules"
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-border bg-white px-6 py-2.5 text-sm font-semibold text-foreground transition-colors hover:bg-secondary sm:w-auto sm:text-base"
               >
-                See Modules <ArrowDown className="h-5 w-5" />
+                See What&apos;s Inside <ArrowDown className="h-5 w-5" />
               </a>
             </div>
 
             <div className="mx-auto mt-4 flex max-w-3xl flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-muted-foreground sm:text-sm">
               {[
-                "Money-back guarantee",
+                "2-day full refund",
                 "Lifetime access",
-                "Built for Pakistan",
+                "Made for Pakistan",
               ].map((item) => (
                 <span key={item} className="inline-flex items-center gap-1.5">
                   <CircleCheck className="h-4 w-4 text-primary" /> {item}
@@ -241,7 +242,7 @@ export default function HomePage() {
             <div className="mx-auto mt-4 grid max-w-3xl grid-cols-3 gap-px overflow-hidden rounded-2xl border border-border bg-border sm:mt-5">
               {[
                 { value: "10", label: "Modules" },
-                { value: "Learn at your own Pace", label: "" },
+                { value: "Self-Paced", label: "Phone or Laptop" },
                 { value: SITE_CONFIG.pricePkrCode, label: "Today Only" },
               ].map((stat) => (
                 <div
@@ -262,12 +263,12 @@ export default function HomePage() {
 
             <div className="mx-auto mt-4 flex max-w-3xl flex-wrap items-center justify-center gap-2">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-700">
-                <CircleCheck className="h-3.5 w-3.5" /> All sessions are
-                recorded
+                <CircleCheck className="h-3.5 w-3.5" /> 100% recorded, watch
+                anytime
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-border bg-white px-3 py-1.5 text-xs font-semibold text-foreground">
-                <Users className="h-3.5 w-3.5 text-primary" /> Hosted on{" "}
-                {SITE_CONFIG.brandName} Community
+                <Users className="h-3.5 w-3.5 text-primary" /> Lifetime
+                WhatsApp community
               </span>
             </div>
           </div>
@@ -277,10 +278,11 @@ export default function HomePage() {
         <section className="px-4 pb-6 pt-4 sm:px-6 sm:pb-10">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="font-display text-xl font-bold leading-tight text-foreground sm:text-2xl md:text-3xl">
-              A strong community of{" "}
+              You won&apos;t learn alone.{" "}
               <span className="text-highlight">
-                {SLOTS_FILLED_TEXT} AI Creators
-              </span>
+                {SLOTS_FILLED_TEXT} AI creators
+              </span>{" "}
+              are already inside.
             </h2>
 
             <figure className="mt-6 overflow-hidden rounded-2xl border border-border bg-white shadow-lg ring-1 ring-black/5">
@@ -299,14 +301,14 @@ export default function HomePage() {
                 href="/aivideostraining"
                 className="gradient-brand inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02] sm:w-auto"
               >
-                Enroll Now - {SITE_CONFIG.pricePkrCode}{" "}
+                Join Them – {SITE_CONFIG.pricePkrCode}{" "}
                 <ArrowRight className="h-5 w-5" />
               </Link>
               <a
                 href="#reviews"
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-border bg-white px-6 py-3 text-base font-semibold text-foreground transition-colors hover:bg-secondary sm:w-auto"
               >
-                Read Reviews <ArrowDown className="h-5 w-5" />
+                See Student Results <ArrowDown className="h-5 w-5" />
               </a>
             </div>
           </div>
@@ -329,9 +331,9 @@ export default function HomePage() {
         <section id="made-with-ai" className="px-4 py-16 sm:px-6 sm:py-20">
           <div className="mx-auto max-w-6xl">
             <SectionHeading
-              eyebrow="Made With AI"
-              title="Watch what you will learn to make"
-              subtitle="Every video here was made with AI. Tap any video for sound."
+              eyebrow="100% AI-Made"
+              title="See what you'll be making"
+              subtitle="No camera, no actors, no studio. Every clip below was created with AI. Tap any video to hear it."
             />
             <MadeWithAiVideos />
           </div>
@@ -344,9 +346,9 @@ export default function HomePage() {
         >
           <div className="mx-auto max-w-6xl">
             <SectionHeading
-              eyebrow="What You Get"
-              title="More than just videos"
-              subtitle="You don't learn alone. You get the lessons, the community and the mentor."
+              eyebrow="What's Included"
+              title="Lessons, a community and a mentor"
+              subtitle="Most courses hand you videos and disappear. Here you get the lessons, the people and the guidance to actually finish."
             />
 
             <div className="mt-10 grid gap-4 sm:gap-5 md:grid-cols-3">
@@ -376,14 +378,14 @@ export default function HomePage() {
         <section id="two-ways" className="px-4 py-16 sm:px-6 sm:py-20">
           <div className="mx-auto max-w-5xl">
             <SectionHeading
-              eyebrow="Two Ways To Learn"
-              title="Learn alone, or learn the system"
+              eyebrow="The Difference"
+              title="Figure it out alone, or follow a proven path"
             />
 
             <div className="mt-10 grid gap-4 sm:gap-5 md:grid-cols-2">
               <div className="rounded-2xl border border-border bg-white p-6 sm:p-8">
                 <h3 className="font-display text-lg font-bold text-muted-foreground sm:text-xl">
-                  Learning alone
+                  The hard way
                 </h3>
                 <ul className="mt-5 space-y-4">
                   {LEARNING_ALONE.map((item) => (
@@ -401,7 +403,7 @@ export default function HomePage() {
               <div className="relative overflow-hidden rounded-2xl border border-navy bg-navy p-6 text-white shadow-glow sm:p-8">
                 <div className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-white/10 blur-3xl" />
                 <h3 className="relative font-display text-lg font-bold sm:text-xl">
-                  With {SITE_CONFIG.brandName}
+                  The {SITE_CONFIG.brandName} way
                 </h3>
                 <ul className="relative mt-5 space-y-4">
                   {WITH_AI_HUNAR.map((item) => (
@@ -428,11 +430,11 @@ export default function HomePage() {
 
               <div className="relative">
                 <div className="inline-flex items-center gap-2 rounded-full bg-orange-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-orange-700">
-                  <Flame className="h-3.5 w-3.5" /> Launch offer
+                  <Flame className="h-3.5 w-3.5" /> Launch price
                 </div>
 
                 <div className="mt-5 flex items-end gap-3">
-                  <div className="font-display text-5xl font-extrabold tracking-tight sm:text-6xl">
+                  <div className="whitespace-nowrap font-display text-4xl font-extrabold tracking-tight sm:text-6xl">
                     {SITE_CONFIG.pricePkrFormatted}
                   </div>
                   <div className="pb-2">
@@ -445,13 +447,18 @@ export default function HomePage() {
                   </div>
                 </div>
 
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
+                  The full bootcamp, a lifetime community and mentor guidance.
+                  Pay once, keep it forever.
+                </p>
+
                 <div className="mt-6">
                   <div className="mb-2 flex items-center justify-between text-sm font-medium">
                     <span>
-                      {SLOTS_FILLED_TEXT} of {SLOTS_TOTAL_TEXT} enrolled
+                      {SLOTS_FILLED_TEXT} of {SLOTS_TOTAL_TEXT} seats taken
                     </span>
                     <span className="text-muted-foreground">
-                      {SLOTS_REMAINING} slots left
+                      Only {SLOTS_REMAINING} left
                     </span>
                   </div>
                   <div className="h-3 overflow-hidden rounded-full bg-secondary">
@@ -466,12 +473,13 @@ export default function HomePage() {
                   href="/aivideostraining"
                   className="gradient-brand mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02]"
                 >
-                  Enroll Now <ArrowRight className="h-5 w-5" />
+                  Lock In {SITE_CONFIG.pricePkrCode} Now{" "}
+                  <ArrowRight className="h-5 w-5" />
                 </Link>
 
                 <p className="mt-3 flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
-                  <Lock className="h-3.5 w-3.5" /> Secure · One-time payment ·
-                  Lifetime access
+                  <Lock className="h-3.5 w-3.5" /> One-time payment · No monthly
+                  fees · 2-day full refund
                 </p>
               </div>
             </div>
@@ -490,8 +498,8 @@ export default function HomePage() {
         <section className="px-4 py-12 sm:px-6 sm:py-16">
           <div className="mx-auto max-w-5xl">
             <SectionHeading
-              eyebrow="Success Stories"
-              title="A Glimpse of Our Previous Batch's Success"
+              eyebrow="Proof, Not Promises"
+              title="Real results from our last batch"
             />
 
             <div className="mt-10 grid gap-6 sm:grid-cols-2 sm:gap-8">
@@ -507,8 +515,8 @@ export default function HomePage() {
                   />
                 </div>
                 <figcaption className="mt-4 text-center text-sm leading-relaxed text-muted-foreground">
-                  Student earned $194 just from Extra Bonus from Facebook with
-                  AI Content only.
+                  $194 from Facebook&apos;s Extra Bonus program, earned with
+                  nothing but AI-made content.
                 </figcaption>
               </figure>
 
@@ -524,8 +532,8 @@ export default function HomePage() {
                   />
                 </div>
                 <figcaption className="mt-4 text-center text-sm leading-relaxed text-muted-foreground">
-                  2.8M views on single video — AI Podcast Videos getting huge
-                  virality in an evergreen niche.
+                  2.8 million views on a single AI podcast clip, in a niche
+                  that never goes out of style.
                 </figcaption>
               </figure>
             </div>
@@ -536,8 +544,9 @@ export default function HomePage() {
         <section id="modules" className="bg-secondary/40 px-4 py-20 sm:px-6">
           <div className="mx-auto max-w-4xl">
             <SectionHeading
-              eyebrow="Curriculum"
-              title="10 Modules. Zero fluff."
+              eyebrow="The Curriculum"
+              title="10 modules. Every one practical."
+              subtitle="Tap any module to see exactly what you'll learn."
             />
 
             <div className="mt-10">
@@ -548,13 +557,14 @@ export default function HomePage() {
               <div className="flex flex-col items-start justify-between gap-4 rounded-[14px] bg-white p-6 sm:flex-row sm:items-center">
                 <div>
                   <div className="text-xs font-bold uppercase tracking-wider text-primary">
-                    🎁 Bonus
+                    🎁 Free Bonus
                   </div>
                   <h4 className="mt-1 font-display text-xl font-bold">
-                    Hidden Methods to Access Paid Tools for Free
+                    Use Premium AI Tools Without Paying for Them
                   </h4>
                   <p className="mt-1 text-sm text-muted-foreground">
-                    Secret workflows to unlock premium AI tools — at zero cost.
+                    Little-known methods to work with paid AI tools at zero
+                    cost, so the course fee is your only investment.
                   </p>
                 </div>
                 <div className="text-right">
@@ -574,9 +584,9 @@ export default function HomePage() {
         <section id="reviews" className="bg-secondary/20 px-4 py-20 sm:px-6">
           <div className="mx-auto max-w-5xl">
             <SectionHeading
-              eyebrow="Real Community Feedback"
-              title="What Our Students Are Saying"
-              subtitle={`Real posts from our private ${SITE_CONFIG.brandName} community — ${SLOTS_FILLED_TEXT} AI creators sharing results and experiences.`}
+              eyebrow="Student Reviews"
+              title="Don't take our word for it"
+              subtitle={`Real posts from inside the private ${SITE_CONFIG.brandName} community, where ${SLOTS_FILLED_TEXT} creators share their wins and progress.`}
             />
 
             {featuredReview && (
@@ -669,18 +679,18 @@ export default function HomePage() {
                 href="/aivideostraining"
                 className="gradient-brand inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02]"
               >
-                Enroll Now - {SITE_CONFIG.pricePkrCode}{" "}
+                Start Your Story – {SITE_CONFIG.pricePkrCode}{" "}
                 <ArrowRight className="h-5 w-5" />
               </Link>
               <Link
                 href="/reviews"
                 className="inline-flex items-center gap-2 rounded-full border border-border bg-white px-6 py-4 text-sm font-semibold text-foreground transition-colors hover:bg-secondary"
               >
-                View All Student Reviews
+                Read Every Review
               </Link>
             </div>
             <p className="mt-3 text-center text-xs text-muted-foreground">
-              Mentor Support | {SITE_CONFIG.copyrightYear} Content
+              Mentor support included · Updated for {SITE_CONFIG.copyrightYear}
             </p>
           </div>
         </section>
@@ -692,8 +702,8 @@ export default function HomePage() {
         <section className="px-4 py-20 sm:px-6">
           <div className="mx-auto max-w-6xl">
             <SectionHeading
-              eyebrow="Outcomes"
-              title="By the end of this course, you will be able to:"
+              eyebrow="Skills You'll Walk Away With"
+              title="8 services brands pay for, and you'll know how to make them"
             />
 
             <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -718,7 +728,7 @@ export default function HomePage() {
 
             <div className="mt-10 rounded-2xl border border-border bg-navy p-6 text-white sm:p-8">
               <div className="text-xs font-bold uppercase tracking-wider text-gold">
-                + Bonuses included
+                + Free bonuses with your seat
               </div>
               <div className="mt-4 grid gap-3 sm:grid-cols-2">
                 {INCLUDED_BONUSES.map((bonus) => (
@@ -739,8 +749,8 @@ export default function HomePage() {
         <section className="bg-gradient-to-b from-secondary/40 to-background px-4 py-20 sm:px-6">
           <div className="mx-auto max-w-6xl">
             <SectionHeading
-              eyebrow="Income Potential"
-              title="What students earn in 10 days"
+              eyebrow="Earning Potential"
+              title="What brands pay for these skills"
             />
 
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -767,6 +777,10 @@ export default function HomePage() {
                 );
               })}
             </div>
+            <p className="mt-6 text-center text-xs text-muted-foreground sm:text-sm">
+              Typical market rates per project or per month. Your results
+              depend on your practice and outreach.
+            </p>
           </div>
         </section>
 
@@ -774,8 +788,8 @@ export default function HomePage() {
         <section className="px-4 py-20 sm:px-6">
           <div className="mx-auto max-w-6xl">
             <SectionHeading
-              eyebrow="14-Day Roadmap"
-              title="From zero to first paycheck"
+              eyebrow="Your 14-Day Game Plan"
+              title="Zero se first paid order tak"
             />
 
             <div className="mt-12 grid gap-5 md:grid-cols-4">
@@ -806,8 +820,8 @@ export default function HomePage() {
         <section className="bg-secondary/40 px-4 py-20 sm:px-6">
           <div className="mx-auto max-w-6xl">
             <SectionHeading
-              eyebrow="Who It's For"
-              title="If any of these is you — you're in"
+              eyebrow="Who This Is For"
+              title="Sound like you? Then you belong here."
             />
 
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -837,7 +851,10 @@ export default function HomePage() {
         {/* 13. FAQ */}
         <section className="px-4 py-20 sm:px-6">
           <div className="mx-auto max-w-3xl">
-            <SectionHeading eyebrow="FAQ" title="Everything you need to know" />
+            <SectionHeading
+              eyebrow="Questions? Answered."
+              title="Read this before you join"
+            />
 
             <div className="mt-10">
               <Accordion items={faqAccordionItems} />
@@ -848,7 +865,7 @@ export default function HomePage() {
                 href="/faq"
                 className="text-sm font-semibold text-primary hover:underline"
               >
-                See all 12 frequently asked questions →
+                See all {FULL_FAQS.length} questions →
               </Link>
             </div>
           </div>
@@ -859,15 +876,15 @@ export default function HomePage() {
           <div className="mx-auto max-w-4xl text-center">
             <Clock className="mx-auto h-10 w-10 text-gold" />
             <h2 className="mt-5 font-display text-3xl font-bold leading-tight sm:text-5xl">
-              Every day you wait is a day{" "}
-              <span className="text-gold">someone else</span> takes your
-              client.
+              While you think about it,{" "}
+              <span className="text-gold">someone else</span> is landing
+              your client.
             </h2>
             <Link
               href="/aivideostraining"
               className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-base font-semibold text-navy shadow-lg transition-transform hover:scale-[1.03]"
             >
-              Enroll Now <ArrowRight className="h-5 w-5" />
+              Haan, Mujhe Seekhna Hai <ArrowRight className="h-5 w-5" />
             </Link>
           </div>
         </section>
@@ -878,18 +895,21 @@ export default function HomePage() {
           <div className="mx-auto max-w-4xl text-center">
             <Zap className="mx-auto h-10 w-10 text-primary" />
             <h2 className="mt-5 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl">
-              Start <span className="text-highlight">today.</span>
+              Aaj hi{" "}
+              <span className="text-highlight whitespace-nowrap">
+                shuru karein.
+              </span>
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-base text-muted-foreground sm:text-lg">
-              {SITE_CONFIG.pricePkrFormatted} today. Lifetime access. 2-Day
-              Refund Policy — full refund within 48 hours if the course isn&apos;t
-              for you, no questions asked.
+              One payment of {SITE_CONFIG.pricePkrFormatted}. Lifetime access.
+              And if it&apos;s not for you, ask within 2 days for a full
+              refund. No questions asked.
             </p>
             <Link
               href="/aivideostraining"
               className="gradient-brand mt-8 inline-flex items-center gap-2 rounded-full px-10 py-4 text-lg font-semibold text-white shadow-glow transition-transform hover:scale-[1.03]"
             >
-              Enroll Now <ArrowRight className="h-5 w-5" />
+              Claim My Seat <ArrowRight className="h-5 w-5" />
             </Link>
           </div>
         </section>

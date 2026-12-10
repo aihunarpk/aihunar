@@ -21,19 +21,21 @@ const noSpaces = (v: string) => v.replace(/\s/g, "");
 
 const STEPS = [
   <>
-    Send <strong className="text-foreground">{SITE_CONFIG.pricePkrCode}</strong>{" "}
-    by JazzCash, EasyPaisa or bank transfer (details below).
+    Pay <strong className="text-foreground">{SITE_CONFIG.pricePkrCode}</strong>{" "}
+    through JazzCash, EasyPaisa or any bank app. Account details are right
+    here.
   </>,
   <>
-    Fill the short form on the{" "}
+    Open the{" "}
     <Link href="/enroll" className="font-semibold text-primary underline">
       Enroll page
-    </Link>{" "}
-    and upload your payment screenshot.
+    </Link>
+    , add your name and email, and upload your payment screenshot. It takes
+    about 2 minutes.
   </>,
   <>
-    Get the Google Drive link to all recorded modules on your email, plus your
-    WhatsApp community invite.
+    Check your email for the Google Drive link to all 10 recorded modules, and
+    get your invite to the WhatsApp community.
   </>,
 ];
 
@@ -119,14 +121,14 @@ export function EnrollSteps() {
     <div className="mx-auto max-w-5xl">
       <div className="text-center">
         <h2 className="font-display text-3xl font-bold leading-tight tracking-tight sm:text-4xl md:text-5xl">
-          Enroll in 3 simple steps
+          Get access in 3 quick steps
         </h2>
         <div className="mt-4 inline-flex items-baseline gap-2 rounded-full bg-primary/10 px-5 py-2">
           <span className="font-display text-2xl font-extrabold text-primary sm:text-3xl">
             {SITE_CONFIG.pricePkrCode}
           </span>
           <span className="text-sm font-medium text-muted-foreground">
-            one-time
+            one-time payment
           </span>
         </div>
       </div>
@@ -188,8 +190,8 @@ export function EnrollSteps() {
                 )}
               </div>
               <p className="mt-3 text-xs text-white/65">
-                Transfer from any bank app using the IBAN or account number
-                above.
+                Works from any Pakistani bank app. Use either the IBAN or
+                the account number.
               </p>
             </div>
           )}
@@ -198,18 +200,18 @@ export function EnrollSteps() {
 
       <div className="mt-8 text-center">
         <p className="text-sm font-medium text-muted-foreground sm:text-base">
-          Payment kar di? Form bharein aur payment screenshot upload karein.
+          Payment ho gayi? Bas form bharein aur screenshot upload karein.
         </p>
         <Link
           href="/enroll"
           className="gradient-brand mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full px-8 py-3.5 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02] sm:w-auto"
         >
-          Submit payment details <ArrowRight className="h-5 w-5" />
+          Submit My Payment Proof <ArrowRight className="h-5 w-5" />
         </Link>
 
         <div className="mx-auto mt-6 flex max-w-xl flex-col items-center justify-center gap-3 rounded-2xl border border-border bg-white px-4 py-4 sm:flex-row sm:gap-4">
           <span className="text-sm text-muted-foreground">
-            Koi sawal ya masla? WhatsApp karein:{" "}
+            Pay karne se pehle koi sawal? WhatsApp par poochein:{" "}
             <strong className="text-foreground">
               {SITE_CONFIG.whatsappDisplayPhone}
             </strong>

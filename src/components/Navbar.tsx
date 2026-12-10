@@ -36,14 +36,14 @@ export function Navbar({
             <div className="hidden items-center gap-2 rounded-full border border-orange-200 bg-orange-50 px-3 py-1.5 text-xs font-semibold text-orange-700 md:flex">
               <Flame className="h-3.5 w-3.5" />
               <span className="animate-pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-orange-500" />
-              {SLOTS_FILLED_TEXT} of {SLOTS_TOTAL_TEXT} slots filled
+              {SLOTS_FILLED_TEXT} of {SLOTS_TOTAL_TEXT} seats taken
             </div>
 
             <Link
               href="/aivideostraining"
               className="gradient-brand inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold text-white shadow-glow transition-transform hover:scale-[1.03] sm:px-4 sm:py-2 sm:text-sm"
             >
-              Enroll Now <ArrowRight className="h-4 w-4" />
+              Join Now <ArrowRight className="h-4 w-4" />
             </Link>
           </>
         ) : (

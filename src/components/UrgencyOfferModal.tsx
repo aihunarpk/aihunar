@@ -63,7 +63,7 @@ export function UrgencyOfferModal() {
             id="urgency-modal-title"
             className="text-base font-bold leading-snug text-white sm:text-lg"
           >
-            Enjoy {SITE_CONFIG.pricePkrCode} A Little Longer
+            {SITE_CONFIG.pricePkrCode} Won&apos;t Last Long
           </h2>
           <button
             type="button"
@@ -99,13 +99,13 @@ export function UrgencyOfferModal() {
           </div>
 
           <p className="text-sm leading-relaxed text-gray-700">
-            {SLOTS_FILLED_TEXT} members have already joined{" "}
-            {SITE_CONFIG.bootcampName}, and due to high demand we are preparing
-            to adjust the cohort fee. Right now enrollment is still{" "}
+            {SLOTS_FILLED_TEXT} creators have already joined{" "}
+            {SITE_CONFIG.bootcampName}, and with demand this high the fee is
+            about to change. For now, your seat is still just{" "}
             <span className="inline-block rounded-full bg-navy/10 px-2 py-0.5 text-xs font-bold text-navy">
               {SITE_CONFIG.pricePkrCode}
             </span>{" "}
-            with no change until{" "}
+            until{" "}
             <span className="inline-block rounded-full bg-navy/10 px-2 py-0.5 text-xs font-bold text-navy">
               {formattedDate}
             </span>
@@ -113,11 +113,11 @@ export function UrgencyOfferModal() {
           </p>
 
           <p className="text-sm leading-relaxed text-gray-700">
-            After the deadline, the fee increases directly to{" "}
+            After that, the fee jumps straight to{" "}
             <span className="inline-block rounded-full bg-navy/10 px-2 py-0.5 text-xs font-bold text-navy">
               {SITE_CONFIG.nextPricePkrFormatted}
             </span>{" "}
-            to keep mentor feedback responsive for every student.
+            so the mentor can keep giving every student proper attention.
           </p>
 
           <div className="rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 text-center">
@@ -130,7 +130,7 @@ export function UrgencyOfferModal() {
               </span>
             </div>
             <div className="mt-1 text-sm font-bold text-orange-500">
-              Offer ends: {formattedDate}
+              Launch price ends: {formattedDate}
             </div>
           </div>
 
@@ -139,11 +139,11 @@ export function UrgencyOfferModal() {
             onClick={() => setOpen(false)}
             className="block w-full rounded-xl bg-gradient-to-r from-[#011141] to-[#0d2266] px-4 py-3 text-center text-sm font-bold text-white shadow-lg transition hover:brightness-110 active:scale-[0.98] sm:text-base"
           >
-            👉 Enroll Now &amp; Secure Your Seat
+            👉 Lock In {SITE_CONFIG.pricePkrCode} Now
           </Link>
 
           <p className="text-center text-xs text-gray-500">
-            Mentor Support | {SITE_CONFIG.copyrightYear} Content
+            Mentor support included · Updated for {SITE_CONFIG.copyrightYear}
           </p>
         </div>
       </div>

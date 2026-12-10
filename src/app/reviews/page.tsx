@@ -10,8 +10,8 @@ import { COMMUNITY_REVIEWS } from "@/data/bootcamp";
 import { SITE_CONFIG, SLOTS_FILLED_TEXT } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: `Student Reviews — ${SITE_CONFIG.bootcampName}`,
-  description: `Real student reviews from the ${SITE_CONFIG.bootcampName} community — first AI ad orders, learning wins, and mentor support experiences.`,
+  title: `Student Reviews | ${SITE_CONFIG.bootcampName}`,
+  description: `Real reviews from ${SITE_CONFIG.bootcampName} students: first paid AI ad orders, repeat clients, learning wins and mentor support.`,
 };
 
 export default function ReviewsPage() {
@@ -24,8 +24,8 @@ export default function ReviewsPage() {
           <div className="mx-auto max-w-5xl">
             <SectionHeading
               eyebrow="Student Reviews"
-              title="Real Community Wins & Feedback"
-              subtitle={`Verified highlights from our ${SLOTS_FILLED_TEXT} creator community at ${SITE_CONFIG.brandName}.`}
+              title="Real students. Real wins."
+              subtitle={`Straight from inside the ${SITE_CONFIG.brandName} community of ${SLOTS_FILLED_TEXT} creators: first orders, repeat clients and honest feedback.`}
             />
 
             <div className="mt-10 columns-1 gap-5 sm:columns-2">
@@ -78,7 +78,7 @@ export default function ReviewsPage() {
                 href="/enroll"
                 className="gradient-brand inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02]"
               >
-                Enroll Now - {SITE_CONFIG.pricePkrCode}{" "}
+                Start Your Story – {SITE_CONFIG.pricePkrCode}{" "}
                 <ArrowRight className="h-5 w-5" />
               </Link>
             </div>

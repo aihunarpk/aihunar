@@ -15,7 +15,7 @@ interface VideoShowcaseProps {
 export function VideoShowcase({
   youtubeId,
   title,
-  badgeText = "3-Minute Walkthrough",
+  badgeText = "3-Minute Intro",
 }: VideoShowcaseProps) {
   const [playing, setPlaying] = useState(false);
 
@@ -69,10 +69,10 @@ export function VideoShowcase({
           <Play className="ml-1 h-8 w-8 fill-current sm:h-10 sm:w-10" />
         </div>
         <div className="font-display text-sm font-bold tracking-tight text-white/95 sm:text-lg">
-          Create Commercial AI Videos &amp; Faceless Content in 10 Days
+          Ads, UGC &amp; Faceless Videos: All Made With AI
         </div>
         <span className="rounded-full bg-white/15 px-3 py-1 text-xs font-medium text-white/85 backdrop-blur">
-          Click to watch introduction
+          Tap to play the intro
         </span>
       </div>
     </button>

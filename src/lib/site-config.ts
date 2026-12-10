@@ -14,7 +14,7 @@ export interface PaymentMethod {
 export const SITE_CONFIG = {
   brandName: "AI Hunar",
   bootcampName: "AI Hunar Bootcamp",
-  tagline: "Pakistan's Top AI Creative Training",
+  tagline: "AI Video Skills, Made for Pakistan",
   copyrightYear: 2026,
 
   // Scarcity & Cohort Numbers
