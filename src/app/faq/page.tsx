@@ -9,8 +9,8 @@ import { FULL_FAQS } from "@/data/bootcamp";
 import { SITE_CONFIG } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: `FAQ — ${SITE_CONFIG.bootcampName}`,
-  description: `Answers to common questions about ${SITE_CONFIG.bootcampName}: fee, LMS access, refund policy, course format, support, and enrollment.`,
+  title: `FAQ | ${SITE_CONFIG.bootcampName}`,
+  description: `Straight answers about ${SITE_CONFIG.bootcampName}: fee, payment methods, language, course access, refunds, earning and support.`,
 };
 
 export default function FaqPage() {
@@ -48,9 +48,9 @@ export default function FaqPage() {
       <main className="px-4 py-14 sm:px-6 sm:py-20">
         <div className="mx-auto max-w-3xl">
           <SectionHeading
-            eyebrow="FAQ"
-            title="Everything You Need to Know"
-            subtitle={`Fee, LMS access, refund policy, course duration, and mentor support for ${SITE_CONFIG.bootcampName}.`}
+            eyebrow="Questions? Answered."
+            title="Everything people ask before joining"
+            subtitle={`Fee, payment, language, access, refunds and support. If your question isn't here, WhatsApp us and the ${SITE_CONFIG.brandName} team will answer.`}
           />
 
           <div className="mt-10">
@@ -62,7 +62,7 @@ export default function FaqPage() {
               href="/enroll"
               className="gradient-brand inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02]"
             >
-              Enroll Now - {SITE_CONFIG.pricePkrCode}{" "}
+              Ready? Join Now – {SITE_CONFIG.pricePkrCode}{" "}
               <ArrowRight className="h-5 w-5" />
             </Link>
           </div>

@@ -34,7 +34,7 @@ const STEP_LABELS: Record<StepNumber, string> = {
 };
 
 function buildWhatsappUrl(email: string, accountName: string): string {
-  const message = `I have sent my payment and uploaded the screenshot.\n\nPlease verify my payment and send the LMS invite to my email.\n\nEmail: ${email}\nPayment account name: ${accountName}`;
+  const message = `I have sent my payment and uploaded the screenshot.\n\nPlease verify my payment and send the course link and WhatsApp community invite to my email.\n\nEmail: ${email}\nPayment account name: ${accountName}`;
   return `https://api.whatsapp.com/send?phone=${SITE_CONFIG.whatsappVerifyPhone}&text=${encodeURIComponent(
     message
   )}`;
@@ -222,10 +222,11 @@ function StepOneDetails({
       </div>
 
       <h2 className="text-gradient mt-2 font-display text-xl font-extrabold leading-tight sm:mt-3 sm:text-3xl">
-        Reserve Your Seat.
+        Claim Your Seat.
       </h2>
       <p className="mt-1.5 text-sm font-semibold text-primary sm:mt-2">
-        Enroll before the price hits {SITE_CONFIG.nextPricePkrFormatted}
+        Lock in {SITE_CONFIG.pricePkrCode} before it goes up to{" "}
+        {SITE_CONFIG.nextPricePkrFormatted}
       </p>
 
       <div className="mt-4 space-y-3 sm:mt-5">
@@ -279,14 +280,14 @@ function StepOneDetails({
           </>
         ) : (
           <>
-            Continue to Payment <ArrowRight className="h-5 w-5" />
+            Next: Payment Details <ArrowRight className="h-5 w-5" />
           </>
         )}
       </button>
 
       <p className="mt-4 flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
-        <Lock className="h-3.5 w-3.5" /> Your details are private and used only
-        to send your access.
+        <Lock className="h-3.5 w-3.5" /> We keep your details private and use
+        them only to send your course access.
       </p>
     </form>
   );
@@ -321,12 +322,12 @@ function StepTwoPayment({
       </div>
 
       <h2 className="text-gradient mt-3 font-display text-2xl font-extrabold leading-tight sm:text-3xl">
-        Send Your Payment.
+        Make Your Payment.
       </h2>
       <p className="mt-2 flex items-start gap-1.5 text-sm text-muted-foreground">
         <FileCheck2 className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
         <span>
-          Send{" "}
+          Transfer{" "}
           <span className="font-semibold text-foreground">
             exactly {SITE_CONFIG.pricePkrFormatted}
           </span>{" "}
@@ -427,7 +428,7 @@ function StepTwoPayment({
         onClick={onContinue}
         className="gradient-brand mt-5 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full px-6 py-3.5 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02]"
       >
-        I&apos;ve Sent the Payment — Continue <ArrowRight className="h-5 w-5" />
+        Payment Done, Next Step <ArrowRight className="h-5 w-5" />
       </button>
 
       <button
@@ -439,8 +440,8 @@ function StepTwoPayment({
       </button>
 
       <p className="mt-4 flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
-        <Lock className="h-3.5 w-3.5" /> Secure · One-time payment · Lifetime
-        access
+        <Lock className="h-3.5 w-3.5" /> One-time payment · Lifetime access ·
+        2-day full refund
       </p>
     </div>
   );
@@ -635,14 +636,14 @@ function StepThreeUpload({
           <Check className="h-7 w-7" />
         </div>
         <h2 className="text-gradient mt-4 font-display text-2xl font-extrabold leading-tight sm:text-3xl">
-          You&apos;re In!
+          Mubarak ho, You&apos;re In!
         </h2>
         <p className="mt-4 text-sm font-semibold text-foreground">
-          Send us your email on WhatsApp{" "}
+          One last step: message us on WhatsApp at{" "}
           <span className="select-all font-bold">
             {SITE_CONFIG.whatsappDisplayPhone}
           </span>{" "}
-          so we can send your community &amp; LMS invite right away.
+          with your email so we can send your course link and community invite.
         </p>
 
         <a
@@ -665,7 +666,7 @@ function StepThreeUpload({
             >
               <div className="relative bg-gradient-to-r from-[#011141] to-[#0d2266] px-5 py-4 pr-14">
                 <h2 className="text-base font-bold leading-snug text-white">
-                  Almost Done!
+                  One Last Step
                 </h2>
                 <button
                   type="button"
@@ -678,12 +679,12 @@ function StepThreeUpload({
               </div>
               <div className="space-y-4 px-5 py-5 text-center">
                 <p className="text-sm leading-relaxed text-gray-700">
-                  Click the button below to message us on WhatsApp{" "}
+                  Tap below to WhatsApp us at{" "}
                   <span className="select-all font-semibold">
                     {SITE_CONFIG.whatsappDisplayPhone}
                   </span>{" "}
-                  with your email and screenshot so we can unlock your LMS
-                  access immediately.
+                  with your email and screenshot. We&apos;ll send your Google
+                  Drive course link and community invite.
                 </p>
                 <a
                   href={whatsappUrl}
@@ -708,11 +709,11 @@ function StepThreeUpload({
       </div>
 
       <h2 className="text-gradient mt-3 font-display text-2xl font-extrabold leading-tight sm:text-3xl">
-        Upload Payment Screenshot.
+        Upload Your Screenshot.
       </h2>
       <p className="mt-2 text-sm text-muted-foreground">
-        Attach a clear screenshot of your {SITE_CONFIG.pricePkrFormatted}{" "}
-        payment. Image only, max 5MB.
+        Add a clear screenshot of your {SITE_CONFIG.pricePkrFormatted}{" "}
+        payment (PNG or JPG, up to 5MB).
       </p>
 
       <label className="mt-5 flex cursor-pointer flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed border-border bg-background/60 px-4 py-6 text-center transition-colors hover:border-primary/60">
@@ -775,8 +776,8 @@ function StepThreeUpload({
             className="w-full rounded-lg border border-border bg-background/60 px-3 py-2 text-sm text-foreground outline-none transition-colors focus:border-primary"
           />
           <p className="mt-1.5 text-xs text-muted-foreground">
-            Enter the sender account title shown on your receipt so we can match
-            your transaction quickly.
+            Type the sender name shown on your receipt so we can match your
+            payment faster.
           </p>
         </div>
       )}
@@ -796,8 +797,8 @@ function StepThreeUpload({
           rel="noopener noreferrer"
           className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-full border border-emerald-500/50 bg-emerald-500/10 px-4 py-2.5 text-sm font-semibold text-emerald-600 transition-colors hover:bg-emerald-500/20"
         >
-          <MessageCircle className="h-4 w-4" /> Payment issue? Get it verified
-          manually
+          <MessageCircle className="h-4 w-4" /> Screenshot not working? Verify
+          on WhatsApp
         </a>
       )}
 
@@ -829,7 +830,8 @@ function StepThreeUpload({
       </button>
 
       <p className="mt-4 flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
-        <Lock className="h-3.5 w-3.5" /> Your screenshot is stored securely.
+        <Lock className="h-3.5 w-3.5" /> Your screenshot is stored securely and
+        only used to verify your payment.
       </p>
     </div>
   );

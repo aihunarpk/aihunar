@@ -18,7 +18,7 @@ const CONTACTS = [
     icon: MessageCircle,
     label: "WhatsApp",
     value: SITE_CONFIG.whatsappDisplayPhone,
-    note: "Fastest reply. Message us any time.",
+    note: "The quickest way to reach us. Message anytime.",
     href: whatsappHref,
     cta: "Chat on WhatsApp",
     external: true,
@@ -29,7 +29,7 @@ const CONTACTS = [
     icon: Phone,
     label: "Phone",
     value: SITE_CONFIG.whatsappDisplayPhone,
-    note: "Call us for payment or enrollment help.",
+    note: "Prefer to talk? Call for payment or enrollment help.",
     href: `tel:${SITE_CONFIG.phoneTel}`,
     cta: "Call now",
     external: false,
@@ -40,7 +40,7 @@ const CONTACTS = [
     icon: Mail,
     label: "Email",
     value: SITE_CONFIG.supportEmail,
-    note: "For detailed questions and payment receipts.",
+    note: "Best for detailed questions and sending receipts.",
     href: `mailto:${SITE_CONFIG.supportEmail}`,
     cta: "Send an email",
     external: false,
@@ -60,14 +60,15 @@ export default function ContactPage() {
           <div className="absolute -bottom-24 -right-24 h-72 w-72 rounded-full bg-white/10 blur-3xl" />
           <div className="relative mx-auto max-w-2xl">
             <div className="inline-flex items-center rounded-full border border-white/20 bg-white/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.18em] text-white">
-              Contact Us
+              Get in Touch
             </div>
             <h1 className="mt-4 font-display text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">
-              Need help before enrolling?
+              Questions before you join? Ask us.
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-white/80 sm:text-base">
-              Reach the {SITE_CONFIG.brandName} team on WhatsApp, phone or
-              email for payment, enrollment or course questions.
+              Payment, enrollment or course questions, the{" "}
+              {SITE_CONFIG.brandName} team is one message away on WhatsApp,
+              phone or email.
             </p>
           </div>
         </section>
@@ -120,7 +121,7 @@ export default function ContactPage() {
 
           <div className="mx-auto mb-16 mt-8 flex max-w-5xl items-center justify-center gap-2 text-center text-sm text-muted-foreground sm:mb-24">
             <Clock className="h-4 w-4 shrink-0" />
-            For the quickest reply, message us on WhatsApp.
+            Want a fast answer? WhatsApp is the quickest way.
           </div>
         </section>
       </main>

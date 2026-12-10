@@ -28,10 +28,10 @@ export default function PrivacyPage() {
                 1. Information We Collect
               </h2>
               <p className="mt-1.5">
-                When you enroll in {SITE_CONFIG.bootcampName}, we collect your
-                name, email address, WhatsApp number, and payment verification
-                screenshot solely to verify your enrollment and issue your LMS
-                and community invite.
+                When you join {SITE_CONFIG.bootcampName}, we collect your name,
+                email address, WhatsApp number and payment screenshot. We use
+                them only to confirm your payment and send your course link and
+                community invite.
               </p>
             </section>
 
@@ -40,9 +40,9 @@ export default function PrivacyPage() {
                 2. How We Use Your Data
               </h2>
               <p className="mt-1.5">
-                Your contact information is used strictly for delivering course
-                access, responding to support requests, and sharing curriculum
-                updates. We never sell or rent student data to third parties.
+                Your contact details are used only to give you course access,
+                answer your support requests and tell you about course updates.
+                We never sell or rent student data to anyone.
               </p>
             </section>
 
@@ -51,7 +51,8 @@ export default function PrivacyPage() {
                 3. Contact &amp; Data Requests
               </h2>
               <p className="mt-1.5">
-                For deletion or support inquiries, email{" "}
+                To ask for your data to be deleted, or for any support
+                question, email{" "}
                 <a
                   href={`mailto:${SITE_CONFIG.supportEmail}`}
                   className="font-semibold text-primary hover:underline"

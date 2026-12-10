@@ -12,7 +12,7 @@ import {
 
 export const metadata: Metadata = {
   title: `Enroll — ${SITE_CONFIG.bootcampName}`,
-  description: `Reserve your seat in ${SITE_CONFIG.bootcampName}. ${SLOTS_FILLED_TEXT} of ${SLOTS_TOTAL_TEXT} places filled — ${SLOTS_REMAINING} remaining. Launch price ${SITE_CONFIG.pricePkrFormatted}.`,
+  description: `Claim your seat in ${SITE_CONFIG.bootcampName} at the launch price of ${SITE_CONFIG.pricePkrFormatted}. ${SLOTS_FILLED_TEXT} of ${SLOTS_TOTAL_TEXT} seats taken, only ${SLOTS_REMAINING} left.`,
 };
 
 export default function EnrollPage() {

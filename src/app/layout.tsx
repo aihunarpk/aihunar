@@ -24,17 +24,17 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: `${SITE_CONFIG.bootcampName} — Learn AI Video Ads, Earn in 10 Days`,
-  description: `${SITE_CONFIG.tagline}. Learn high-demand AI video ads, land your first client during training — or get your money back.`,
+  title: `${SITE_CONFIG.bootcampName} | Become an AI Video Creator in 10 Days`,
+  description: `Phone se AI videos banao, dollars mein kamao. 10 recorded modules, a lifetime WhatsApp community and mentor guidance. Launch price ${SITE_CONFIG.pricePkrFormatted}.`,
   openGraph: {
-    title: `${SITE_CONFIG.bootcampName} — ${SITE_CONFIG.brandName}`,
-    description: `Learn AI Video Ads and earn $300–$15,000/month. Intro price ${SITE_CONFIG.pricePkrFormatted}.`,
+    title: `${SITE_CONFIG.bootcampName} | ${SITE_CONFIG.tagline}`,
+    description: `Learn to make the AI video ads, UGC and faceless content brands pay for. Launch price ${SITE_CONFIG.pricePkrFormatted}.`,
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_CONFIG.bootcampName} — Learn AI Video Ads, Earn in 10 Days`,
-    description: `${SITE_CONFIG.tagline}. Intro price ${SITE_CONFIG.pricePkrFormatted}.`,
+    title: `${SITE_CONFIG.bootcampName} | Become an AI Video Creator in 10 Days`,
+    description: `${SITE_CONFIG.tagline}. Launch price ${SITE_CONFIG.pricePkrFormatted}.`,
   },
 };
 

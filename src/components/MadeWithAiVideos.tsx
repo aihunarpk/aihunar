@@ -4,15 +4,15 @@ import React, { useRef, useState } from "react";
 import { Volume2, VolumeX } from "lucide-react";
 
 const VIDEOS = [
-  { src: "/videos/story.mp4", label: "Story Video" },
-  { src: "/videos/ugc-ad.mp4", label: "UGC Ad" },
-  { src: "/videos/cartoon.mp4", label: "Animated / Cartoon Video" },
+  { src: "/videos/story.mp4", label: "AI Story Video" },
+  { src: "/videos/ugc-ad.mp4", label: "UGC-Style Ad" },
+  { src: "/videos/cartoon.mp4", label: "Cartoon Animation" },
   { src: "/videos/motion-transfer.mp4", label: "Motion Transfer" },
   {
     src: "/videos/character-consistency.mp4",
-    label: "Character Consistency",
+    label: "Consistent Face",
   },
-  { src: "/videos/object-transfer.mp4", label: "Object Transfer" },
+  { src: "/videos/object-transfer.mp4", label: "Product Swap" },
 ];
 
 /** Card that autoplays muted and loops; a tap turns sound on (and mutes the others). */

@@ -1,3 +1,5 @@
+import { SITE_CONFIG } from "@/lib/site-config";
+
 export interface ModuleItem {
   code: string;
   title: string;
@@ -54,99 +56,99 @@ export interface FaqItem {
 export const MODULES: ModuleItem[] = [
   {
     code: "Module 01",
-    title: "Welcome to the Future",
+    title: "Start Here: Your AI Video Launchpad",
     lessons: [
-      "Course Roadmap: What you'll learn, how you'll practice, and when you'll ship",
-      "Tools Setup: The exact lightweight AI creative stack you need",
+      "The full roadmap: what you'll learn, how you'll practice and when you'll make your first ad",
+      "Set up your lightweight AI toolkit, one step at a time",
     ],
   },
   {
     code: "Module 02",
-    title: "Understanding How Modern AI Works",
+    title: "How AI Really Thinks, in Plain Language",
     lessons: [
-      "How LLMs think and reason — practical mental models without jargon",
-      "ChatGPT vs Claude vs Gemini: When to use each model for creative scripts",
-      "Building reusable Custom GPTs, Skills, and Studio Projects",
+      "How AI language models reason, explained with simple mental models and zero jargon",
+      "ChatGPT vs Claude vs Gemini: which one to pick for which creative script",
+      "Build reusable Custom GPTs, Skills and Projects that save you hours every week",
     ],
   },
   {
     code: "Module 03",
-    title: "Prompt Engineering — Where the Real Leverage Lives",
+    title: "Prompt Engineering: The Skill Behind Every Great Result",
     lessons: [
-      "Structured prompting frameworks for predictable creative output",
-      "Writing visual prompts: Lighting, camera lens, skin texture, mood & framing",
-      "Why custom prompt systems beat generic templates",
-      "Voice-to-Prompt workflow: Turning raw ideas into production prompts",
+      "Structured prompt frameworks that give you predictable, high-quality output",
+      "Visual prompting: lighting, lens, skin texture, mood and framing",
+      "Why your own prompt system beats copy-paste templates every time",
+      "Voice-to-prompt: speak a rough idea, get a production-ready prompt",
     ],
   },
   {
     code: "Module 04",
-    title: "AI Image Generation — Photorealistic Production",
+    title: "AI Images That Look Like Real Photos",
     lessons: [
-      "Top image models of 2026 — free & low-cost workflows compared",
-      "Ultra-realistic AI portraits: Skin texture, pores & natural lighting secrets",
-      "AI Product Photography: Skincare, perfume, apparel — studio shoots from home",
-      "Character Consistency: Keeping the exact same face across every scene",
+      "2026's best image models compared, including free and low-cost options",
+      "Ultra-realistic portraits: the secrets to natural skin, pores and lighting",
+      "AI product photography for skincare, perfume and fashion, shot from your room",
+      "Character consistency: keep the exact same face in every single scene",
     ],
   },
   {
     code: "Module 05",
-    title: "AI Voice & Audio — Studio Sound Without a Mic",
+    title: "AI Voice & Audio: Studio Sound, No Mic Needed",
     lessons: [
-      "Generating natural-sounding commercial voiceovers with ElevenLabs",
-      "Voice cloning & pacing control for hooks and storytelling",
-      "Multi-language voice pipelines: English, Urdu, Roman Urdu & Arabic",
-      "Layering music beds, SFX, and clean mastering for ad retention",
+      "Natural, ad-ready voiceovers with ElevenLabs",
+      "Voice cloning and pacing control for hooks and storytelling",
+      "Multi-language voice workflows: English, Urdu, Roman Urdu and Arabic",
+      "Music, sound effects and clean mixing that keep people watching",
     ],
   },
   {
     code: "Module 06",
-    title: "AI Video Generation — Lights, Camera, Zero Crew",
+    title: "AI Video Generation: Full Production, Zero Crew",
     lessons: [
-      "Kling, Runway, Seedance & Veo — matching each model to the right shot",
-      "Text-to-Video camera choreography: Push-ins, tracking shots, slow motion",
-      "Image-to-Video animation: Bringing your product and model shots to life",
-      "Talking Avatars & Lip-Sync: Full UGC ad pipeline from script to final render",
-      "Bonus workflow: Building mini AI creative tools with Google Flows",
+      "Kling, Runway, Seedance and Veo: the right model for every shot",
+      "Text-to-video camera moves: push-ins, tracking shots and slow motion",
+      "Image-to-video: bring your product and model shots to life",
+      "Talking avatars and lip-sync: the complete UGC ad workflow, from script to final render",
+      "Bonus: build your own mini AI creative tools with Google Flows",
     ],
   },
   {
     code: "Module 07",
-    title: "Editing & Final Ad Assembly — Raw Clips to High-Converting Ads",
+    title: "Editing: Turn Raw Clips Into Ads That Sell",
     lessons: [
-      "CapCut & Premiere retention editing: Pacing, jump cuts & kinetic captions",
-      "Assembling product + avatar + voice + motion into one cohesive commercial",
-      "The Viral Reel Formula: 3-second hook → proof/story → irresistible CTA",
-      "Full breakdown: Building a paid client ad from brief to final export",
+      "Retention editing in CapCut and Premiere: pacing, jump cuts and animated captions",
+      "Combine product, avatar, voice and motion into one polished commercial",
+      "The viral reel formula: a 3-second hook, then proof or story, then a call to action they can't ignore",
+      "Watch a real paid client ad built from brief to final export",
     ],
   },
   {
     code: "Module 08",
-    title: "AI Influencers & Faceless Content Systems",
+    title: "AI Influencers & Faceless Content Machines",
     lessons: [
-      "Designing a consistent AI persona: Face, tone, wardrobe & content pillars",
-      "Faceless channel architecture: Niche selection and batch production",
-      "High-retention viral formats: Cinematic explainers, POVs & micro-stories",
+      "Design a consistent AI persona: face, voice, wardrobe and content pillars",
+      "Set up a faceless channel: pick a niche and batch-produce content",
+      "Formats that hold attention: cinematic explainers, POVs and micro-stories",
     ],
   },
   {
     code: "Module 09",
-    title: "Client Acquisition & Monetization — Turn Skill Into Income",
+    title: "Get Clients, Get Paid: Turn Your Skill Into Income",
     lessons: [
-      "5 AI creative income streams ranked by speed to first client",
-      "Cold outreach scripts, portfolio teardowns & DM frameworks that get replies",
-      "Zero-budget local & international brand prospecting strategies",
-      "Case study: Recovering your bootcamp fee with your very first project",
-      "Cost-cutting tool stack strategies & digital product packaging",
+      "5 AI creative income streams, ranked by how fast they bring your first client",
+      "Cold outreach scripts, portfolio reviews and DM frameworks that actually get replies",
+      "Find local and international brands with zero ad budget",
+      "Case study: earn back your full course fee from your very first project",
+      "Cut your tool costs and package your work as digital products",
     ],
   },
   {
     code: "Module 10",
-    title: "Reverse-Engineering Viral Videos Shot-by-Shot",
+    title: "Reverse-Engineer Any Viral Video, Shot by Shot",
     lessons: [
-      "Decoding winning ads: Hook structure, pacing rhythm & visual transitions",
-      "Recreating any reference style with AI: Reference → Prompt → Output",
-      "Trend hunting system across TikTok, Instagram Reels & YouTube Shorts",
+      "Break down winning ads: hook structure, pacing and transitions",
+      "Recreate any reference style with AI: reference, prompt, output",
+      "A trend-spotting system for TikTok, Instagram Reels and YouTube Shorts",
     ],
   },
 ];
@@ -156,58 +158,58 @@ export const OUTCOMES: OutcomeItem[] = [
     emoji: "📸",
     title: "AI Product Photography",
     priceRange: "$300–$800",
-    description: "Studio-quality shots for any brand.",
+    description: "Studio-quality product shots. No studio needed.",
   },
   {
     emoji: "🎬",
     title: "UGC Talking Ads",
     priceRange: "$500–$2,000",
-    description: "Avatars that sell on Meta & TikTok.",
+    description: "AI presenters that sell on Meta and TikTok.",
   },
   {
     emoji: "🧠",
     title: "AI Influencer Builds",
     priceRange: "$2,000–$15,000",
-    description: "Faceless personas with real income.",
+    description: "Faceless personas that earn from brand deals.",
   },
   {
     emoji: "🛍️",
-    title: "E-com Creative Sets",
+    title: "E-commerce Ad Kits",
     priceRange: "$400–$1,200",
-    description: "Full product creative kits per drop.",
+    description: "A full set of creatives for every product launch.",
   },
   {
     emoji: "💬",
     title: "Multi-language Ads",
     priceRange: "$300–$900",
-    description: "Urdu, English, Arabic — one render.",
+    description: "Urdu, English and Arabic from a single render.",
   },
   {
     emoji: "🎨",
     title: "Brand Style Systems",
     priceRange: "$600–$1,500",
-    description: "Consistent AI aesthetic per brand.",
+    description: "One consistent AI look across a brand's content.",
   },
   {
     emoji: "🎙️",
     title: "AI Voiceover Reels",
     priceRange: "$200–$600",
-    description: "Hooks + voice + visuals — done.",
+    description: "Hook, voice and visuals, ready to post.",
   },
   {
     emoji: "📈",
     title: "Performance Creative",
     priceRange: "$1,000–$5,000",
-    description: "Iterative test creatives for ad spend.",
+    description: "Fresh ad variations for brands running paid ads.",
   },
 ];
 
 export const INCLUDED_BONUSES: string[] = [
-  "200+ proven AI prompts pack",
-  "Cost-cutting tool stack hack",
-  "Pakistan payment guide (Payoneer, Wise)",
-  "Free Client Acquisition Ebook",
-  "Private WhatsApp support group",
+  "200+ ready-to-use AI prompts",
+  "The low-cost AI tool stack that saves you on subscriptions",
+  "Get paid from abroad: Payoneer & Wise guide for Pakistan",
+  "Client-finding ebook: where to find buyers and how to pitch them",
+  "Private WhatsApp group for support",
 ];
 
 export const INCOME_POTENTIAL: IncomeCard[] = [
@@ -216,28 +218,28 @@ export const INCOME_POTENTIAL: IncomeCard[] = [
     title: "AI Product Photography",
     range: "$300 – $800",
     description:
-      "Studio-grade product shots without a studio. Local + e-commerce clients.",
+      "Polished product shots for local shops and online stores, with zero studio costs.",
   },
   {
     iconName: "mic",
     title: "UGC Talking Ad Videos",
     range: "$500 – $2,000",
     description:
-      "Realistic AI avatars reading scripts for brand ads on Meta & TikTok.",
+      "Lifelike AI presenters delivering scripts for brand ads on Meta and TikTok.",
   },
   {
     iconName: "trending",
     title: "Monthly Brand Retainer",
     range: "$1,000 – $5,000",
     description:
-      "Recurring content packages — 8 to 30 assets per brand per month.",
+      "Ongoing content deals: 8 to 30 assets per brand, delivered every month.",
   },
   {
     iconName: "crown",
     title: "Faceless AI Influencer",
     range: "$2,000 – $15,000",
     description:
-      "Build a viral AI persona. Brand deals, affiliate, sponsorships.",
+      "Grow an AI persona that earns from brand deals, affiliate links and sponsorships.",
   },
 ];
 
@@ -245,26 +247,26 @@ export const ROADMAP_STEPS: RoadmapStep[] = [
   {
     tag: "Day 1–5",
     stepNumber: "01",
-    title: "Foundations",
-    description: "Master the AI stack — prompts, tools, workflows.",
+    title: "Build the Base",
+    description: "Learn the AI tools, prompts and workflows that do the heavy lifting.",
   },
   {
     tag: "Day 6–10",
     stepNumber: "02",
-    title: "First Asset",
-    description: "Ship your first paid AI ad. Build your portfolio.",
+    title: "Make Your First Ad",
+    description: "Create a client-ready AI ad and start your portfolio.",
   },
   {
     tag: "Day 10–13",
     stepNumber: "03",
-    title: "First Client",
-    description: "Outreach scripts + DMs. Sign your first paying brand.",
+    title: "Land a Client",
+    description: "Use ready outreach scripts and DMs to win your first paying brand.",
   },
   {
     tag: "Day 14",
     stepNumber: "04",
-    title: "Scale",
-    description: "Retainer + faceless brand. $1K–$5K monthly target.",
+    title: "Grow",
+    description: "Turn one-off orders into monthly retainers. Target: $1K–$5K a month.",
   },
 ];
 
@@ -738,112 +740,129 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
   },
 ];
 
+const FAQ = {
+  beginner: {
+    question: "I'm a total beginner. Can I really do this?",
+    answer:
+      "Yes. Module 01 starts from absolute zero, and every tool is shown click by click in simple language, so you always know the next step. Editing experience is not needed. If you can use WhatsApp, you can follow along.",
+  },
+  laptop: {
+    question: "Do I need a laptop or an expensive computer?",
+    answer:
+      "No. Most of the work runs on cloud-based AI tools in your browser, so a normal phone or an ordinary laptop is enough. A laptop is handy for longer editing sessions, but you don't need one to start.",
+  },
+  urdu: {
+    question: "Is the course in Urdu?",
+    answer:
+      "Yes. Lessons are explained in easy Urdu mixed with everyday English, the way we actually talk. Every English tool name and technical term is explained as you go, so nothing feels confusing.",
+  },
+  dailyTime: {
+    question: "How much time do I need each day?",
+    answer:
+      "About 1 to 2 hours a day. At that pace you can finish all 10 modules (roughly 10 hours of lessons) in 10 days. It's fully self-paced, so you can go faster or slower whenever life gets busy.",
+  },
+  delivery: {
+    question: "How will I get the course after I pay?",
+    answer:
+      "Once your payment is verified, you'll receive a Google Drive link on your email with all 10 recorded modules, plus your invite to the lifetime WhatsApp community.",
+  },
+  recorded: {
+    question: "Is it live or recorded?",
+    answer:
+      "Fully recorded, in HD. Watch on your phone or laptop whenever you want, and rewatch any lesson as many times as you need.",
+  },
+  access: {
+    question: "How long do I get access?",
+    answer:
+      "For life. The recorded modules, the WhatsApp community and every future lesson update are yours to keep. One payment, no monthly fees.",
+  },
+  startDate: {
+    question: "When can I start?",
+    answer:
+      "Right away. There are no batch dates to wait for. As soon as your payment is verified, your course link is sent to your email.",
+  },
+  cost: {
+    question: "How much does it cost?",
+    answer: `${SITE_CONFIG.pricePkrCode}, paid once. No subscriptions and no hidden charges. This is the launch price, and it will go up to ${SITE_CONFIG.nextPricePkrFormatted} later.`,
+  },
+  paymentMethods: {
+    question: "Which payment methods can I use?",
+    answer:
+      "EasyPaisa, JazzCash or a bank transfer to our Allied Bank account. No credit card or international account needed. Send the fee, fill the short form on the Enroll page and upload your payment screenshot. All account details are on that page with copy buttons.",
+  },
+  refund: {
+    question: "What if the course isn't right for me?",
+    answer:
+      "Message us within 2 days of paying and you'll get a full refund. No questions asked.",
+  },
+  toolCosts: {
+    question: "Do I have to pay for expensive AI tools?",
+    answer:
+      "No. You'll learn free and low-cost tool options, plus our bonus methods for using premium tools without the monthly bill, so you can start creating straight away.",
+  },
+  earning: {
+    question: "How fast can I start earning?",
+    answer:
+      "That depends on how much you practice and how actively you reach out to clients. The course gives you the skills, a portfolio plan and outreach scripts, and some students have landed paid orders while still working through the modules. Nobody can promise you a fixed income, but you'll know exactly what to do.",
+  },
+  international: {
+    question: "How do I get paid by international clients from Pakistan?",
+    answer:
+      "The bonus pack includes a step-by-step guide to receiving payments through Payoneer and Wise, and withdrawing the money to your local bank.",
+  },
+  support: {
+    question: "Who answers my questions?",
+    answer:
+      "The mentor and the community. Post your questions and drafts in the lifetime WhatsApp group and get guidance and feedback whenever you're stuck.",
+  },
+  updates: {
+    question: "Is the course up to date for 2026?",
+    answer:
+      "Yes. This is the 2026 edition, covering the latest AI image, voice and video tools. AI moves fast, so when a better tool or workflow comes out, the lessons are updated and you get the new versions free.",
+  },
+  askFirst: {
+    question: "Can I ask questions before I pay?",
+    answer:
+      "Of course. Tap the WhatsApp button on any page or visit the Contact page. We're happy to help you decide.",
+  },
+} satisfies Record<string, FaqItem>;
+
 export const HOME_FAQS: FaqItem[] = [
-  {
-    question: "Do I need a high-end laptop?",
-    answer:
-      "No. Most of the workflow runs on cloud-based AI platforms and works smoothly on mid-range laptops or even mobile devices.",
-  },
-  {
-    question: "I'm a complete beginner — will this work?",
-    answer:
-      "Yes. Module 01 starts from absolute zero with clear step-by-step walkthroughs in simple English and Roman Urdu friendly explanations.",
-  },
-  {
-    question: "What if I don't find the course right for me?",
-    answer:
-      "We offer a 2-Day Refund Policy — if the bootcamp isn't the right fit, request a full refund within 2 days, no questions asked.",
-  },
-  {
-    question: "How much time do I need per day?",
-    answer:
-      "1–2 hours daily is enough to finish in 10 days. Everything is self-paced with lifetime access.",
-  },
-  {
-    question: "What language is the training delivered in?",
-    answer:
-      "Easy-to-follow Roman Urdu + English explanations tailored for Pakistani and global creators.",
-  },
-  {
-    question: "How do I get paid by international clients?",
-    answer:
-      "Module 09 and the bonus pack include a complete setup guide for Wise, Payoneer, and local bank withdrawals.",
-  },
-  {
-    question: "Will I get support after enrollment?",
-    answer:
-      "Yes. You get private community access, weekly Q&A threads, and direct mentor feedback on your ads.",
-  },
-  {
-    question: "When does the next batch start?",
-    answer:
-      "Cohorts are rolling — as soon as your enrollment is verified, you get immediate access to the full LMS.",
-  },
+  FAQ.beginner,
+  FAQ.laptop,
+  FAQ.urdu,
+  FAQ.dailyTime,
+  FAQ.access,
+  FAQ.paymentMethods,
+  FAQ.earning,
+  FAQ.refund,
 ];
 
 export const ENROLL_FAQS: FaqItem[] = [
-  {
-    question: "How will I receive the course?",
-    answer:
-      "You will receive an invite link to the AI Hunar Learning Management System (LMS) via email, where all 10 modules and bonus packs are hosted.",
-  },
-  {
-    question: "Is this a 2026 updated course?",
-    answer:
-      "Yes, this is the fully updated 2026 edition featuring the latest AI image, voice, and video generation pipelines.",
-  },
-  {
-    question: "Is this a recorded course?",
-    answer:
-      "Yes, all sessions are recorded in HD so you can learn on your own schedule from mobile or PC, anywhere and anytime.",
-  },
-  {
-    question: "How will you update the course?",
-    answer:
-      "AI evolves weekly. Whenever a better model or workflow drops, outdated lessons are replaced automatically in your portal at no extra cost.",
-  },
-  {
-    question: "Who will answer my questions?",
-    answer:
-      "You can post questions and ad drafts inside the private AI Hunar community where senior creators and mentors actively review your work.",
-  },
-  {
-    question: "What is the refund policy?",
-    answer:
-      "2-Day Refund Policy — if you feel the course isn't for you within 48 hours of enrollment, you get a 100% full refund, no questions asked.",
-  },
+  FAQ.delivery,
+  FAQ.recorded,
+  FAQ.paymentMethods,
+  FAQ.refund,
+  FAQ.updates,
+  FAQ.support,
 ];
 
 export const FULL_FAQS: FaqItem[] = [
-  ...ENROLL_FAQS,
-  {
-    question: "What is the fee and how do I pay?",
-    answer:
-      "The current launch fee is PKR 2,499. Head to the Enroll page, enter your details, send the fee by EasyPaisa, JazzCash or bank transfer, and upload your payment screenshot for instant verification.",
-  },
-  {
-    question: "How long is the course and how much time do I need daily?",
-    answer:
-      "The curriculum spans 10 modules (~10 hours of focused lessons). Most students complete it in 10 days at 1 hour/day.",
-  },
-  {
-    question: "Do I need prior editing experience or paid tools to start?",
-    answer:
-      "No prior experience is needed, and we specifically cover free & cost-cutting tool stacks so you can start generating ads immediately.",
-  },
-  {
-    question: "How long do I have access?",
-    answer:
-      "You receive lifetime access to all lectures, prompt packs, and future 2026+ curriculum updates.",
-  },
-  {
-    question: "Will I be able to earn from this skill?",
-    answer:
-      "The bootcamp teaches commercial AI video workflows used by agencies and faceless creators. Results depend on consistent practice and outreach.",
-  },
-  {
-    question: "How can I contact support before enrolling?",
-    answer:
-      "You can message us anytime via the WhatsApp button on screen or visit the Contact page.",
-  },
+  FAQ.beginner,
+  FAQ.laptop,
+  FAQ.urdu,
+  FAQ.dailyTime,
+  FAQ.delivery,
+  FAQ.recorded,
+  FAQ.access,
+  FAQ.startDate,
+  FAQ.cost,
+  FAQ.paymentMethods,
+  FAQ.refund,
+  FAQ.toolCosts,
+  FAQ.earning,
+  FAQ.international,
+  FAQ.support,
+  FAQ.updates,
+  FAQ.askFirst,
 ];
