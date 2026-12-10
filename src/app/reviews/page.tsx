@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Footer } from "@/components/Footer";
@@ -45,6 +46,16 @@ export default function ReviewsPage() {
                     <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                       {rev.note}
                     </p>
+                    {rev.screenshot && (
+                      <Image
+                        src={rev.screenshot.src}
+                        alt={rev.screenshot.alt}
+                        width={rev.screenshot.width}
+                        height={rev.screenshot.height}
+                        sizes="(min-width: 640px) 480px, 100vw"
+                        className="mt-4 h-auto w-full rounded-xl border border-border"
+                      />
+                    )}
                   </div>
                   <div className="mt-4 flex items-center justify-between border-t border-border pt-3 text-xs text-muted-foreground">
                     <span className="font-semibold text-foreground">
