@@ -48,7 +48,7 @@ export default function AiVideosTrainingPage() {
         <section className="mx-auto max-w-3xl px-3 pt-4 pb-8 text-center sm:px-6 sm:pt-8">
           <h1 className="font-display text-[20px] font-extrabold leading-snug tracking-tight sm:text-3xl md:text-4xl">
             This training will enable you to create{" "}
-            <span className="text-gradient">
+            <span className="text-highlight">
               any type of AI generated content
             </span>{" "}
             for Ads, Social Media Pages, YouTube — even with FREE tools
@@ -88,7 +88,7 @@ export default function AiVideosTrainingPage() {
         <section className="border-t border-border bg-card/40 px-4 py-10 sm:px-6 sm:py-14">
           <div className="mx-auto max-w-4xl">
             <h2 className="text-center font-display text-2xl font-extrabold tracking-tight sm:text-3xl">
-              Course <span className="text-gradient">Enrollment Details</span>
+              Course <span className="text-highlight">Enrollment Details</span>
             </h2>
             <p className="mt-2 text-center text-sm text-muted-foreground">
               Everything included in your enrollment.
