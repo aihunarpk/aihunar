@@ -1,17 +1,23 @@
 "use client";
 
 import React, { useState } from "react";
-import { Star } from "lucide-react";
-import { TESTIMONIALS } from "@/data/bootcamp";
+import { Quote } from "lucide-react";
+import { COMMUNITY_REVIEWS } from "@/data/bootcamp";
 import { SectionHeading } from "@/components/SectionHeading";
 
 const PAGE_SIZE = 3;
 
-/** 6-page paginated student testimonial carousel (18 student outcomes). */
+/** Real students' own words, taken from their community posts and messages. */
+const HIGHLIGHTS = COMMUNITY_REVIEWS.filter(
+  (rev): rev is (typeof COMMUNITY_REVIEWS)[number] & { quote: string } =>
+    Boolean(rev.quote),
+);
+
+/** Paginated slider of short quotes from real student reviews. */
 export function TestimonialsCarousel() {
   const [page, setPage] = useState(0);
-  const totalPages = Math.ceil(TESTIMONIALS.length / PAGE_SIZE);
-  const visibleItems = TESTIMONIALS.slice(
+  const totalPages = Math.ceil(HIGHLIGHTS.length / PAGE_SIZE);
+  const visibleItems = HIGHLIGHTS.slice(
     page * PAGE_SIZE,
     page * PAGE_SIZE + PAGE_SIZE
   );
@@ -20,35 +26,36 @@ export function TestimonialsCarousel() {
     <section className="px-4 py-20 sm:px-6">
       <div className="mx-auto max-w-6xl">
         <SectionHeading
-          eyebrow="Testimonials"
-          title="18 students. Real money. Real Pakistan."
+          eyebrow="Student Voices"
+          title="In their own words"
+          subtitle="Straight from our students' posts and messages, in English and Roman Urdu."
         />
 
         <div className="mt-10 grid gap-5 md:grid-cols-3">
           {visibleItems.map((item) => {
-            const initials = item.name
+            const initials = item.author
               .split(" ")
               .map((part) => part[0])
               .join("")
-              .slice(0, 2);
+              .slice(0, 2)
+              .toUpperCase();
 
             return (
               <div
-                key={item.name}
+                key={item.id}
                 className="flex flex-col rounded-2xl border border-border bg-white p-6"
               >
-                <div className="flex items-center justify-between">
-                  <div className="flex gap-0.5">
-                    {Array.from({ length: 5 }).map((_, idx) => (
-                      <Star
-                        key={idx}
-                        className="h-4 w-4 fill-yellow-400 text-yellow-400"
-                      />
-                    ))}
-                  </div>
-                  <div className="rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-bold text-emerald-700">
-                    💰 {item.earnings}
-                  </div>
+                <div className="flex items-center justify-between gap-2">
+                  <Quote className="h-6 w-6 fill-primary/10 text-primary" />
+                  {item.highlightMetric ? (
+                    <div className="rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-bold text-emerald-700">
+                      {item.highlightMetric}
+                    </div>
+                  ) : (
+                    <div className="rounded-full bg-secondary px-2.5 py-1 text-xs font-semibold text-muted-foreground">
+                      {item.tag}
+                    </div>
+                  )}
                 </div>
 
                 <p className="mt-4 flex-1 text-sm leading-relaxed text-foreground">
@@ -56,15 +63,15 @@ export function TestimonialsCarousel() {
                 </p>
 
                 <div className="mt-5 flex items-center gap-3 border-t border-border pt-4">
-                  <div className="gradient-brand flex h-10 w-10 items-center justify-center rounded-full font-display text-sm font-bold text-white">
+                  <div className="gradient-brand flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-display text-sm font-bold text-white">
                     {initials}
                   </div>
                   <div>
                     <div className="font-display text-sm font-bold">
-                      {item.name}
+                      {item.author}
                     </div>
                     <div className="text-xs text-muted-foreground">
-                      {item.role} · {item.city}
+                      {item.tag} · {item.handle}
                     </div>
                   </div>
                 </div>
@@ -73,7 +80,7 @@ export function TestimonialsCarousel() {
           })}
         </div>
 
-        <div className="mt-8 flex items-center justify-center gap-2">
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-2">
           {Array.from({ length: totalPages }).map((_, idx) => (
             <button
               key={idx}

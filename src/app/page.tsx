@@ -278,11 +278,10 @@ export default function HomePage() {
         <section className="px-4 pb-6 pt-4 sm:px-6 sm:pb-10">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="font-display text-xl font-bold leading-tight text-foreground sm:text-2xl md:text-3xl">
-              You won&apos;t learn alone.{" "}
               <span className="text-highlight">
-                {SLOTS_FILLED_TEXT} AI creators
+                {SLOTS_FILLED_TEXT} AI creators.
               </span>{" "}
-              are already inside.
+              <span className="whitespace-nowrap">One community.</span>
             </h2>
 
             <figure className="mt-6 overflow-hidden rounded-2xl border border-border bg-white shadow-lg ring-1 ring-black/5">
@@ -473,7 +472,7 @@ export default function HomePage() {
                   href="/aivideostraining"
                   className="gradient-brand mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02]"
                 >
-                  Lock In {SITE_CONFIG.pricePkrCode} Now{" "}
+                  Join {SITE_CONFIG.brandName} Today{" "}
                   <ArrowRight className="h-5 w-5" />
                 </Link>
 
@@ -695,7 +694,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 8. Paginated 18 Student Testimonials */}
+        {/* 8. Student quotes slider (real reviews) */}
         <TestimonialsCarousel />
 
         {/* 9. Outcomes + Dark Navy Bonus Box */}
