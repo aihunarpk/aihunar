@@ -6,6 +6,7 @@ import {
   Briefcase,
   Camera,
   CircleCheck,
+  CircleX,
   Clock,
   Crown,
   DollarSign,
@@ -55,7 +56,7 @@ const INCOME_ICONS = {
 const WHAT_YOU_GET = [
   {
     icon: MonitorPlay,
-    title: "8 Video Modules",
+    title: "10 Video Modules",
     description:
       "Recorded lessons with every module fully explained. You get the Google Drive link on your email to watch at your own pace.",
   },
@@ -71,6 +72,20 @@ const WHAT_YOU_GET = [
     description:
       "Learn directly from the mentor behind AI Hunar, with personal guidance when you get stuck.",
   },
+];
+
+const LEARNING_ALONE = [
+  "Random YouTube tutorials in the wrong order",
+  "Paying for AI tools without knowing how to use them",
+  "No one to check your work or answer questions",
+  "No clear idea how to find paying clients",
+];
+
+const WITH_AI_HUNAR = [
+  "10 modules in the right order, from zero to client-ready",
+  "Exact workflows, prompt formulas and templates",
+  "Lifetime WhatsApp community and personal mentor guidance",
+  "A clear path to your first paying client",
 ];
 
 export default function HomePage() {
@@ -350,6 +365,53 @@ export default function HomePage() {
                   </div>
                 </div>
               ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Two Ways To Learn */}
+        <section id="two-ways" className="px-4 py-16 sm:px-6 sm:py-20">
+          <div className="mx-auto max-w-5xl">
+            <SectionHeading
+              eyebrow="Two Ways To Learn"
+              title="Learn alone, or learn the system"
+            />
+
+            <div className="mt-10 grid gap-4 sm:gap-5 md:grid-cols-2">
+              <div className="rounded-2xl border border-border bg-white p-6 sm:p-8">
+                <h3 className="font-display text-lg font-bold text-muted-foreground sm:text-xl">
+                  Learning alone
+                </h3>
+                <ul className="mt-5 space-y-4">
+                  {LEARNING_ALONE.map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-start gap-3 text-sm leading-relaxed text-muted-foreground sm:text-base"
+                    >
+                      <CircleX className="mt-0.5 h-5 w-5 shrink-0 text-red-500/80" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="relative overflow-hidden rounded-2xl border border-navy bg-navy p-6 text-white shadow-glow sm:p-8">
+                <div className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-white/10 blur-3xl" />
+                <h3 className="relative font-display text-lg font-bold sm:text-xl">
+                  With {SITE_CONFIG.brandName}
+                </h3>
+                <ul className="relative mt-5 space-y-4">
+                  {WITH_AI_HUNAR.map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-start gap-3 text-sm leading-relaxed text-white/90 sm:text-base"
+                    >
+                      <CircleCheck className="mt-0.5 h-5 w-5 shrink-0 text-emerald-400" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
           </div>
         </section>
