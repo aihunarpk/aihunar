@@ -42,6 +42,8 @@ export interface CommunityReview {
   tag: string;
   dateLabel: string;
   highlightMetric?: string;
+  /** Screenshot of the original community post, served from /public. */
+  screenshot?: { src: string; width: number; height: number; alt: string };
 }
 
 export interface FaqItem {
@@ -423,6 +425,12 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     tag: "Student Result",
     dateLabel: "2 days ago",
     highlightMetric: "Full Ad Shipped",
+    screenshot: {
+      src: "/proof/review-hafiz-muhammad-ramzan.webp",
+      width: 1280,
+      height: 981,
+      alt: "Community post by Hafiz Muhammad Ramzan thanking Sir Saad and sharing his practice AI video",
+    },
   },
   {
     id: "rev-2",

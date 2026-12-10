@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowDown,
@@ -19,7 +20,6 @@ import {
   Zap,
 } from "lucide-react";
 import { Accordion } from "@/components/Accordion";
-import { CommunityPreviewCard } from "@/components/CommunityPreviewCard";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -241,8 +241,25 @@ export default function HomePage() {
               </span>
             </h2>
 
-            <div className="mt-4">
-              <CommunityPreviewCard />
+            <figure className="mt-6 overflow-hidden rounded-2xl border border-border bg-white shadow-lg ring-1 ring-black/5">
+              <Image
+                src="/proof/community.webp"
+                alt="Our private community feed with pinned announcements, giveaway winners and student order posts"
+                width={1390}
+                height={1132}
+                sizes="(min-width: 768px) 768px, 100vw"
+                className="h-auto w-full"
+              />
+            </figure>
+            <div className="mt-3 flex items-center justify-center gap-2 text-xs font-medium text-muted-foreground">
+              Community hosted on
+              <Image
+                src="/proof/skool-logo.png"
+                alt="Skool"
+                width={400}
+                height={133}
+                className="h-4 w-auto"
+              />
             </div>
 
             <div className="mt-5 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -345,26 +362,15 @@ export default function HomePage() {
 
             <div className="mt-10 grid gap-6 sm:grid-cols-2 sm:gap-8">
               <figure className="mx-auto flex w-full max-w-sm flex-col items-center">
-                <div className="w-full overflow-hidden rounded-2xl border border-border bg-white p-5 shadow-lg ring-1 ring-black/5">
-                  <div className="flex items-center justify-between">
-                    <span className="rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-bold text-emerald-700">
-                      Creator Bonus Payout
-                    </span>
-                    <span className="text-xs text-muted-foreground">
-                      Facebook Monetization
-                    </span>
-                  </div>
-                  <div className="mt-4 rounded-xl bg-secondary/60 p-4">
-                    <div className="text-xs text-muted-foreground">
-                      Monthly Bonus Earned
-                    </div>
-                    <div className="text-gradient mt-1 font-display text-4xl font-extrabold">
-                      $194.20
-                    </div>
-                    <div className="mt-2 text-xs text-emerald-700">
-                      ✓ 100% AI-generated faceless reels
-                    </div>
-                  </div>
+                <div className="w-full overflow-hidden rounded-2xl border border-border bg-black shadow-lg ring-1 ring-black/5">
+                  <Image
+                    src="/proof/student-earnings.webp"
+                    alt="Student WhatsApp message showing $194.02 Facebook creator earnings from extra bonus"
+                    width={853}
+                    height={1844}
+                    sizes="(min-width: 640px) 384px, 100vw"
+                    className="h-auto max-h-[560px] w-full object-cover object-top"
+                  />
                 </div>
                 <figcaption className="mt-4 text-center text-sm leading-relaxed text-muted-foreground">
                   Student earned $194 just from Extra Bonus from Facebook with
@@ -468,6 +474,16 @@ export default function HomePage() {
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
                   {featuredReview.note}
                 </p>
+                {featuredReview.screenshot && (
+                <Image
+                  src={featuredReview.screenshot.src}
+                  alt={featuredReview.screenshot.alt}
+                  width={featuredReview.screenshot.width}
+                  height={featuredReview.screenshot.height}
+                  sizes="(min-width: 1024px) 960px, 100vw"
+                  className="mt-4 h-auto w-full rounded-xl border border-border"
+                />
+                )}
                 <div className="mt-4 flex items-center justify-between border-t border-border pt-4 text-xs text-muted-foreground">
                   <span className="font-semibold text-foreground">
                     {featuredReview.author}{" "}
