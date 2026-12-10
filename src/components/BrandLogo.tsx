@@ -4,11 +4,11 @@ interface BrandLogoProps {
   className?: string;
 }
 
-/** Geometric AI Hunar icon mark matching the blue-to-cyan brand gradient. */
+/** Geometric AI Hunar icon mark matching the navy brand gradient. */
 export function BrandLogo({ className = "h-9 w-9" }: BrandLogoProps) {
   return (
     <div
-      className={`gradient-brand relative inline-flex shrink-0 items-center justify-center rounded-xl text-white shadow-sm ${className}`}
+      className={`gradient-brand relative inline-flex shrink-0 items-center justify-center rounded-xl text-white shadow-sm ring-1 ring-white/25 ${className}`}
       aria-hidden="true"
     >
       <svg

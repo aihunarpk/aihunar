@@ -8,21 +8,21 @@
   --card-foreground: #0c172f;
   --popover: #ffffff;
   --popover-foreground: #0c172f;
-  --primary: #2b62ef;
+  --primary: #011141;
   --primary-foreground: #ffffff;
   --secondary: #ecf3f8;
   --secondary-foreground: #0c172f;
   --muted: #ecf3f8;
   --muted-foreground: #535f6f;
-  --accent: #00bad2;
-  --accent-foreground: #030920;
+  --accent: #011141;
+  --accent-foreground: #ffffff;
   --destructive: #ee0f1f;
   --destructive-foreground: #ffffff;
   --border: #dfe5ed;
   --input: #dfe5ed;
-  --ring: #2b62ef;
+  --ring: #011141;
   --navy: #0c172f;
-  --cyan: #00bad2;
+  --cyan: #011141;
   --gold: #fab72a;
 }
 
@@ -89,26 +89,26 @@ body {
 }
 
 .gradient-brand {
-  background-image: linear-gradient(135deg, #2563eb, #06b6d4);
+  background-image: linear-gradient(135deg, #011141, #0d2266);
 }
 
 .text-gradient {
   color: transparent;
-  background-image: linear-gradient(135deg, #2563eb, #06b6d4);
+  background-image: linear-gradient(135deg, #011141, #0d2266);
   -webkit-background-clip: text;
   background-clip: text;
 }
 
 .shadow-glow {
-  box-shadow: 0 20px 60px -20px #2563eb73;
+  box-shadow: 0 20px 60px -20px #01114166;
 }
 
 .ring-brand {
-  box-shadow: 0 0 0 1px #2563eb26, 0 10px 30px -12px #2563eb40;
+  box-shadow: 0 0 0 1px #01114126, 0 10px 30px -12px #01114140;
 }
 
 .hover\:ring-brand:hover {
-  box-shadow: 0 0 0 1px #2563eb26, 0 10px 30px -12px #2563eb40;
+  box-shadow: 0 0 0 1px #01114126, 0 10px 30px -12px #01114140;
 }
 
 .bg-navy {

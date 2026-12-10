@@ -58,7 +58,7 @@ export function UrgencyOfferModal() {
         className="relative w-full max-w-md overflow-hidden rounded-2xl bg-white shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="relative bg-gradient-to-r from-purple-600 to-blue-600 px-5 py-4 pr-14">
+        <div className="relative bg-gradient-to-r from-[#011141] to-[#0d2266] px-5 py-4 pr-14">
           <h2
             id="urgency-modal-title"
             className="text-base font-bold leading-snug text-white sm:text-lg"
@@ -102,11 +102,11 @@ export function UrgencyOfferModal() {
             {SLOTS_FILLED_TEXT} members have already joined{" "}
             {SITE_CONFIG.bootcampName}, and due to high demand we are preparing
             to adjust the cohort fee. Right now enrollment is still{" "}
-            <span className="inline-block rounded-full bg-blue-100 px-2 py-0.5 text-xs font-bold text-blue-700">
+            <span className="inline-block rounded-full bg-navy/10 px-2 py-0.5 text-xs font-bold text-navy">
               {SITE_CONFIG.pricePkrCode}
             </span>{" "}
             with no change until{" "}
-            <span className="inline-block rounded-full bg-blue-100 px-2 py-0.5 text-xs font-bold text-blue-700">
+            <span className="inline-block rounded-full bg-navy/10 px-2 py-0.5 text-xs font-bold text-navy">
               {formattedDate}
             </span>
             .
@@ -114,7 +114,7 @@ export function UrgencyOfferModal() {
 
           <p className="text-sm leading-relaxed text-gray-700">
             After the deadline, the fee increases directly to{" "}
-            <span className="inline-block rounded-full bg-blue-100 px-2 py-0.5 text-xs font-bold text-blue-700">
+            <span className="inline-block rounded-full bg-navy/10 px-2 py-0.5 text-xs font-bold text-navy">
               {SITE_CONFIG.nextPricePkrFormatted}
             </span>{" "}
             to keep mentor feedback responsive for every student.
@@ -138,7 +138,7 @@ export function UrgencyOfferModal() {
           <Link
             href="/enroll"
             onClick={() => setOpen(false)}
-            className="block w-full rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 px-4 py-3 text-center text-sm font-bold text-white shadow-lg transition hover:brightness-110 active:scale-[0.98] sm:text-base"
+            className="block w-full rounded-xl bg-gradient-to-r from-[#011141] to-[#0d2266] px-4 py-3 text-center text-sm font-bold text-white shadow-lg transition hover:brightness-110 active:scale-[0.98] sm:text-base"
           >
             👉 Enroll Now &amp; Secure Your Seat
           </Link>

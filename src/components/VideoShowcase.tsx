@@ -41,7 +41,7 @@ export function VideoShowcase({
       aria-label={`Play ${title}`}
       className="group relative flex aspect-video w-full cursor-pointer flex-col items-center justify-center overflow-hidden bg-navy text-white"
     >
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(37,99,235,0.45),transparent_55%),radial-gradient(circle_at_80%_75%,rgba(6,182,212,0.35),transparent_55%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(255,255,255,0.10),transparent_55%),radial-gradient(circle_at_80%_75%,rgba(255,255,255,0.06),transparent_55%)]" />
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:36px_36px]" />
 
       {/* Top Overlay Bar */}
@@ -58,7 +58,7 @@ export function VideoShowcase({
           </div>
         </div>
         <span className="hidden items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-[11px] font-semibold text-white/90 backdrop-blur sm:inline-flex">
-          <Sparkles className="h-3 w-3 text-cyan" />
+          <Sparkles className="h-3 w-3 text-gold" />
           {badgeText}
         </span>
       </div>
