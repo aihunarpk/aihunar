@@ -498,11 +498,11 @@ export default function HomePage() {
               </article>
             )}
 
-            <div className="mx-auto mt-6 grid max-w-5xl gap-5 sm:grid-cols-2">
-              {gridReviews.slice(0, 6).map((rev) => (
+            <div className="mx-auto mt-6 max-w-5xl columns-1 gap-5 sm:columns-2">
+              {gridReviews.map((rev) => (
                 <article
                   key={rev.id}
-                  className="flex flex-col justify-between overflow-hidden rounded-2xl border border-border bg-white p-5 shadow-sm transition hover:shadow-md"
+                  className="mb-5 flex break-inside-avoid flex-col justify-between overflow-hidden rounded-2xl border border-border bg-white p-5 shadow-sm transition hover:shadow-md"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">

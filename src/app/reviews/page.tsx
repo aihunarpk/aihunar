@@ -28,11 +28,11 @@ export default function ReviewsPage() {
               subtitle={`Verified highlights from our ${SLOTS_FILLED_TEXT} creator community at ${SITE_CONFIG.brandName}.`}
             />
 
-            <div className="mt-10 grid gap-5 sm:grid-cols-2">
+            <div className="mt-10 columns-1 gap-5 sm:columns-2">
               {COMMUNITY_REVIEWS.map((rev) => (
                 <article
                   key={rev.id}
-                  className="flex flex-col justify-between rounded-2xl border border-border bg-white p-6 shadow-sm transition hover:shadow-md"
+                  className="mb-5 flex break-inside-avoid flex-col justify-between rounded-2xl border border-border bg-white p-6 shadow-sm transition hover:shadow-md"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
