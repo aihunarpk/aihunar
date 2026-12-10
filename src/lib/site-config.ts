@@ -34,7 +34,8 @@ export const SITE_CONFIG = {
   whatsappSupportNumber: "923068187063",
   whatsappVerifyPhone: "923068187063",
   whatsappDisplayPhone: "0306 8187063",
-  supportEmail: "support@aipulse.com",
+  phoneTel: "+923068187063",
+  supportEmail: "aihunar.pk@gmail.com",
   mentorName: "AI Hunar Mentors",
 
   // YouTube Video IDs (replace with your own VSL / intro video IDs)
