@@ -503,6 +503,16 @@ export default function HomePage() {
                     <p className="mt-2 text-xs leading-relaxed text-muted-foreground sm:text-sm">
                       {rev.note}
                     </p>
+                    {rev.screenshot && (
+                      <Image
+                        src={rev.screenshot.src}
+                        alt={rev.screenshot.alt}
+                        width={rev.screenshot.width}
+                        height={rev.screenshot.height}
+                        sizes="(min-width: 640px) 480px, 100vw"
+                        className="mt-3 h-auto w-full rounded-xl border border-border"
+                      />
+                    )}
                   </div>
                   <div className="mt-4 flex items-center justify-between border-t border-border/70 pt-3 text-xs text-muted-foreground">
                     <span className="font-semibold text-foreground">
