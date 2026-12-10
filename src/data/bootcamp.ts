@@ -27,20 +27,14 @@ export interface RoadmapStep {
   description: string;
 }
 
-export interface TestimonialItem {
-  name: string;
-  city: string;
-  role: string;
-  quote: string;
-  earnings: string;
-}
-
 export interface CommunityReview {
   id: string;
   author: string;
   handle: string;
   title: string;
   note: string;
+  /** Short line in the student's own words (from their post), used in the highlights slider. */
+  quote?: string;
   tag: string;
   dateLabel: string;
   highlightMetric?: string;
@@ -270,163 +264,17 @@ export const ROADMAP_STEPS: RoadmapStep[] = [
   },
 ];
 
-export const TESTIMONIALS: TestimonialItem[] = [
-  {
-    name: "Ahmed Raza",
-    city: "Karachi",
-    role: "Freelancer",
-    quote:
-      "First time a practical skill started paying back immediately. Earned Rs. 45K in my very first month.",
-    earnings: "Rs. 45K",
-  },
-  {
-    name: "Fatima Sheikh",
-    city: "Lahore",
-    role: "Student",
-    quote:
-      "Started the bootcamp and signed a local skincare brand within 3 weeks. Mind blown!",
-    earnings: "Rs. 28K",
-  },
-  {
-    name: "Bilal Ahmed",
-    city: "Islamabad",
-    role: "Business Owner",
-    quote:
-      "Learned it for my own e-commerce store, now I also produce ad sets for clients. Game changer.",
-    earnings: "$1.2K",
-  },
-  {
-    name: "Ayesha Khan",
-    city: "Karachi",
-    role: "Creator",
-    quote:
-      "The faceless influencer module is gold. Hit 80K+ followers in just 2 months of consistent uploads.",
-    earnings: "80K +",
-  },
-  {
-    name: "Hassan Ali",
-    city: "Faisalabad",
-    role: "Beginner",
-    quote:
-      "Started from zero. Everything is explained step-by-step in simple language so you can execute right away.",
-    earnings: "Rs. 35K",
-  },
-  {
-    name: "Maria Tariq",
-    city: "Multan",
-    role: "Freelancer",
-    quote:
-      "Landed a recurring brand retainer locked at $800/month. Easily the best ROI decision this year.",
-    earnings: "$800",
-  },
-  {
-    name: "Usman Javed",
-    city: "Rawalpindi",
-    role: "Student",
-    quote:
-      "Zero fluff, 100% screen-share execution. Every workflow is shown click by click.",
-    earnings: "Rs. 52K",
-  },
-  {
-    name: "Zainab Iqbal",
-    city: "Lahore",
-    role: "Creator",
-    quote:
-      "AI product shots transformed my portfolio page. Brands now reach out to me directly.",
-    earnings: "Rs. 65K",
-  },
-  {
-    name: "Sana Khan",
-    city: "Karachi",
-    role: "Freelancer",
-    quote:
-      "Closed Rs. 28K worth of creative work in my first week applying the outreach scripts.",
-    earnings: "Rs. 28K",
-  },
-  {
-    name: "Talha Mehmood",
-    city: "Peshawar",
-    role: "Business Owner",
-    quote:
-      "Cut my e-commerce brand's video ad production cost by 70% while shipping twice as fast.",
-    earnings: "Saved 70%",
-  },
-  {
-    name: "Rabia Aslam",
-    city: "Sialkot",
-    role: "Beginner",
-    quote:
-      "The community and mentor feedback loop is super supportive. Doubts get cleared fast.",
-    earnings: "Rs. 22K",
-  },
-  {
-    name: "Imran Qureshi",
-    city: "Karachi",
-    role: "Dollar Earner",
-    quote:
-      "Closed a $2K/month international client retainer using the UGC ad pipeline from Module 06.",
-    earnings: "$2K/mo",
-  },
-  {
-    name: "Hira Yousuf",
-    city: "Lahore",
-    role: "Student",
-    quote:
-      "In my final semester and earning more from AI video ads than a typical starter internship.",
-    earnings: "Rs. 38K",
-  },
-  {
-    name: "Saad Anwar",
-    city: "Karachi",
-    role: "Freelancer",
-    quote:
-      "Much better than waiting on crowded freelance marketplaces — direct brand outreach works.",
-    earnings: "$1.5K",
-  },
-  {
-    name: "Nimra Hassan",
-    city: "Islamabad",
-    role: "Creator",
-    quote:
-      "AI avatar ads are still wide open locally. Early movers are capturing huge demand.",
-    earnings: "Rs. 70K",
-  },
-  {
-    name: "Hamza Tariq",
-    city: "Lahore",
-    role: "Beginner",
-    quote:
-      "Most cloud tools run right from a browser or mobile phone — you don't need an expensive rig.",
-    earnings: "Rs. 18K",
-  },
-  {
-    name: "Aisha Noor",
-    city: "Karachi",
-    role: "Dollar Earner",
-    quote:
-      "The Wise & Payoneer international payout setup guide saved me weeks of guesswork.",
-    earnings: "$900",
-  },
-  {
-    name: "Faisal Mehboob",
-    city: "Multan",
-    role: "Business Owner",
-    quote:
-      "I now produce all my store's social video ads in-house and saved 80% of our agency spend.",
-    earnings: "Saved 80%",
-  },
-];
-
 export const COMMUNITY_REVIEWS: CommunityReview[] = [
   {
     id: "rev-1",
     author: "Hafiz Muhammad Ramzan",
-    handle: "@ramzan_ai",
-    title: "From Struggling With Prompts to End-to-End AI Video Ads",
-    note: "Getting consistent results from AI tools used to feel impossible. With the step-by-step character consistency, scripting, and voiceover workflows inside AI Hunar, I just shipped my first full commercial video.",
+    handle: "Community post",
+    title: "AI Felt Impossible. Now I Make Full AI Videos Myself.",
+    note: "AI se accurate results lena Hafiz Ramzan ke liye ek real challenge tha. Sir Saad ke simple teaching style ki wajah se Hafiz Ramzan ne character consistency, powerful scripting, voiceover aur end-to-end AI video banana khud seekh liya. Neeche wali video practice ke dauran banayi gayi.",
+    quote: "Ab character consistency, powerful scripting, accurate voiceover aur end-to-end AI video creation khud handle kar raha hun.",
     tag: "Student Result",
     dateLabel: "2 days ago",
-    highlightMetric: "Full Ad Shipped",
+    highlightMetric: "End-to-End AI Video",
     screenshot: {
       src: "/proof/review-hafiz-muhammad-ramzan.webp",
       width: 1280,
@@ -437,12 +285,13 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
   {
     id: "rev-2",
     author: "Sadiq Rahman",
-    handle: "@sadiq_creates",
-    title: "I Never Thought I'd Learn to Create AI Videos… But Look at What I Made!",
-    note: "I joined with so many questions about how to make an AI video. Then someone told me: complete every module, watch the lectures carefully, and practice along the way. Just 3 modules in, I'm already turning my ideas into reality.",
+    handle: "Community post",
+    title: "3 Modules In, and My Ideas Are Turning Into AI Videos",
+    note: "Sadiq joined with a hundred questions about how AI videos even work. One simple piece of advice changed everything: finish every module, watch carefully and practice along. Now at Module 3, Sadiq is already turning ideas into real AI videos.",
+    quote: "I never thought I'd learn to create AI videos… but look at what I made!",
     tag: "Student Result",
     dateLabel: "4 days ago",
-    highlightMetric: "Module 03 Win",
+    highlightMetric: "Module 3 Win",
     screenshot: {
       src: "/proof/review-sadiq-rahman.webp",
       width: 766,
@@ -454,8 +303,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-whatsapp-lectures",
     author: "New student",
     handle: "via WhatsApp",
-    title: "\"Perfect and Easy to Understand Presentation\"",
-    note: "Listened to just two lectures and loved them. \"I never enjoyed listening to anything before, but your lectures use such comfortable, easy language. Really appreciated.\"",
+    title: "“Boht Perfect Aur Easy Presentation Thi”",
+    note: "Sirf do lectures ke baad is student ne mentor ko seedha WhatsApp kiya: pehle kabhi kuch sun-na acha nahi lagta tha, lekin ye lectures itni comfortable aur easy language mein hain ke boht maza aaya.",
+    quote: "Abi may nay ap k 2 lectures sunay hain, boht hi maza aya. Boht perfect or easy to understand presentation thi.",
     tag: "Learning Experience",
     dateLabel: "Today",
     screenshot: {
@@ -469,11 +319,12 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-repeated-client",
     author: "Hasaan Ajmal",
     handle: "Community post",
-    title: "Repeated Client — Alhamdulillah!",
-    note: "Hasaan Ajmal ka feedback: Client ko pehli video itni pasand aayi ke unhone same day 2nd video ka order de diya — Allah ke karam se repeated client mil gaya. AI Hunar bootcamp se seekhe hue skills directly real client work mein convert ho rahe hain.",
+    title: "Client Loved Video #1, Then Ordered Video #2",
+    note: "Hasaan ke client ko pehli AI video itni pasand aayi ke unhone dusri video ka order bhi de diya. Alhamdulillah, AI Hunar mein seekhi hui skill ab repeat client work la rahi hai.",
+    quote: "Client ko 1st video inti pasand aai or aj Allah ky karam se 2nd video ka order diya client ny.",
     tag: "Client Work",
     dateLabel: "",
-    highlightMetric: "2x Order",
+    highlightMetric: "Repeat Order",
     screenshot: {
       src: "/proof/reviews/repeated-client.webp",
       width: 767,
@@ -485,8 +336,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-international-order",
     author: "Bushra Bano",
     handle: "Community post",
-    title: "First Order from International Customer",
-    note: "Bushra Bano ka feedback: Alhamdulillah! Sirf 3 modules complete karne ke baad unhe pehla international customer mila — course fee se double se zyada income earn ki. Sir Saad ki guidance ne unhe international level par confidently kaam karne ke qaabil banaya.",
+    title: "First International Order, After Just 3 Modules",
+    note: "Alhamdulillah! Sirf teen modules seekh kar aur practice karke Bushra ne apna pehla international order liya, aur course fee se double se zyada kama bhi liya. Unke alfaaz mein, ye sirf ek order nahi, is baat ka saboot hai ke khud par invest karna kaam karta hai.",
+    quote: "I have already earned more than double the amount I invested in my course fee, after learning and practicing just three modules.",
     tag: "Student Result",
     dateLabel: "",
     highlightMetric: "2x Fee Earned",
@@ -501,8 +353,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-zabardast-course",
     author: "Babar Zafar",
     handle: "Community post",
-    title: "Zabardast Learning Course",
-    note: "Babar Zafar ka feedback: saari modules ke videos bohot achi tarah asaan language mein samjhe gaye hain — Mashallah! Zabardast learning course hai.",
+    title: "Har Module, Asaan Zubaan Mein",
+    note: "Babar Zafar ke mutabiq har module ki videos bohot asaan language mein samjhayi gayi hain. Unka verdict: Mashallah, zabardast learning course!",
+    quote: "AI modules video ko bhot achi tarah asaan language mein samjhya hay. Mashallah!! Zaberdast learning course hai.",
     tag: "Course Quality",
     dateLabel: "",
     screenshot: {
@@ -516,8 +369,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-excellent-experience",
     author: "Allah Bachaya",
     handle: "Community post",
-    title: "Excellent Experience So Far",
-    note: "Allah Bachaya ka feedback: pehle do lectures highly informative rahe — AI tools aur techniques clear aur practical tareeqe se samjhe gaye. Engaging teaching approach ne learning genuinely enjoyable bana di — great work AI Hunar team!",
+    title: "Two Lectures In, Already Using Real AI Tools",
+    note: "Allah Bachaya found the first two lectures clear, practical and genuinely enjoyable, and has already picked up several AI tools and techniques for real-world projects.",
+    quote: "I've already learned several valuable AI tools and techniques that are directly applicable to real-world projects.",
     tag: "Feedback",
     dateLabel: "",
     screenshot: {
@@ -531,8 +385,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-right-place",
     author: "Jaffer Hussain",
     handle: "Community post",
-    title: "AI Learning — Right Place",
-    note: "Jaffer Hussain ne enroll ke baad kaha: social media pe research karne ke baad confirm hua ke ye AI seekhne ke liye bilkul sahi jagah hai — amazing knowledge mil rahi hai.",
+    title: "Researched Everywhere. Chose AI Hunar.",
+    note: "Jaffer ne enroll karne se pehle social media par khoob research ki. Ab Jaffer khush hain ke AI seekhne ke liye bilkul sahi jagah mil gayi.",
+    quote: "After researching on social media, I am very happy that I am in the right place. Amazing knowledge for learning AI.",
     tag: "New Student",
     dateLabel: "",
     screenshot: {
@@ -546,8 +401,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-best-teacher",
     author: "Muhammad Bilal",
     handle: "Direct message",
-    title: "Best Teacher — Pure Soul",
-    note: "Muhammad Bilal ne mentor ko 'best teacher' aur 'pure soul' kaha — pehle copywriting course ka experience aur ab AI bootcamp dono se bohot kuch seekha.",
+    title: "“Best Teacher, Pure Soul”",
+    note: "Muhammad Bilal ne pehle mentor ka copywriting course bhi liya tha. Unke mutabiq woh zyada mehenga tha, lekin is AI course mein us se kahin zyada mehnat ki gayi hai.",
+    quote: "You are best teacher pure soul. Once again thank you so much sir for this.",
     tag: "Mentorship",
     dateLabel: "",
     screenshot: {
@@ -561,8 +417,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-first-ad-order",
     author: "Naveed Ahmad",
     handle: "Community post",
-    title: "First AI Ad Order",
-    note: "Student ne apna pehla paid AI ad order close kiya — seekha hua skill direct income mein convert hua.",
+    title: "Alhamdulillah, First AI Ad Order Done!",
+    note: "Naveed ne apna pehla paid AI ad order close kiya, aur mentor ki us support ka shukriya ada kiya jo WhatsApp par bhi milti rahi.",
+    quote: "Alhamdulillah, I got my first AI ad order. I am grateful to you for your support and guidance even on WhatsApp.",
     tag: "Client Work",
     dateLabel: "",
     highlightMetric: "First Paid Order",
@@ -577,8 +434,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-lectures-easy",
     author: "Ubaid Ahmed",
     handle: "Community post",
-    title: "Lectures Easy to Follow",
-    note: "Module 2 ka LLM lecture simple aur clear laga — beginners ke liye bhi samajhna asaan.",
+    title: "Even the LLM Lecture Was Easy",
+    note: "Module 2 ka LLM lecture sunne mein technical lagta hai, lekin Ubaid ko ye informative aur samajhne mein bilkul asaan laga.",
+    quote: "Module 2, Lecture 1 LLM was very informative and easy to understand. I really enjoyed the lecture and learned a lot from it.",
     tag: "Course Quality",
     dateLabel: "",
     screenshot: {
@@ -592,8 +450,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-realistic-creation",
     author: "Tarique Nazar",
     handle: "Community post",
-    title: "First Realistic AI Creation",
-    note: "4th lecture ke baad realistic AI visuals banane shuru — practical results, sirf theory nahi.",
+    title: "From Entertainment to Realistic AI Creations",
+    note: "Pehle Tarique ke liye AI sirf entertainment tha. 4th lecture ki pehli video ke baad samajh aaya ke AI kitna realistic kaam kar sakta hai, aur phir bani pehli realistic AI creation.",
+    quote: "Ab tk AI ko sirf entertainment k lye use kr rha tha… aaj AI ka thek se pta chla k ye kis hd tk realistic hoskti ha.",
     tag: "Student Result",
     dateLabel: "",
     screenshot: {
@@ -607,8 +466,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-happy-part",
     author: "Mohsan Nazeer",
     handle: "Community post",
-    title: "Happy to Be Part of It",
-    note: "Long-term plan lene ke baad community mein active participation aur clear faida.",
+    title: "“Bohat Faida Hua”",
+    note: "Mohsan ne long-term plan liya, aur unke mutabiq bootcamp ka hissa ban kar bohot faida hua. Aage aur bhi dil se participate karne ka irada hai, InshaAllah.",
+    quote: "AI Hunar AI boot mein hissa lainy sy mjhy bohat faida howa, ab or dill sy participate karain gai Insha Allah.",
     tag: "Community",
     dateLabel: "",
     screenshot: {
@@ -622,8 +482,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-mentor-support",
     author: "Ubaid Ahmed",
     handle: "Community post",
-    title: "Mentor Support That Cares",
-    note: "Mentor guidance aur support ki wajah se students ka confidence aur speed dono barhi.",
+    title: "A Mentor Who Lifts Everyone Up",
+    note: "Ubaid noticed how the mentor keeps reminding students to support one another. As Ubaid puts it, the students should be the ones saying thank you, because they're learning so much from the guidance.",
+    quote: "We are learning so much because of your guidance. In fact we should be the ones thanking you.",
     tag: "Mentorship",
     dateLabel: "",
     screenshot: {
@@ -637,8 +498,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-2-din",
     author: "Adrish Qureshi",
     handle: "Community post",
-    title: "2 Din Mein Hi Maza Aa Gaya",
-    note: "Naye student ko har lecture mein maza aa raha hai — kaafi kuch aisa seekha jo pehle pata hi nahi tha.",
+    title: "Sirf 2 Din, Aur Har Lecture Mein Maza",
+    note: "Adrish ne sirf do din pehle join kiya, aur har lecture mein maza aa raha hai. Bohot kuch aisa seekhne ko mil raha hai jo pehle pata hi nahi tha.",
+    quote: "Har lecture me maza araha hy. Bht kch smjhaya jaraha hy jo aaj sy pehly mujhy pata tk nhi tha.",
     tag: "New Student",
     dateLabel: "",
     screenshot: {
@@ -652,8 +514,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-best-investment",
     author: "Zahid Ghafoor",
     handle: "Community post",
-    title: "Best Investment I Made This Year!",
-    note: "Sirf 2 modules dekhne ke baad student keh raha hai ye investment har penny ke qabil — realistic teaching ne motivation double kar di.",
+    title: "“Worth Every Penny,” After Just 2 Modules",
+    note: "Zahid ne 10 mein se sirf 2 modules dekhe hain, aur unke mutabiq ye saal ki best investment hai. Realistic aur effective teaching ne baqi course ke liye excitement aur barha di.",
+    quote: "Even after going through just two out of the ten modules, I can confidently say that this investment was worth every penny.",
     tag: "Best Investment",
     dateLabel: "",
     screenshot: {
@@ -667,8 +530,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-first-ad-office",
     author: "Rao Tarique Nazar",
     handle: "Community post",
-    title: "1st Ad — AI Model in a Real Office",
-    note: "Student ne apna pehla AI ad banaya — cousin ke real office mein AI model place karke professional result nikala.",
+    title: "First Ad: An AI Model in a Real Office",
+    note: "Rao Tarique ne apna pehla AI ad banaya, aur AI model ko apne cousin ke asli office mein place karke professional result nikala.",
+    quote: "My first ad, in my cousin's office. I mean AI model in a real office!",
     tag: "Student Result",
     dateLabel: "",
     screenshot: {
@@ -682,8 +546,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-worth-it",
     author: "Eman Qasim",
     handle: "Community comment",
-    title: "Definitely Worth the Investment",
-    note: "Online buying thoda risky lagta hai, lekin ye course definitely worth it hai. Abhi join kiya aur is journey ka part banke excited hun.",
+    title: "Online Buying Feels Risky. This Was Worth It.",
+    note: "Eman admits buying anything online feels a little risky, but says this course is definitely worth it, and is excited to be part of the journey.",
+    quote: "Buying something online always feels a little risky, but I think this course is definitely worth it.",
     tag: "New Student",
     dateLabel: "",
     screenshot: {
@@ -697,8 +562,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-teaching-style",
     author: "Student",
     handle: "WhatsApp",
-    title: "Teaching Style Zabardast",
-    note: "Student ka kehna hai teaching style bohot zabardast hai — apne doston aur students ko bhi refer karne ka irada.",
+    title: "Teaching Style Itna Acha, Referrals Pakke",
+    note: "Is student ko teaching style itna zabardast laga ke ab doosre students ko bhi AI Hunar refer karne ka irada hai.",
+    quote: "Apki teaching style bhot zabardast ha. In sha Allah me or student refer krunga apki trff.",
     tag: "Course Quality",
     dateLabel: "",
     screenshot: {
@@ -712,8 +578,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-informative",
     author: "Amara Arshad",
     handle: "Community post",
-    title: "Informative",
-    note: "Student ne feedback diya ke guide bohot acha aur detail mein samjhaya gaya — har koi itni depth se nahi batata.",
+    title: "Itni Detail Koi Nahi Batata",
+    note: "Amara ke mutabiq guidance bohot achi hai, aur har cheez itni detail mein samjhayi jati hai jitni har koi nahi batata.",
+    quote: "Bhttt acha guide kr rehy Saad, hr koi itna detail mein ni btata.",
     tag: "Course Quality",
     dateLabel: "",
     screenshot: {
@@ -727,8 +594,9 @@ export const COMMUNITY_REVIEWS: CommunityReview[] = [
     id: "rev-thankful",
     author: "Sadam Hussain",
     handle: "Community post",
-    title: "Thankful to Sir",
-    note: "Student ne mentor ka shukriya ada kiya — bootcamp se bohot kuch seekhne ko mil raha hai aur guidance ki wajah se hamesha khush rehne ki dua.",
+    title: "Shukriya Aur Duaein, Sir Ke Liye",
+    note: "Sadam ne mentor ka dil se shukriya ada kiya. Bootcamp se bohot kuch seekhne ko mil raha hai, aur unhone mentor ke liye sehat aur khushi ki dua ki.",
+    quote: "Thanks sir. Allah apko sahat ata frmay, ap sy boht kuch seekhny ko mil rha hy.",
     tag: "Mentorship",
     dateLabel: "",
     screenshot: {

@@ -139,7 +139,7 @@ export function UrgencyOfferModal() {
             onClick={() => setOpen(false)}
             className="block w-full rounded-xl bg-gradient-to-r from-[#011141] to-[#0d2266] px-4 py-3 text-center text-sm font-bold text-white shadow-lg transition hover:brightness-110 active:scale-[0.98] sm:text-base"
           >
-            👉 Lock In {SITE_CONFIG.pricePkrCode} Now
+            👉 Join {SITE_CONFIG.brandName} Today
           </Link>
 
           <p className="text-center text-xs text-gray-500">
