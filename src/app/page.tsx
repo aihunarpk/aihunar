@@ -379,26 +379,15 @@ export default function HomePage() {
               </figure>
 
               <figure className="mx-auto flex w-full max-w-sm flex-col items-center">
-                <div className="w-full overflow-hidden rounded-2xl border border-border bg-white p-5 shadow-lg ring-1 ring-black/5">
-                  <div className="flex items-center justify-between">
-                    <span className="rounded-full bg-primary/10 px-2.5 py-1 text-xs font-bold text-primary">
-                      Viral Reach Insights
-                    </span>
-                    <span className="text-xs text-muted-foreground">
-                      AI Podcast Niche
-                    </span>
-                  </div>
-                  <div className="mt-4 rounded-xl bg-secondary/60 p-4">
-                    <div className="text-xs text-muted-foreground">
-                      Single Video Views
-                    </div>
-                    <div className="text-gradient mt-1 font-display text-4xl font-extrabold">
-                      2.8M+
-                    </div>
-                    <div className="mt-2 text-xs text-primary">
-                      ↑ 94% non-follower discovery
-                    </div>
-                  </div>
+                <div className="w-full overflow-hidden rounded-2xl border border-border bg-black shadow-lg ring-1 ring-black/5">
+                  <Image
+                    src="/proof/student-viral.webp"
+                    alt="Student WhatsApp message showing an AI podcast reel with 2,824,240 views"
+                    width={853}
+                    height={1844}
+                    sizes="(min-width: 640px) 384px, 100vw"
+                    className="h-auto max-h-[560px] w-full object-cover object-top"
+                  />
                 </div>
                 <figcaption className="mt-4 text-center text-sm leading-relaxed text-muted-foreground">
                   2.8M views on single video — AI Podcast Videos getting huge
