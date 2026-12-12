@@ -185,10 +185,13 @@ export default function HomePage() {
             </span>
 
             <h1 className="mx-auto mt-3 max-w-4xl text-balance text-center font-display text-[26px] font-bold leading-[1.15] tracking-tight sm:text-3xl md:text-4xl">
-              Become an <span className="text-highlight">AI Video Creator</span>{" "}
-              in next 10 Days —{" "}
-              <span className="whitespace-nowrap">Phone se AI videos banao.</span>{" "}
-              <span className="whitespace-nowrap">Dollars mein kamao.</span>
+              Pakistan&apos;s{" "}
+              <span className="text-highlight">#1 Practical AI Bootcamp</span>{" "}
+              Ever
+              <span className="mt-1.5 block text-[19px] leading-snug sm:text-2xl md:text-[28px]">
+                <span className="whitespace-nowrap">Phone se AI videos banao.</span>{" "}
+                <span className="whitespace-nowrap">Dollars mein kamao.</span>
+              </span>
             </h1>
 
             <p className="mx-auto mt-2.5 max-w-2xl text-balance text-center text-sm leading-snug text-muted-foreground sm:text-base">
