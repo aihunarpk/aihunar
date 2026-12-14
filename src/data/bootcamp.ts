@@ -145,6 +145,28 @@ export const MODULES: ModuleItem[] = [
       "A trend-spotting system for TikTok, Instagram Reels and YouTube Shorts",
     ],
   },
+  {
+    code: "Module 11",
+    title: "AI Ads Creation: From Brief to Ready-to-Run Ad",
+    lessons: [
+      "Turn a brand's brief into a clear ad plan: offer, audience, angle and hook",
+      "Write ad scripts and captions with AI that speak to Pakistani and international buyers",
+      "Make scroll-stopping static ads and carousels for Facebook and Instagram",
+      "Build video ads in the right size for every platform: Reels, TikTok, Stories and YouTube",
+      "Create 5 hook variations of one ad in minutes so brands can test what sells",
+    ],
+  },
+  {
+    code: "Module 12",
+    title: "Freelancing in Dollars: Fiverr, Upwork & Getting Paid",
+    lessons: [
+      "Set up a Fiverr gig and Upwork profile that sell your AI video services",
+      "Price your work in dollars: packages, add-ons and when to raise your rates",
+      "Write proposals that win jobs, even with zero reviews",
+      "Deliver like a pro: revisions, deadlines and turning one order into repeat work",
+      "Receive international payments safely in Pakistan",
+    ],
+  },
 ];
 
 export const OUTCOMES: OutcomeItem[] = [
@@ -627,12 +649,12 @@ const FAQ = {
   dailyTime: {
     question: "How much time do I need each day?",
     answer:
-      "About 1 to 2 hours a day. At that pace you can finish all 10 modules (roughly 10 hours of lessons) in 10 days. It's fully self-paced, so you can go faster or slower whenever life gets busy.",
+      "About 1 to 2 hours a day. At that pace you can finish all 12 modules (roughly 12 hours of lessons) in 10 days. It's fully self-paced, so you can go faster or slower whenever life gets busy.",
   },
   delivery: {
     question: "How will I get the course after I pay?",
     answer:
-      "Once your payment is verified, you'll receive a Google Drive link on your email with all 10 recorded modules, plus your invite to the lifetime WhatsApp community.",
+      "Once your payment is verified, you'll receive a Google Drive link on your email with all 12 recorded modules, plus your invite to the lifetime WhatsApp community.",
   },
   recorded: {
     question: "Is it live or recorded?",

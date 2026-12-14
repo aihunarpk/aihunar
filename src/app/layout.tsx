@@ -25,7 +25,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: `${SITE_CONFIG.bootcampName} | Become an AI Video Creator in 10 Days`,
-  description: `Phone se AI videos banao, dollars mein kamao. 10 recorded modules, a lifetime WhatsApp community and mentor guidance. Launch price ${SITE_CONFIG.pricePkrFormatted}.`,
+  description: `Phone se AI videos banao, dollars mein kamao. 12 recorded modules, a lifetime WhatsApp community and mentor guidance. Launch price ${SITE_CONFIG.pricePkrFormatted}.`,
   openGraph: {
     title: `${SITE_CONFIG.bootcampName} | ${SITE_CONFIG.tagline}`,
     description: `Learn to make the AI video ads, UGC and faceless content brands pay for. Launch price ${SITE_CONFIG.pricePkrFormatted}.`,
