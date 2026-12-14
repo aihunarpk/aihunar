@@ -22,11 +22,11 @@ export const SITE_CONFIG = {
   slotsTotal: 7000,
 
   // Pricing
-  pricePkr: 2499,
-  pricePkrFormatted: "Rs. 2,499",
-  pricePkrCode: "PKR 2,499",
+  pricePkr: 2800,
+  pricePkrFormatted: "Rs. 2,800",
+  pricePkrCode: "PKR 2,800",
   originalPricePkrFormatted: "Rs. 7,999",
-  discountLabel: "69% OFF",
+  discountLabel: "65% OFF",
   nextPricePkrFormatted: "PKR 9,000",
 
   // Support & Community (replace with your live numbers & links)
