@@ -20,7 +20,7 @@ import { SITE_CONFIG, SLOTS_FILLED_TEXT } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: `AI Video Training | ${SITE_CONFIG.bootcampName}`,
-  description: `Learn to create scroll-stopping AI videos for ads, social pages and YouTube, even with free tools. 10 recorded modules for ${SITE_CONFIG.pricePkrCode}.`,
+  description: `Learn to create scroll-stopping AI videos for ads, social pages and YouTube, even with free tools. 12 recorded modules for ${SITE_CONFIG.pricePkrCode}.`,
 };
 
 const ENROLLMENT_SPECS = [
@@ -30,7 +30,7 @@ const ENROLLMENT_SPECS = [
     label: "Edition",
     value: `${SITE_CONFIG.copyrightYear} Edition`,
   },
-  { icon: Clock, label: "Lesson Time", value: "10 Hours" },
+  { icon: Clock, label: "Lesson Time", value: "12 Hours" },
   { icon: Headphones, label: "Mentor Guidance", value: "Included" },
   { icon: MonitorSmartphone, label: "Works On", value: "Phone & Laptop" },
   { icon: CirclePlay, label: "Rewatch", value: "Unlimited" },
