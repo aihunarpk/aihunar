@@ -58,7 +58,7 @@ const INCOME_ICONS = {
 const WHAT_YOU_GET = [
   {
     icon: MonitorPlay,
-    title: "12 Step-by-Step Video Modules",
+    title: "16 Step-by-Step Video Modules",
     description:
       "Every lesson recorded and explained screen by screen. The Google Drive link lands in your email, so you can watch on your phone, at your own speed, as many times as you like.",
   },
@@ -84,7 +84,7 @@ const LEARNING_ALONE = [
 ];
 
 const WITH_AI_HUNAR = [
-  "12 modules in the exact order you need, from zero to client-ready",
+  "16 modules in the exact order you need, from zero to client-ready",
   "Ready-to-use workflows, prompt formulas and templates",
   "A lifetime WhatsApp community plus personal mentor guidance",
   "A step-by-step plan to land your first paying client",
@@ -186,7 +186,7 @@ export default function HomePage() {
 
             <h1 className="mx-auto mt-3 max-w-4xl text-balance text-center font-display text-[26px] font-bold leading-[1.15] tracking-tight sm:text-3xl md:text-4xl">
               Become an <span className="text-highlight">AI Video Creator</span>{" "}
-              in next 10 Days —{" "}
+              in next 14 Days —{" "}
               <span className="whitespace-nowrap">Phone se AI videos banao.</span>{" "}
               <span className="whitespace-nowrap">Dollars mein kamao.</span>
             </h1>
@@ -241,7 +241,7 @@ export default function HomePage() {
 
             <div className="mx-auto mt-4 grid max-w-3xl grid-cols-3 gap-px overflow-hidden rounded-2xl border border-border bg-border sm:mt-5">
               {[
-                { value: "12", label: "Modules" },
+                { value: "16", label: "Modules" },
                 { value: "Self-Paced", label: "Phone or Laptop" },
                 { value: SITE_CONFIG.pricePkrCode, label: "Today Only" },
               ].map((stat) => (
@@ -539,12 +539,12 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 6. 12-Module Curriculum */}
+        {/* 6. 16-Module Curriculum */}
         <section id="modules" className="bg-secondary/40 px-4 py-20 sm:px-6">
           <div className="mx-auto max-w-4xl">
             <SectionHeading
               eyebrow="The Curriculum"
-              title="12 modules. Every one practical."
+              title="16 modules. Every one practical."
               subtitle="Tap any module to see exactly what you'll learn."
             />
 

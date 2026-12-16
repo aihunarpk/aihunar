@@ -24,8 +24,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: `${SITE_CONFIG.bootcampName} | Become an AI Video Creator in 10 Days`,
-  description: `Phone se AI videos banao, dollars mein kamao. 12 recorded modules, a lifetime WhatsApp community and mentor guidance. Launch price ${SITE_CONFIG.pricePkrFormatted}.`,
+  title: `${SITE_CONFIG.bootcampName} | Become an AI Video Creator in 14 Days`,
+  description: `Phone se AI videos banao, dollars mein kamao. 16 recorded modules, a lifetime WhatsApp community and mentor guidance. Launch price ${SITE_CONFIG.pricePkrFormatted}.`,
   openGraph: {
     title: `${SITE_CONFIG.bootcampName} | ${SITE_CONFIG.tagline}`,
     description: `Learn to make the AI video ads, UGC and faceless content brands pay for. Launch price ${SITE_CONFIG.pricePkrFormatted}.`,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_CONFIG.bootcampName} | Become an AI Video Creator in 10 Days`,
+    title: `${SITE_CONFIG.bootcampName} | Become an AI Video Creator in 14 Days`,
     description: `${SITE_CONFIG.tagline}. Launch price ${SITE_CONFIG.pricePkrFormatted}.`,
   },
 };
