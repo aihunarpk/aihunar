@@ -34,7 +34,7 @@ const STEPS = [
     about 2 minutes.
   </>,
   <>
-    Check your email for the Google Drive link to all 12 recorded modules, and
+    Check your email for the Google Drive link to all 16 recorded modules, and
     get your invite to the WhatsApp community.
   </>,
 ];
