@@ -4,11 +4,13 @@ import React, { useEffect, useRef, useState } from "react";
 import { Volume2, VolumeX } from "lucide-react";
 
 /** Shown first in the grid, embedded from the AI Hunar YouTube channel. */
-const FEATURED_SHORT = { youtubeId: "nihbUEAcYEo", label: "AI Skincare Ad" };
+const YOUTUBE_SHORTS = [
+  { youtubeId: "nihbUEAcYEo", label: "AI Skincare Ad" },
+  { youtubeId: "lHFQvXgHuWw", label: "AI Fashion Ad" },
+  { youtubeId: "dcJYaOVOXdk", label: "AI Funny Video" },
+];
 
 const VIDEOS = [
-  { src: "/videos/ugc-ad.mp4", label: "UGC-Style Ad" },
-  { src: "/videos/cartoon.mp4", label: "Cartoon Animation" },
   { src: "/videos/motion-transfer.mp4", label: "Motion Transfer" },
   {
     src: "/videos/character-consistency.mp4",
@@ -162,17 +164,18 @@ export function MadeWithAiVideos() {
       data-made-with-ai
       className="mx-auto mt-10 grid max-w-5xl grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3"
     >
-      <YouTubeCard
-        youtubeId={FEATURED_SHORT.youtubeId}
-        label={FEATURED_SHORT.label}
-        active={activeSrc === FEATURED_SHORT.youtubeId}
-        onToggle={() => {
-          muteAll();
-          setActiveSrc((cur) =>
-            cur === FEATURED_SHORT.youtubeId ? null : FEATURED_SHORT.youtubeId,
-          );
-        }}
-      />
+      {YOUTUBE_SHORTS.map((y) => (
+        <YouTubeCard
+          key={y.youtubeId}
+          youtubeId={y.youtubeId}
+          label={y.label}
+          active={activeSrc === y.youtubeId}
+          onToggle={() => {
+            muteAll();
+            setActiveSrc((cur) => (cur === y.youtubeId ? null : y.youtubeId));
+          }}
+        />
+      ))}
       {VIDEOS.map((v) => (
         <VideoCard
           key={v.src}
