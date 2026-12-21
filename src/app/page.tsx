@@ -314,7 +314,7 @@ export default function HomePage() {
 
             <figure className="mt-6 overflow-hidden rounded-2xl border border-border bg-white shadow-lg ring-1 ring-black/5">
               <Image
-                src="/proof/community.webp?v=2"
+                src="/proof/community-v2.webp"
                 alt="Our private community feed with pinned announcements, giveaway winners and student order posts"
                 width={1000}
                 height={1078}
