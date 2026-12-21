@@ -6,6 +6,7 @@ import {
   Briefcase,
   Camera,
   CircleCheck,
+  ClipboardList,
   CircleX,
   Clock,
   Crown,
@@ -115,14 +116,41 @@ export default function HomePage() {
       </div>
     ),
     content: (
-      <ul className="ml-1 space-y-2 text-sm text-muted-foreground">
-        {mod.lessons.map((lesson) => (
-          <li key={lesson} className="flex items-start gap-2.5">
-            <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-            <span>{lesson}</span>
-          </li>
-        ))}
-      </ul>
+      <div className="space-y-4">
+        <ul className="ml-1 space-y-2 text-sm text-muted-foreground">
+          {mod.lessons.map((lesson) => (
+            <li key={lesson} className="flex items-start gap-2.5">
+              <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+              <span>{lesson}</span>
+            </li>
+          ))}
+        </ul>
+        {mod.assignment && (
+          <div className="rounded-xl border border-primary/20 bg-primary/5 p-4">
+            <div className="flex items-center gap-2">
+              <ClipboardList className="h-4 w-4 shrink-0 text-primary" />
+              <span className="font-display text-sm font-bold text-foreground">
+                Assignment
+              </span>
+              <span className="text-sm text-muted-foreground">
+                · {mod.assignment.title}
+              </span>
+            </div>
+            <p className="mt-2 text-sm text-muted-foreground">
+              {mod.assignment.brief}
+            </p>
+            <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm text-muted-foreground marker:font-semibold marker:text-primary">
+              {mod.assignment.steps.map((step) => (
+                <li key={step}>{step}</li>
+              ))}
+            </ol>
+            <p className="mt-3 text-sm text-foreground">
+              <span className="font-semibold">Submit: </span>
+              {mod.assignment.submit}
+            </p>
+          </div>
+        )}
+      </div>
     ),
   }));
 

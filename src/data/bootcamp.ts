@@ -1,9 +1,18 @@
 import { SITE_CONFIG } from "@/lib/site-config";
 
+export interface ModuleAssignment {
+  title: string;
+  brief: string;
+  steps: string[];
+  submit: string;
+}
+
 export interface ModuleItem {
   code: string;
   title: string;
   lessons: string[];
+  /** One assignment at the end of the module, shown under the heading "Assignment". */
+  assignment?: ModuleAssignment;
 }
 
 export interface OutcomeItem {
@@ -50,91 +59,172 @@ export interface FaqItem {
 export const MODULES: ModuleItem[] = [
   {
     code: "Module 01",
-    title: "Start Here: Course Roadmap & Tools Setup",
+    title: "Course Roadmap & Tools Setup",
     lessons: [
-      "The full 16-module roadmap: what you'll learn, how you'll practice and when you'll make your first ad",
-      "Set up every account you need, free tools first",
-      "What to avoid: paid traps and fake 'AI' tools",
-      "Create your course folder so every project stays organised",
+      "Lecture 1: Welcome to AI Hunar: meet your instructor and see the full 16-module roadmap",
+      "Lecture 2: Tools Setup: every free account you need, step by step",
     ],
+    assignment: {
+      title: "Get Ready to Create",
+      brief: "Have every tool and your course folder ready before Module 2 starts.",
+      steps: [
+        "Sign in with one Google account and open Google Flow, Gemini, ChatGPT and Claude on their free plans",
+        "Make free accounts on ElevenLabs, CapCut and Canva",
+        "Make a course folder in Google Drive with one subfolder for each module",
+        "Write 3 lines: why you joined, which product you would love to make an ad for, and your goal for the 14 days",
+      ],
+      submit: "Post one screenshot of each account signed in, your folder and your 3 lines in the community group.",
+    },
   },
   {
     code: "Module 02",
-    title: "Best AI Tools for Every Task, Tested Side by Side",
+    title: "Best AI Tools for Each Task",
     lessons: [
-      "Same prompt, many tools: real results compared on screen",
-      "The best AI video tool, tested with real videos",
-      "The best AI image tool and the best AI voice tool, in English and Urdu",
-      "ChatGPT vs Claude vs Gemini: which chat tool wins which job",
-      "Your toolkit scorecard: exactly which tool to use for what",
+      "Lecture 1: Best AI Video Tools: 10 tools, one prompt, one winner for ads",
+      "Lecture 2: Best AI Image Tools: 10 tools, one product shot, one winner",
+      "Lecture 3: Best AI Voice Tools: 8 tools, one Urdu script, the voice for your ads",
+      "Lecture 4: Best AI Chat Tools: 8 chat tools, one ad task, your daily assistant",
     ],
+    assignment: {
+      title: "Your Own Tool Shootout",
+      brief: "Run the class tests yourself and pick your own winning tool in each category.",
+      steps: [
+        "Run the video test prompt in 2 free video tools",
+        "Run the product-shot test prompt in 2 free image tools",
+        "Run the Roman Urdu voice script in 2 voice tools",
+        "Run the ad-hook test prompt in 3 chat tools",
+        "Score every result 1 to 5 on the scorecard and name your winner for video, image, voice and chat",
+      ],
+      submit: "Post your four filled scorecards and your results side by side. Hide the tool names and let the group guess.",
+    },
   },
   {
     code: "Module 03",
-    title: "AI Chat Tools & Prompting, in Plain Urdu",
+    title: "AI Chat Tools & Prompting",
     lessons: [
-      "What an LLM is and how it thinks, explained with zero jargon",
-      "Sign up and tour ChatGPT, Claude and Gemini, then personalise them to you",
-      "The 4-part prompt formula (Role, Context, Task, Format) with live demos",
-      "Let AI write your prompts for image, video and voice tools",
-      "NotebookLM and research with AI, and how to check the answers",
+      "Lecture 1: What Is an LLM, and How Does It Work? In plain Urdu, no maths, no coding",
+      "Lecture 2: Make AI Work for You: personalise it, prompt it and research with it",
     ],
+    assignment: {
+      title: "Set Up Your AI",
+      brief: "Turn your chat tool into an assistant that knows you and your work.",
+      steps: [
+        "Explain in 3 lines, in your own words, how an LLM writes an answer and why it can be wrong",
+        "Add your custom instructions in your main chat tool",
+        "Make one project for this course or for a client, with at least 2 files in it",
+        "Turn one simple Urdu idea into a detailed image prompt with AI",
+        "Make a NotebookLM notebook from 3 sources, then research one question and check the answer in 2 sources",
+      ],
+      submit: "Post a screenshot of your project or notebook, your image prompt and your checked research answer before Module 4.",
+    },
   },
   {
     code: "Module 04",
-    title: "Ads Fundamentals: Why People Stop, Watch and Buy",
+    title: "Ads Fundamentals",
     lessons: [
-      "How the ad industry works and where AI fits in",
-      "Ad psychology: problem, desire, proof and offer",
-      "Hooks that stop the scroll, for Pakistani and global buyers",
-      "Pick your product, then write ad scripts and a storyboard with AI",
+      "Lecture 1: Plan Your Ad with AI: from product to a ready 40-second UGC script",
+      "Lecture 2: Build Your Prompt Pack: every prompt your ad needs, in the right order",
     ],
+    assignment: {
+      title: "Your Complete Prompt Pack",
+      brief: "Pick one real product and plan its full ad on paper, the way the Ronaq pack was built in class.",
+      steps: [
+        "Pick a real product you can photograph, then write its brief, buyer and creator with Prompts 1 and 2",
+        "Keep 3 hooks that pass the 3-second test and write an 8-clip script that you read aloud and time",
+        "Write the character sheet (C1 to C3), the product shots (P1 to P3) and one logo idea",
+        "Write the room plate and all 8 scenes, each with keyframes and a video prompt",
+        "Add the B-roll list and your editing notes",
+      ],
+      submit: "Put everything in one Google Doc and share the link in the community before Module 5.",
+    },
   },
   {
     code: "Module 05",
-    title: "AI Images That Look Like Real Photos",
+    title: "AI Image Creation",
     lessons: [
-      "Ultra-realistic portraits with natural skin, light and expression",
-      "Character consistency: keep the exact same face in every scene",
-      "AI product photography for perfume, skincare and fashion, shot from your room",
-      "A brand kit and scroll-stopping static ads in every platform size",
+      "Lecture 1: Top Image Models, for Free: find this month's best model and test it with one hard prompt",
+      "Lecture 2: Real Skin, Real References: make people look real, then lock the face, product and room",
+      "Lecture 3: Keyframes and Static Ads: every scene of your ad, plus images that sell on their own",
     ],
+    assignment: {
+      title: "All the Images for Your Ad",
+      brief: "Turn your Module 4 prompt pack into real images.",
+      steps: [
+        "Run the stress-test prompt in your free tools, score the results and pick your main tool",
+        "Make your references with real skin: C1 to C3, P1 to P3 and the empty room L1",
+        "Make the keyframes for all 8 scenes",
+        "Make 3 B-roll stills of the product",
+        "Make 2 static ads: one 4:5 for the feed and one 9:16 for stories",
+      ],
+      submit: "Put every image in one Google Drive folder, named by scene (KF1.1, P1 and so on), and share the link before Module 6.",
+    },
   },
   {
     code: "Module 06",
-    title: "AI Video Generation: Full Production, Zero Crew",
+    title: "AI Video Creation",
     lessons: [
-      "Image-to-video: bring your product and model shots to life",
-      "Camera moves: push-ins, pans, orbits and tracking shots",
-      "Realistic motion for faces, hands and cloth",
-      "Turn every scene of your storyboard into a video clip",
+      "Lecture 1: From Still to Video: turn one approved image into a talking ad clip, free",
+      "Lecture 2: Camera Moves and Real Motion: push-ins, orbits and handheld, with real faces, hands and fabric",
+      "Lecture 3: Storyboard to Scenes: every clip your ad needs, with the same face, light and look",
     ],
+    assignment: {
+      title: "Every Scene of Your Ad",
+      brief: "Bring all your Module 5 keyframes to life as video clips.",
+      steps: [
+        "Animate your Scene 1 still in 2 tools with the same timed prompt, score both and fix one problem",
+        "Make 3 camera moves from one product still: push-in, orbit and handheld",
+        "Write your shot list: every scene, frame, camera move and tool",
+        "Make 2 takes of each talking scene and 1 of each B-roll shot",
+        "Run the checklist and redo every clip that fails",
+      ],
+      submit: "Post a contact sheet of all your clips in order. Mark the one you like least and ask the group how to fix it.",
+    },
   },
   {
     code: "Module 07",
-    title: "AI Voice, Music & Lip-sync: Studio Sound, No Mic Needed",
+    title: "AI Voice, Music & Lip-sync",
     lessons: [
-      "Natural voiceovers in English, Urdu and Roman Urdu",
-      "Voice cloning, done the right way",
-      "Lip-sync any character to any script",
-      "UGC-style ads with AI presenters",
-      "Music, sound effects and the copyright rules for client work",
+      "Lecture 1: AI Voiceovers and Voice Cloning: a natural Urdu voiceover, and your own voice cloned the right way",
+      "Lecture 2: Lip-sync and AI Presenters: make your character speak your exact script",
+      "Lecture 3: Music, Sound and Safe Use: music and sound effects that fit, mixed right and safe for clients",
     ],
+    assignment: {
+      title: "All the Audio for Your Ad",
+      brief: "Give your ad its voice, its presenter and its sound.",
+      steps: [
+        "Pick one voice for your character, test the hook in Roman Urdu and in Urdu script, then voice every scene",
+        "Make Scene 1 talk with Route A (Flow) and Route B (your voice plus lip-sync), and keep the better one",
+        "Make one music track that fits your product and 3 sound effects for your B-roll",
+        "Do a quick mix and play it on your phone speaker",
+        "Write down where each sound came from and whether you may use it for a client",
+      ],
+      submit: "Post your 30-second audio mix without picture, plus your talking Scene 1. Ask the group if every word is clear.",
+    },
   },
   {
     code: "Module 08",
-    title: "AI Video Editing: Turn Raw Clips Into Ads That Sell",
+    title: "AI Video Editing",
     lessons: [
-      "AI editing tools that cut, caption and add b-roll for you",
-      "Editing with Claude: describe the video in words and AI builds it",
-      "Professional editing in CapCut: pacing, keyframes, transitions and colour",
-      "Captions, sound design and export for every platform",
-      "Finish your first complete AI video ad, start to finish",
+      "Lecture 1: AI Editing Tools: let AI do the slow editing jobs, like captions and clean-up",
+      "Lecture 2: Edit with Claude Code and Remotion: describe the edit in plain words and AI builds it",
+      "Lecture 3: Finish and Deliver in CapCut: pacing, sound, branding and export for every platform",
     ],
+    assignment: {
+      title: "Your First Finished Ad",
+      brief: "Edit everything from Modules 4 to 7 into one complete ad, ready for a client.",
+      steps: [
+        "Do an AI pass: clips and voice in script order, a caption file from ElevenLabs Speech to Text, fixed to Roman Urdu",
+        "Edit the full 30-second ad in CapCut in the order from Lecture 3",
+        "Add captions, sound and an end card with one clear call to action",
+        "Run the quality check and fix everything it finds",
+        "Export two hook versions in 9:16 and one in 4:5, named properly",
+      ],
+      submit: "Post your finished ad. The group scores it on hook, clarity and call to action.",
+    },
   },
   {
     code: "Module 09",
-    title: "Reverse-Engineer Any Viral Video, Shot by Shot",
+    title: "Reverse-Engineer Any Video",
     lessons: [
       "Break down winning videos: hook, shots, pacing and transitions",
       "Spot the AI tools behind any video",
@@ -144,7 +234,7 @@ export const MODULES: ModuleItem[] = [
   },
   {
     code: "Module 10",
-    title: "Get Clients, Get Paid: Fiverr, Upwork & Local Brands",
+    title: "Get Clients, Get Paid",
     lessons: [
       "Package your skills and build a portfolio from your course projects",
       "Set up a Fiverr gig and an Upwork profile that sell your AI video services",
@@ -155,7 +245,7 @@ export const MODULES: ModuleItem[] = [
   },
   {
     code: "Module 11",
-    title: "AI Influencers & Faceless Content",
+    title: "AI Influencers",
     lessons: [
       "Design a consistent AI persona: face, voice, wardrobe and niche",
       "Create photos and reels for your persona",
@@ -165,7 +255,7 @@ export const MODULES: ModuleItem[] = [
   },
   {
     code: "Module 12",
-    title: "Meta Ads Mastery: Facebook & Instagram Ads That Sell",
+    title: "Meta Ads Mastery",
     lessons: [
       "Set up Business Manager, the Pixel and your ad account",
       "Campaign structure: campaign, ad set and ad",
@@ -185,7 +275,7 @@ export const MODULES: ModuleItem[] = [
   },
   {
     code: "Module 14",
-    title: "Final Project: Your Own Ad, Live",
+    title: "Final Project",
     lessons: [
       "Pick a real product or client brief",
       "Create the full AI ad yourself, from script to final edit",
@@ -195,7 +285,7 @@ export const MODULES: ModuleItem[] = [
   },
   {
     code: "Module 15",
-    title: "AI Website Creation, No Coding",
+    title: "AI Website Creation",
     lessons: [
       "AI website builders compared",
       "Landing pages for your ads and gigs",
@@ -205,7 +295,7 @@ export const MODULES: ModuleItem[] = [
   },
   {
     code: "Module 16",
-    title: "Industry Ad Blueprints: Ready-Made Ads for Every Industry",
+    title: "Industry Ad Blueprints",
     lessons: [
       "Complete ad builds for perfume, shoes, clothing, skincare, food and more",
       "Every script, storyboard and prompt used, ready to follow",
