@@ -239,17 +239,16 @@ export default function AiVideosTrainingNewPage() {
             </div>
 
             <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/5 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-primary sm:text-xs">
-              <CirclePlay className="h-3.5 w-3.5" /> Watch the Introductory
-              Session
+              <CirclePlay className="h-3.5 w-3.5" /> Watch This Video First
             </div>
 
             <div className="relative mt-3">
               <div className="absolute -inset-3 -z-10 rounded-[28px] bg-gradient-to-br from-primary/20 via-transparent to-gold/25 blur-2xl" />
               <div className="-mx-4 overflow-hidden border border-border bg-navy shadow-glow sm:mx-0 sm:rounded-2xl">
                 <VideoShowcase
-                  youtubeId={SITE_CONFIG.trainingYoutubeId}
-                  title={`${SITE_CONFIG.bootcampName} — Introductory Session`}
-                  badgeText="Introductory Session"
+                  youtubeId={SITE_CONFIG.heroYoutubeId}
+                  title={SITE_CONFIG.bootcampName}
+                  badgeText="3-Minute Intro"
                 />
               </div>
             </div>
