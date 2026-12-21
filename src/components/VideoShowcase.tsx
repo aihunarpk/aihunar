@@ -18,6 +18,9 @@ export function VideoShowcase({
   badgeText = "3-Minute Intro",
 }: VideoShowcaseProps) {
   const [playing, setPlaying] = useState(false);
+  const [thumb, setThumb] = useState(
+    `https://i.ytimg.com/vi/${youtubeId}/maxresdefault.jpg`,
+  );
 
   if (playing) {
     return (
@@ -41,11 +44,29 @@ export function VideoShowcase({
       aria-label={`Play ${title}`}
       className="group relative flex aspect-video w-full cursor-pointer flex-col items-center justify-center overflow-hidden bg-navy text-white"
     >
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(255,255,255,0.10),transparent_55%),radial-gradient(circle_at_80%_75%,rgba(255,255,255,0.06),transparent_55%)]" />
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:36px_36px]" />
+      {/* YouTube thumbnail as the cover image */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={thumb}
+        alt={title}
+        className="absolute inset-0 h-full w-full object-cover"
+        fetchPriority="high"
+        onLoad={(e) => {
+          // YouTube serves a tiny placeholder when no HD thumbnail exists
+          if (e.currentTarget.naturalWidth <= 120 && !thumb.includes("hqdefault")) {
+            setThumb(`https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`);
+          }
+        }}
+        onError={() => {
+          if (!thumb.includes("hqdefault")) {
+            setThumb(`https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`);
+          }
+        }}
+      />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/10 to-black/30" />
 
       {/* Top Overlay Bar */}
-      <div className="absolute left-4 right-4 top-4 flex items-center justify-between gap-3">
+      <div className="absolute left-4 right-4 top-4 z-10 flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5 text-left">
           <BrandLogo className="h-8 w-8" />
           <div>
@@ -64,16 +85,8 @@ export function VideoShowcase({
       </div>
 
       {/* Center Play Button */}
-      <div className="relative z-10 flex flex-col items-center gap-3 px-4">
-        <div className="flex h-16 w-20 items-center justify-center rounded-2xl bg-[#FF0000] text-white shadow-xl transition-transform duration-200 group-hover:scale-110 sm:h-20 sm:w-24">
-          <Play className="ml-1 h-8 w-8 fill-current sm:h-10 sm:w-10" />
-        </div>
-        <div className="font-display text-sm font-bold tracking-tight text-white/95 sm:text-lg">
-          Ads, UGC &amp; Faceless Videos: All Made With AI
-        </div>
-        <span className="rounded-full bg-white/15 px-3 py-1 text-xs font-medium text-white/85 backdrop-blur">
-          Tap to play the intro
-        </span>
+      <div className="relative z-10 flex h-14 w-20 items-center justify-center rounded-2xl bg-[#FF0000] text-white shadow-xl transition-transform duration-200 group-hover:scale-110 sm:h-16 sm:w-24">
+        <Play className="ml-1 h-7 w-7 fill-current sm:h-9 sm:w-9" />
       </div>
     </button>
   );
