@@ -38,7 +38,7 @@ export const SITE_CONFIG = {
   mentorName: "AI Hunar Mentors",
 
   // YouTube Video IDs (replace with your own VSL / intro video IDs)
-  heroYoutubeId: "oxlf7CQxPP4",
+  heroYoutubeId: "TK2RdTudO2c",
   trainingYoutubeId: "7fAQ797b3ZM",
 
   // Manual Payment Accounts
