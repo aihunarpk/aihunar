@@ -873,6 +873,16 @@ export const ENROLL_FAQS: FaqItem[] = [
   FAQ.support,
 ];
 
+export const TRAINING_FAQS: FaqItem[] = [
+  FAQ.beginner,
+  FAQ.laptop,
+  FAQ.urdu,
+  FAQ.recorded,
+  FAQ.delivery,
+  FAQ.toolCosts,
+  FAQ.refund,
+];
+
 export const FULL_FAQS: FaqItem[] = [
   FAQ.beginner,
   FAQ.laptop,

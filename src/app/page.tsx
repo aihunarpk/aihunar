@@ -267,7 +267,7 @@ export default function HomePage() {
             <div className="mx-auto mt-4 grid max-w-3xl grid-cols-3 gap-px overflow-hidden rounded-2xl border border-border bg-border sm:mt-5">
               {[
                 { value: "16", label: "Modules" },
-                { value: "Self-Paced", label: "Phone or Laptop" },
+                { value: SITE_CONFIG.courseDuration, label: "Video Lessons" },
                 { value: SITE_CONFIG.pricePkrCode, label: "Today Only" },
               ].map((stat) => (
                 <div

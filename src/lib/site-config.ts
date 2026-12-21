@@ -24,6 +24,13 @@ export const SITE_CONFIG = {
   slotsFilled: 6539,
   slotsTotal: 7000,
 
+  // Course length (shown everywhere on the site)
+  courseDuration: "20+ Hours",
+  moduleCount: 16,
+
+  // Students enrolled figure shown on the /ai-videos-training page only
+  trainingStudentsEnrolled: 5692,
+
   // Pricing
   pricePkr: 2800,
   pricePkrFormatted: "Rs. 2,800",

@@ -30,7 +30,7 @@ const ENROLLMENT_SPECS = [
     label: "Edition",
     value: `${SITE_CONFIG.copyrightYear} Edition`,
   },
-  { icon: Clock, label: "Lesson Time", value: "12 Hours" },
+  { icon: Clock, label: "Lesson Time", value: SITE_CONFIG.courseDuration },
   { icon: Headphones, label: "Mentor Guidance", value: "Included" },
   { icon: MonitorSmartphone, label: "Works On", value: "Phone & Laptop" },
   { icon: CirclePlay, label: "Rewatch", value: "Unlimited" },
