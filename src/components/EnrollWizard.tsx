@@ -642,6 +642,16 @@ function StepThreeUpload({
         { ...BOOTCAMP_CONTENT, value: SITE_CONFIG.pricePkr, currency: "PKR", num_items: 1 },
         `purchase-${leadId}`
       );
+      trackPixel(
+        "CompleteRegistration",
+        {
+          ...BOOTCAMP_CONTENT,
+          value: SITE_CONFIG.pricePkr,
+          currency: "PKR",
+          status: "slot_booked",
+        },
+        `registration-${leadId}`
+      );
       setCompleted(true);
     } catch (err) {
       setError(

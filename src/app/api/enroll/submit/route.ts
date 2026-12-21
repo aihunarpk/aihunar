@@ -102,18 +102,28 @@ export async function POST(req: Request) {
       submittedAt: new Date().toISOString(),
     });
 
+    const buyer = {
+      req,
+      email: lead.email,
+      phone: lead.whatsapp,
+      fullName: lead.name,
+      externalId: leadId,
+      value: SITE_CONFIG.pricePkr,
+      currency: "PKR",
+    };
     after(() =>
-      sendCapiEvent({
-        eventName: "Purchase",
-        eventId: `purchase-${leadId}`,
-        req,
-        email: lead.email,
-        phone: lead.whatsapp,
-        fullName: lead.name,
-        externalId: leadId,
-        value: SITE_CONFIG.pricePkr,
-        currency: "PKR",
-      })
+      Promise.all([
+        sendCapiEvent({
+          ...buyer,
+          eventName: "Purchase",
+          eventId: `purchase-${leadId}`,
+        }),
+        sendCapiEvent({
+          ...buyer,
+          eventName: "CompleteRegistration",
+          eventId: `registration-${leadId}`,
+        }),
+      ])
     );
 
     return NextResponse.json({ ok: true, leadId });

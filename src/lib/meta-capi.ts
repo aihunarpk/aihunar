@@ -33,7 +33,12 @@ function readCookie(header: string | null, name: string): string | undefined {
 }
 
 export interface CapiEventInput {
-  eventName: "Lead" | "Purchase" | "InitiateCheckout" | "Contact";
+  eventName:
+    | "Lead"
+    | "Purchase"
+    | "CompleteRegistration"
+    | "InitiateCheckout"
+    | "Contact";
   eventId: string;
   req: Request;
   email?: string;
