@@ -48,7 +48,7 @@ export const SITE_CONFIG = {
       label: "EasyPaisa",
       subtitle: "Mobile wallet",
       title: "Haris Khan",
-      number: "0306 8187063",
+      number: "0344 6808763",
       fieldLabel: "Account Number",
       hint: "EasyPaisa mobile wallet transfer",
     },
