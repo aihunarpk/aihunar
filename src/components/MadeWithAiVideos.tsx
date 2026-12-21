@@ -8,16 +8,10 @@ const YOUTUBE_SHORTS = [
   { youtubeId: "nihbUEAcYEo", label: "AI Skincare Ad" },
   { youtubeId: "lHFQvXgHuWw", label: "AI Fashion Ad" },
   { youtubeId: "dcJYaOVOXdk", label: "AI Funny Video" },
+  { youtubeId: "2YL8PBNB3OY", label: "AI Perfume Ad" },
 ];
 
-const VIDEOS = [
-  { src: "/videos/motion-transfer.mp4", label: "Motion Transfer" },
-  {
-    src: "/videos/character-consistency.mp4",
-    label: "Consistent Face",
-  },
-  { src: "/videos/object-transfer.mp4", label: "Product Swap" },
-];
+const VIDEOS: { src: string; label: string }[] = [];
 
 /** Card that autoplays muted and loops; a tap turns sound on (and mutes the others). */
 function VideoCard({
@@ -162,7 +156,7 @@ export function MadeWithAiVideos() {
   return (
     <div
       data-made-with-ai
-      className="mx-auto mt-10 grid max-w-5xl grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3"
+      className="mx-auto mt-10 grid max-w-5xl grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4"
     >
       {YOUTUBE_SHORTS.map((y) => (
         <YouTubeCard
