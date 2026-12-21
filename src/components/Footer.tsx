@@ -37,9 +37,6 @@ export function Footer({ compact = false }: FooterProps) {
             >
               Modules
             </Link>
-            <Link href="/reviews" className="transition-colors hover:text-white">
-              Reviews
-            </Link>
             <Link href="/faq" className="transition-colors hover:text-white">
               FAQ
             </Link>

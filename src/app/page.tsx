@@ -27,12 +27,10 @@ import { Accordion } from "@/components/Accordion";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
 import { SectionHeading } from "@/components/SectionHeading";
-import { TestimonialsCarousel } from "@/components/TestimonialsCarousel";
 import { VideoShowcase } from "@/components/VideoShowcase";
 import { MadeWithAiVideos } from "@/components/MadeWithAiVideos";
 import { EnrollSteps } from "@/components/EnrollSteps";
 import {
-  COMMUNITY_REVIEWS,
   FULL_FAQS,
   HOME_FAQS,
   INCLUDED_BONUSES,
@@ -101,7 +99,6 @@ export default function HomePage() {
   ];
   const repeatedMarquee = [...marqueeItems, ...marqueeItems, ...marqueeItems];
 
-  const [featuredReview, ...gridReviews] = COMMUNITY_REVIEWS;
 
   const moduleAccordionItems = MODULES.map((mod, index) => ({
     id: `m-${index}`,
@@ -331,12 +328,6 @@ export default function HomePage() {
                 Join Them – {SITE_CONFIG.pricePkrCode}{" "}
                 <ArrowRight className="h-5 w-5" />
               </Link>
-              <a
-                href="#reviews"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-border bg-white px-6 py-3 text-base font-semibold text-foreground transition-colors hover:bg-secondary sm:w-auto"
-              >
-                See Student Results <ArrowDown className="h-5 w-5" />
-              </a>
             </div>
           </div>
         </section>
@@ -596,7 +587,7 @@ export default function HomePage() {
                 </div>
                 <div className="text-right">
                   <div className="text-sm font-medium text-muted-foreground line-through">
-                    $50
+                    $100
                   </div>
                   <div className="text-gradient font-display text-2xl font-bold">
                     FREE
@@ -606,124 +597,6 @@ export default function HomePage() {
             </div>
           </div>
         </section>
-
-        {/* 7. Community Reviews */}
-        <section id="reviews" className="bg-secondary/20 px-4 py-20 sm:px-6">
-          <div className="mx-auto max-w-5xl">
-            <SectionHeading
-              eyebrow="Student Reviews"
-              title="Don't take our word for it"
-              subtitle={`Real posts from inside the private ${SITE_CONFIG.brandName} community, where ${SLOTS_FILLED_TEXT} creators share their wins and progress.`}
-            />
-
-            {featuredReview && (
-              <article className="mx-auto mt-10 overflow-hidden rounded-2xl border border-primary/20 bg-white p-6 shadow-glow transition hover:shadow-md sm:rounded-3xl sm:p-8">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex items-center gap-2">
-                    <h3 className="text-base font-bold text-foreground sm:text-xl md:text-2xl">
-                      {featuredReview.title}
-                    </h3>
-                    <span className="inline-flex items-center rounded-full bg-gradient-to-r from-orange-500 to-amber-400 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
-                      Latest
-                    </span>
-                  </div>
-                  <span className="shrink-0 rounded-full bg-secondary px-2.5 py-0.5 text-[11px] font-semibold text-muted-foreground">
-                    {featuredReview.tag}
-                  </span>
-                </div>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
-                  {featuredReview.note}
-                </p>
-                {featuredReview.screenshot && (
-                <Image
-                  src={featuredReview.screenshot.src}
-                  alt={featuredReview.screenshot.alt}
-                  width={featuredReview.screenshot.width}
-                  height={featuredReview.screenshot.height}
-                  sizes="(min-width: 1024px) 960px, 100vw"
-                  className="mt-4 h-auto w-full rounded-xl border border-border"
-                />
-                )}
-                <div className="mt-4 flex items-center justify-between border-t border-border pt-4 text-xs text-muted-foreground">
-                  <span className="font-semibold text-foreground">
-                    {featuredReview.author}{" "}
-                    <span className="font-normal text-muted-foreground">
-                      ({featuredReview.handle})
-                    </span>
-                  </span>
-                  <span>{featuredReview.dateLabel}</span>
-                </div>
-              </article>
-            )}
-
-            <div className="mx-auto mt-6 max-w-5xl columns-1 gap-5 sm:columns-2">
-              {gridReviews.map((rev) => (
-                <article
-                  key={rev.id}
-                  className="mb-5 flex break-inside-avoid flex-col justify-between overflow-hidden rounded-2xl border border-border bg-white p-5 shadow-sm transition hover:shadow-md"
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <h3 className="text-base font-bold text-foreground sm:text-lg">
-                        {rev.title}
-                      </h3>
-                      <span className="shrink-0 rounded-full bg-secondary px-2 py-0.5 text-[11px] font-semibold text-muted-foreground">
-                        {rev.tag}
-                      </span>
-                    </div>
-                    <p className="mt-2 text-xs leading-relaxed text-muted-foreground sm:text-sm">
-                      {rev.note}
-                    </p>
-                    {rev.screenshot && (
-                      <Image
-                        src={rev.screenshot.src}
-                        alt={rev.screenshot.alt}
-                        width={rev.screenshot.width}
-                        height={rev.screenshot.height}
-                        sizes="(min-width: 640px) 480px, 100vw"
-                        className="mt-3 h-auto w-full rounded-xl border border-border"
-                      />
-                    )}
-                  </div>
-                  <div className="mt-4 flex items-center justify-between border-t border-border/70 pt-3 text-xs text-muted-foreground">
-                    <span className="font-semibold text-foreground">
-                      {rev.author}
-                    </span>
-                    {rev.highlightMetric ? (
-                      <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-[11px] font-semibold text-emerald-700">
-                        {rev.highlightMetric}
-                      </span>
-                    ) : (
-                      <span>{rev.dateLabel}</span>
-                    )}
-                  </div>
-                </article>
-              ))}
-            </div>
-
-            <div className="mt-10 flex flex-col items-center justify-center gap-3 text-center sm:flex-row">
-              <Link
-                href="/aivideostraining"
-                className="gradient-brand inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02]"
-              >
-                Start Your Story – {SITE_CONFIG.pricePkrCode}{" "}
-                <ArrowRight className="h-5 w-5" />
-              </Link>
-              <Link
-                href="/reviews"
-                className="inline-flex items-center gap-2 rounded-full border border-border bg-white px-6 py-4 text-sm font-semibold text-foreground transition-colors hover:bg-secondary"
-              >
-                Read Every Review
-              </Link>
-            </div>
-            <p className="mt-3 text-center text-xs text-muted-foreground">
-              Mentor support included · Updated for {SITE_CONFIG.copyrightYear}
-            </p>
-          </div>
-        </section>
-
-        {/* 8. Student quotes slider (real reviews) */}
-        <TestimonialsCarousel />
 
         {/* 9. Outcomes + Dark Navy Bonus Box */}
         <section className="px-4 py-20 sm:px-6">
