@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+import { BOOTCAMP_CONTENT, trackPixel } from "@/lib/meta-pixel";
 import { createClient } from "@supabase/supabase-js";
 import {
   ArrowLeft,
@@ -51,6 +52,15 @@ export function EnrollWizard() {
     whatsapp: "",
   });
 
+  useEffect(() => {
+    trackPixel("InitiateCheckout", {
+      ...BOOTCAMP_CONTENT,
+      value: SITE_CONFIG.pricePkr,
+      currency: "PKR",
+      num_items: 1,
+    });
+  }, []);
+
   return (
     <aside>
       <div className="overflow-hidden rounded-2xl border border-primary/40 bg-card shadow-glow">
@@ -80,6 +90,11 @@ export function EnrollWizard() {
                 setLeadId(id);
                 setLeadData(data);
                 setUploadToken(token);
+                trackPixel(
+                  "Lead",
+                  { ...BOOTCAMP_CONTENT, value: SITE_CONFIG.pricePkr, currency: "PKR" },
+                  `lead-${id}`
+                );
                 setStep(2);
               }}
             />
@@ -87,7 +102,14 @@ export function EnrollWizard() {
 
           {step === 2 && (
             <StepTwoPayment
-              onContinue={() => setStep(3)}
+              onContinue={() => {
+                trackPixel("AddPaymentInfo", {
+                  ...BOOTCAMP_CONTENT,
+                  value: SITE_CONFIG.pricePkr,
+                  currency: "PKR",
+                });
+                setStep(3);
+              }}
               onBack={() => setStep(1)}
             />
           )}
@@ -615,6 +637,11 @@ function StepThreeUpload({
         const responseBody = (await res.json()) as { error?: string };
         throw new Error(responseBody.error ?? "Upload failed. Please try again.");
       }
+      trackPixel(
+        "Purchase",
+        { ...BOOTCAMP_CONTENT, value: SITE_CONFIG.pricePkr, currency: "PKR", num_items: 1 },
+        `purchase-${leadId}`
+      );
       setCompleted(true);
     } catch (err) {
       setError(

@@ -1,4 +1,5 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
+import { sendCapiEvent } from "@/lib/meta-capi";
 import {
   getLead,
   receiptExists,
@@ -100,6 +101,20 @@ export async function POST(req: Request) {
       verifyToken,
       submittedAt: new Date().toISOString(),
     });
+
+    after(() =>
+      sendCapiEvent({
+        eventName: "Purchase",
+        eventId: `purchase-${leadId}`,
+        req,
+        email: lead.email,
+        phone: lead.whatsapp,
+        fullName: lead.name,
+        externalId: leadId,
+        value: SITE_CONFIG.pricePkr,
+        currency: "PKR",
+      })
+    );
 
     return NextResponse.json({ ok: true, leadId });
   } catch (error) {

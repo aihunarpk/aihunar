@@ -1,4 +1,5 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
+import { sendCapiEvent } from "@/lib/meta-capi";
 import { createLead } from "@/lib/enroll-store";
 
 export async function POST(req: Request) {
@@ -43,6 +44,17 @@ export async function POST(req: Request) {
 
   try {
     const lead = await createLead({ name, email, whatsapp });
+    after(() =>
+      sendCapiEvent({
+        eventName: "Lead",
+        eventId: `lead-${lead.id}`,
+        req,
+        email,
+        phone: whatsapp,
+        fullName: name,
+        externalId: lead.id,
+      })
+    );
     return NextResponse.json({
       id: lead.id,
       uploadToken: lead.uploadToken,

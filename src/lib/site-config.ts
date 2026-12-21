@@ -11,6 +11,9 @@ export interface PaymentMethod {
   hint: string;
 }
 
+/** Meta (Facebook) Pixel / dataset ID for aihunar.pk. */
+export const META_PIXEL_ID = "1153988580603323";
+
 export const SITE_CONFIG = {
   brandName: "AI Hunar",
   bootcampName: "AI Hunar Bootcamp",

@@ -3,10 +3,9 @@ import Script from "next/script";
 import { Inter, Plus_Jakarta_Sans, Sora } from "next/font/google";
 import { SocialProofToast } from "@/components/SocialProofToast";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
-import { SITE_CONFIG } from "@/lib/site-config";
+import { MetaPixelEvents } from "@/components/MetaPixelEvents";
+import { META_PIXEL_ID, SITE_CONFIG } from "@/lib/site-config";
 import "./globals.css";
-
-const META_PIXEL_ID = "1153988580603323";
 
 const sora = Sora({
   subsets: ["latin"],
@@ -27,6 +26,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  other: {
+    "facebook-domain-verification": "zfm05ztjhmxxf1e2jcs9lu4q2vj87g",
+  },
   title: `${SITE_CONFIG.bootcampName} | Become an AI Video Creator in 14 Days`,
   description: `Phone se AI videos banao, dollars mein kamao. 16 recorded modules, a lifetime WhatsApp community and mentor guidance. Launch price ${SITE_CONFIG.pricePkrFormatted}.`,
   openGraph: {
@@ -76,6 +78,7 @@ fbq('track', 'PageView');`}
           />
         </noscript>
         {/* End Meta Pixel Code */}
+        <MetaPixelEvents />
         {children}
         <SocialProofToast />
         <WhatsAppFab />
