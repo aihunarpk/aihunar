@@ -30,10 +30,10 @@ export const SITE_CONFIG = {
   nextPricePkrFormatted: "PKR 10,000",
 
   // Support & Community (replace with your live numbers & links)
-  whatsappSupportNumber: "923068187063",
-  whatsappVerifyPhone: "923068187063",
-  whatsappDisplayPhone: "0306 8187063",
-  phoneTel: "+923068187063",
+  whatsappSupportNumber: "923446808763",
+  whatsappVerifyPhone: "923446808763",
+  whatsappDisplayPhone: "0344 6808763",
+  phoneTel: "+923446808763",
   supportEmail: "aihunar.pk@gmail.com",
   mentorName: "AI Hunar Mentors",
 
@@ -57,7 +57,7 @@ export const SITE_CONFIG = {
       label: "JazzCash",
       subtitle: "Mobile wallet",
       title: "Haris Khan",
-      number: "0306 8187063",
+      number: "0344 6808763",
       fieldLabel: "Account Number",
       hint: "JazzCash mobile wallet transfer",
     },
