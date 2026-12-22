@@ -67,7 +67,7 @@ export const SITE_CONFIG = {
       label: "JazzCash",
       subtitle: "Mobile wallet",
       title: "Haris Khan",
-      number: "0344 6808763",
+      number: "0306 8187063",
       fieldLabel: "Account Number",
       hint: "JazzCash mobile wallet transfer",
     },
