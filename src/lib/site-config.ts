@@ -49,7 +49,6 @@ export const SITE_CONFIG = {
 
   // YouTube Video IDs (replace with your own VSL / intro video IDs)
   heroYoutubeId: "TK2RdTudO2c",
-  trainingYoutubeId: "7fAQ797b3ZM",
 
   // Manual Payment Accounts
   paymentMethods: [

@@ -239,7 +239,7 @@ export default function HomePage() {
 
             <div className="mt-4 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Link
-                href="/aivideostraining"
+                href="/ai-videos-training"
                 className="gradient-brand inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-2.5 text-sm font-semibold text-white shadow-glow transition-transform hover:scale-[1.03] sm:w-auto sm:text-base"
               >
                 Start Learning Today <ArrowRight className="h-5 w-5" />
@@ -322,7 +322,7 @@ export default function HomePage() {
 
             <div className="mt-5 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Link
-                href="/aivideostraining"
+                href="/ai-videos-training"
                 className="gradient-brand inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02] sm:w-auto"
               >
                 Join Them – {SITE_CONFIG.pricePkrCode}{" "}
@@ -488,7 +488,7 @@ export default function HomePage() {
                 </div>
 
                 <Link
-                  href="/aivideostraining"
+                  href="/ai-videos-training"
                   className="gradient-brand mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02]"
                 >
                   Join {SITE_CONFIG.brandName} Today{" "}
@@ -781,7 +781,7 @@ export default function HomePage() {
               your client.
             </h2>
             <Link
-              href="/aivideostraining"
+              href="/ai-videos-training"
               className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-base font-semibold text-navy shadow-lg transition-transform hover:scale-[1.03]"
             >
               Haan, Mujhe Seekhna Hai <ArrowRight className="h-5 w-5" />
@@ -806,7 +806,7 @@ export default function HomePage() {
               refund. No questions asked.
             </p>
             <Link
-              href="/aivideostraining"
+              href="/ai-videos-training"
               className="gradient-brand mt-8 inline-flex items-center gap-2 rounded-full px-10 py-4 text-lg font-semibold text-white shadow-glow transition-transform hover:scale-[1.03]"
             >
               Claim My Seat <ArrowRight className="h-5 w-5" />
