@@ -246,7 +246,7 @@ export default function AiVideosTrainingNewPage() {
               <div className="absolute -inset-3 -z-10 rounded-[28px] bg-gradient-to-br from-primary/20 via-transparent to-gold/25 blur-2xl" />
               <div className="-mx-4 overflow-hidden border border-border bg-navy shadow-glow sm:mx-0 sm:rounded-2xl">
                 <VideoShowcase
-                  youtubeId={SITE_CONFIG.heroYoutubeId}
+                  youtubeId={SITE_CONFIG.trainingYoutubeId}
                   title={SITE_CONFIG.bootcampName}
                   badgeText="3-Minute Intro"
                 />

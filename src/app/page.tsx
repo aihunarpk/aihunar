@@ -224,7 +224,7 @@ export default function HomePage() {
 
             <div className="mt-3 flex justify-center">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-primary/25 bg-primary/5 px-3 py-1 text-[11px] font-semibold text-primary shadow-sm sm:text-xs">
-                <span className="animate-bounce">👇</span> Pehle ye 3-minute
+                <span className="animate-bounce">👇</span> Pehle ye 6-minute
                 video dekhein
               </span>
             </div>
@@ -234,6 +234,7 @@ export default function HomePage() {
                 <VideoShowcase
                   youtubeId={SITE_CONFIG.heroYoutubeId}
                   title={SITE_CONFIG.bootcampName}
+                  badgeText="6-Minute Intro"
                 />
               </div>
             </div>
