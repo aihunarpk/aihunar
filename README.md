@@ -18,7 +18,11 @@ SUPABASE_URL=your-supabase-project-url
 SUPABASE_SERVICE_ROLE_KEY=your-supabase-service-role-key
 NEXT_PUBLIC_SUPABASE_URL=your-supabase-project-url
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your-supabase-anon-key
+ADMIN_PASSWORD=at-least-12-characters
 ```
+
+`ADMIN_PASSWORD` opens the private registrations list at `/admin`. Changing it
+logs every device out.
 
 Run [`supabase/schema.sql`](./supabase/schema.sql) in the Supabase SQL Editor to
 create the enrollment tables and private receipt bucket. The service role key

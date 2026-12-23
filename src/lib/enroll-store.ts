@@ -143,3 +143,102 @@ export async function saveSubmission(
     throw new Error(`Could not save payment proof: ${error.message}`);
   }
 }
+
+export interface RegistrationRow {
+  id: string;
+  name: string;
+  email: string;
+  whatsapp: string;
+  createdAt: string;
+  payment: { senderName: string; submittedAt: string } | null;
+}
+
+const PAGE_SIZE = 1000;
+
+/** Supabase returns at most 1,000 rows per request, so read page by page. */
+async function readAll<T>(
+  readPage: (
+    from: number,
+    to: number
+  ) => PromiseLike<{ data: T[] | null; error: { message: string } | null }>
+): Promise<T[]> {
+  const rows: T[] = [];
+  for (;;) {
+    const { data, error } = await readPage(
+      rows.length,
+      rows.length + PAGE_SIZE - 1
+    );
+    if (error) {
+      throw new Error(`Could not load registrations: ${error.message}`);
+    }
+    if (!data?.length) return rows;
+    rows.push(...data);
+  }
+}
+
+/** Every registration, newest first, with its payment proof if one was sent. */
+export async function listRegistrations(): Promise<RegistrationRow[]> {
+  const supabase = getSupabaseAdmin();
+  const [leads, submissions] = await Promise.all([
+    readAll<{
+      id: string;
+      name: string;
+      email: string;
+      whatsapp: string;
+      created_at: string;
+    }>((from, to) =>
+      supabase
+        .from("enrollment_leads")
+        .select("id, name, email, whatsapp, created_at")
+        .order("created_at", { ascending: false })
+        .order("id")
+        .range(from, to)
+    ),
+    readAll<{ lead_id: string; sender_name: string; submitted_at: string }>(
+      (from, to) =>
+        supabase
+          .from("enrollment_submissions")
+          .select("lead_id, sender_name, submitted_at")
+          .order("lead_id")
+          .range(from, to)
+    ),
+  ]);
+
+  const payments = new Map(submissions.map((s) => [s.lead_id, s]));
+  return leads.map((lead) => {
+    const payment = payments.get(lead.id);
+    return {
+      id: lead.id,
+      name: lead.name,
+      email: lead.email,
+      whatsapp: lead.whatsapp,
+      createdAt: lead.created_at,
+      payment: payment
+        ? {
+            senderName: payment.sender_name,
+            submittedAt: payment.submitted_at,
+          }
+        : null,
+    };
+  });
+}
+
+/** Short-lived link to a private receipt image, or null if there is none. */
+export async function getReceiptUrl(leadId: string): Promise<string | null> {
+  const supabase = getSupabaseAdmin();
+  const { data, error } = await supabase
+    .from("enrollment_submissions")
+    .select("file_path")
+    .eq("lead_id", leadId)
+    .maybeSingle();
+  if (error) throw new Error(`Could not load receipt: ${error.message}`);
+  if (!data) return null;
+
+  const signed = await supabase.storage
+    .from(RECEIPT_BUCKET)
+    .createSignedUrl(data.file_path, 10 * 60);
+  if (signed.error) {
+    throw new Error(`Could not open receipt: ${signed.error.message}`);
+  }
+  return signed.data.signedUrl;
+}
