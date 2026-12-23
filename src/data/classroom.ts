@@ -61,8 +61,3 @@ export const CLASSROOM_MODULES: ClassroomModule[] = MODULES.map((mod, index) => 
     },
   };
 });
-
-export const LECTURE_COUNT = CLASSROOM_MODULES.reduce(
-  (total, mod) => total + mod.lectures.length,
-  0,
-);

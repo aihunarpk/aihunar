@@ -2,10 +2,9 @@ import type { Metadata } from "next";
 import { ClassroomHeader } from "@/components/ClassroomHeader";
 import { ClassroomViewer } from "@/components/ClassroomViewer";
 import { Footer } from "@/components/Footer";
-import { LECTURE_COUNT } from "@/data/classroom";
 import { SITE_CONFIG } from "@/lib/site-config";
 
-const DESCRIPTION = `Look inside the ${SITE_CONFIG.bootcampName} classroom: ${SITE_CONFIG.moduleCount} modules and ${LECTURE_COUNT} lectures on making AI videos and ads. Pick a lecture and register to watch.`;
+const DESCRIPTION = `Look inside the ${SITE_CONFIG.bootcampName} classroom: ${SITE_CONFIG.moduleCount} modules on making AI videos and ads. Pick a lecture and register to watch.`;
 
 export const metadata: Metadata = {
   title: `Classroom | ${SITE_CONFIG.bootcampName}`,
