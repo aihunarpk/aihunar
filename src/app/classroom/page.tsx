@@ -18,9 +18,9 @@ export default function ClassroomPage() {
 
       <main className="mx-auto max-w-[1100px] px-4 pb-16 pt-8 sm:px-6 sm:pt-12">
         <div className="text-center">
-          <h1 className="text-balance font-display text-3xl font-bold tracking-tight sm:text-4xl">
-            {SITE_CONFIG.bootcampName}
-          </h1>
+          <h1 className="font-display text-[28px] font-bold leading-[1.4] tracking-tight sm:text-5xl sm:leading-[1.4]">
+              <span className="text-highlight">{SITE_CONFIG.bootcampName}</span>
+            </h1>
           <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-[#5f6368] sm:text-lg">
             {SITE_CONFIG.moduleCount} modules, {SITE_CONFIG.courseDuration.toLowerCase()} of lessons in Urdu.
             <br />
