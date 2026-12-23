@@ -359,23 +359,24 @@ export default function HomePage() {
         </section>
 
         {/* Classroom preview (same cards as /classroom) */}
-        <section
-          id="classroom"
-          className="scroll-mt-16 border-y border-[#e4e4e4] bg-[#f8f7f5] px-4 py-16 sm:px-6 sm:py-20"
-        >
-          <div className="mx-auto max-w-[1052px] text-center">
-            <h2 className="text-balance font-display text-3xl font-bold tracking-tight sm:text-4xl">
-              {SITE_CONFIG.bootcampName}
-            </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-[#5f6368] sm:text-lg">
-              {SITE_CONFIG.moduleCount} modules,{" "}
-              {SITE_CONFIG.courseDuration.toLowerCase()} of lessons in Urdu.
-              <br />
-              Open any module to see what&apos;s inside.
-            </p>
-            <div className="mt-8 sm:mt-10">
-              <ClassroomGrid titleAs="h3" />
+        <section id="classroom" className="scroll-mt-14 bg-[#f8f7f5]">
+          <div className="gradient-brand relative overflow-hidden px-4 pb-28 pt-14 text-center text-white sm:px-6 sm:pb-36 sm:pt-20">
+            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_30%,rgba(70,120,255,0.38),transparent_65%)]" />
+            <div className="relative mx-auto max-w-4xl">
+              <p className="inline-block rounded-full bg-gold px-4 py-2 text-sm font-bold text-navy sm:px-6 sm:py-2.5 sm:text-lg">
+                {SITE_CONFIG.moduleCount} modules,{" "}
+                {SITE_CONFIG.courseDuration.toLowerCase()} of lessons in Urdu
+              </p>
+              <h2 className="mt-5 text-balance font-display text-[34px] font-extrabold leading-tight tracking-tight sm:mt-6 sm:text-6xl">
+                {SITE_CONFIG.bootcampName}
+              </h2>
+              <p className="mt-3 text-base text-white/85 sm:mt-4 sm:text-xl">
+                Open any module to see what&apos;s inside.
+              </p>
             </div>
+          </div>
+          <div className="relative mx-auto -mt-16 max-w-[1100px] px-4 pb-16 sm:-mt-20 sm:px-6 sm:pb-20">
+            <ClassroomGrid titleAs="h3" />
           </div>
         </section>
 
