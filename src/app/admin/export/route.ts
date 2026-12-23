@@ -1,12 +1,7 @@
 import type { NextRequest } from "next/server";
 import { isLoggedIn } from "@/lib/admin-auth";
 import { loginPage, messagePage, PRIVATE_HEADERS } from "@/lib/admin-html";
-import {
-  formatDate,
-  formatTime,
-  STATUS_LABEL,
-  toAdminRows,
-} from "@/lib/admin-rows";
+import { formatDate, formatTime, toAdminRows } from "@/lib/admin-rows";
 import { listRegistrations } from "@/lib/enroll-store";
 
 /** Visitors type these values, so stop Excel from running them as formulas. */
@@ -28,7 +23,6 @@ export async function GET(req: NextRequest) {
         "Name",
         "WhatsApp",
         "Email",
-        "Status",
         "Payment sender",
         "Screenshot sent date",
         "Screenshot sent time",
@@ -44,7 +38,6 @@ export async function GET(req: NextRequest) {
           // ="..." keeps the leading 0; the digits-and-dashes filter keeps it safe.
           `"=""${row.whatsapp.replace(/[^+\d\s-]/g, "")}"""`,
           cell(row.email),
-          cell(STATUS_LABEL[row.status]),
           cell(row.payment?.senderName ?? ""),
           cell(row.payment ? formatDate(row.payment.submittedAt) : ""),
           cell(row.payment ? formatTime(row.payment.submittedAt) : ""),

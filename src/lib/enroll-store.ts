@@ -223,6 +223,47 @@ export async function listRegistrations(): Promise<RegistrationRow[]> {
   });
 }
 
+/** Ids travel in the request URL, so keep each request short. */
+const DELETE_BATCH = 100;
+
+/**
+ * Permanently deletes registrations. The database removes the matching payment
+ * proof by itself (on delete cascade); the screenshots are removed here.
+ */
+export async function deleteRegistrations(ids: string[]): Promise<number> {
+  const supabase = getSupabaseAdmin();
+  let deleted = 0;
+
+  for (let i = 0; i < ids.length; i += DELETE_BATCH) {
+    const { data, error } = await supabase
+      .from("enrollment_leads")
+      .delete()
+      .in("id", ids.slice(i, i + DELETE_BATCH))
+      .select("id");
+    if (error) {
+      throw new Error(`Could not delete registrations: ${error.message}`);
+    }
+    deleted += data.length;
+    for (const { id } of data) await deleteReceiptFiles(id);
+  }
+  return deleted;
+}
+
+/** The entry is already gone, so a leftover private image is only logged. */
+async function deleteReceiptFiles(leadId: string): Promise<void> {
+  const bucket = getSupabaseAdmin().storage.from(RECEIPT_BUCKET);
+  const { data, error } = await bucket.list(leadId);
+  if (error) {
+    console.error(`Could not list receipts of ${leadId}.`, error);
+    return;
+  }
+  if (!data.length) return;
+  const removed = await bucket.remove(data.map((f) => `${leadId}/${f.name}`));
+  if (removed.error) {
+    console.error(`Could not delete receipts of ${leadId}.`, removed.error);
+  }
+}
+
 /** Short-lived link to a private receipt image, or null if there is none. */
 export async function getReceiptUrl(leadId: string): Promise<string | null> {
   const supabase = getSupabaseAdmin();

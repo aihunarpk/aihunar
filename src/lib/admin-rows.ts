@@ -2,12 +2,6 @@ import type { RegistrationRow } from "@/lib/enroll-store";
 
 export type RowStatus = "sent" | "none" | "repeat";
 
-export const STATUS_LABEL: Record<RowStatus, string> = {
-  sent: "Screenshot sent",
-  none: "No screenshot",
-  repeat: "Sent on another entry",
-};
-
 export interface AdminRow extends RegistrationRow {
   status: RowStatus;
   /** Digits only with country code, for wa.me links. */
