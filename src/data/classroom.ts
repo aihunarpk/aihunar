@@ -28,7 +28,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "start-here",
     "title": "Start Here",
     "subtitle": "(Roadmap & Tools Setup)",
-    "cover": "/classroom/module-01.webp",
+    "cover": "/classroom/cover-01.webp",
     "lessons": [
       {
         "title": "Read This First: Rules",
@@ -99,7 +99,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "best-ai-tools",
     "title": "Best AI Tools",
     "subtitle": "(Tested Side by Side)",
-    "cover": "/classroom/module-02.webp",
+    "cover": "/classroom/cover-02.webp",
     "lessons": [
       {
         "title": "2.1 Best AI Video Tools, Tested",
@@ -165,7 +165,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "ai-chat-prompting",
     "title": "AI Chat & Prompting",
     "subtitle": "(In Plain Urdu)",
-    "cover": "/classroom/module-03.webp",
+    "cover": "/classroom/cover-03.webp",
     "lessons": [
       {
         "title": "3.1 What Is an LLM? How AI Chat Really Works",
@@ -210,7 +210,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "ads-fundamentals",
     "title": "Ads Fundamentals",
     "subtitle": "(Why People Stop, Watch & Buy)",
-    "cover": "/classroom/module-04.webp",
+    "cover": "/classroom/cover-04.webp",
     "lessons": [
       {
         "title": "4.1 Plan Your Ad with AI: Brief, Hooks & Script",
@@ -254,7 +254,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "ai-images",
     "title": "AI Images",
     "subtitle": "(That Look Like Real Photos)",
-    "cover": "/classroom/module-05.webp",
+    "cover": "/classroom/cover-05.webp",
     "lessons": [
       {
         "title": "5.1 Ultra-Realistic Portraits",
@@ -307,7 +307,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "ai-video-generation",
     "title": "AI Video Generation",
     "subtitle": "(Full Production, Zero Crew)",
-    "cover": "/classroom/module-06.webp",
+    "cover": "/classroom/cover-06.webp",
     "lessons": [
       {
         "title": "6.1 Image-to-Video",
@@ -360,7 +360,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "ai-voice-music",
     "title": "AI Voice & Music",
     "subtitle": "(Studio Sound, No Mic Needed)",
-    "cover": "/classroom/module-07.webp",
+    "cover": "/classroom/cover-07.webp",
     "lessons": [
       {
         "title": "7.1 Natural Voiceovers",
@@ -424,7 +424,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "ai-video-editing",
     "title": "AI Video Editing",
     "subtitle": "(Raw Clips to Ads That Sell)",
-    "cover": "/classroom/module-08.webp",
+    "cover": "/classroom/cover-08.webp",
     "lessons": [
       {
         "title": "8.1 AI Tools: Cut, Caption, B-roll",
@@ -488,7 +488,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "viral-video-breakdown",
     "title": "Viral Video Breakdown",
     "subtitle": "(Rebuild Any Style, Shot by Shot)",
-    "cover": "/classroom/module-09.webp",
+    "cover": "/classroom/cover-09.webp",
     "lessons": [
       {
         "title": "9.1 Break Down a Winning Video",
@@ -541,7 +541,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "get-clients-get-paid",
     "title": "Get Clients, Get Paid",
     "subtitle": "(Fiverr, Upwork & Local Brands)",
-    "cover": "/classroom/module-10.webp",
+    "cover": "/classroom/cover-10.webp",
     "lessons": [
       {
         "title": "10.1 Build Your Portfolio",
@@ -605,7 +605,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "ai-influencers",
     "title": "AI Influencers",
     "subtitle": "(& Faceless Content)",
-    "cover": "/classroom/module-11.webp",
+    "cover": "/classroom/cover-11.webp",
     "lessons": [
       {
         "title": "11.1 Design Your AI Persona",
@@ -658,7 +658,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "meta-ads-mastery",
     "title": "Meta Ads Mastery",
     "subtitle": "(Facebook & Instagram Ads)",
-    "cover": "/classroom/module-12.webp",
+    "cover": "/classroom/cover-12.webp",
     "lessons": [
       {
         "title": "12.1 Business Manager & Pixel",
@@ -711,7 +711,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "google-tiktok-ads",
     "title": "Google & TikTok Ads",
     "subtitle": "(Right Platform, Smart Budget)",
-    "cover": "/classroom/module-13.webp",
+    "cover": "/classroom/cover-13.webp",
     "lessons": [
       {
         "title": "13.1 Google Search & YouTube Ads",
@@ -764,7 +764,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "final-project",
     "title": "Final Project",
     "subtitle": "(Your Own Ad, Live)",
-    "cover": "/classroom/module-14.webp",
+    "cover": "/classroom/cover-14.webp",
     "lessons": [
       {
         "title": "14.1 Pick Product or Client",
@@ -817,7 +817,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "ai-websites",
     "title": "AI Websites",
     "subtitle": "(No Coding)",
-    "cover": "/classroom/module-15.webp",
+    "cover": "/classroom/cover-15.webp",
     "lessons": [
       {
         "title": "15.1 Website Builders Compared",
@@ -870,7 +870,7 @@ export const CLASSROOM: ClassroomModule[] = [
     "slug": "industry-ad-blueprints",
     "title": "Industry Ad Blueprints",
     "subtitle": "(Ready-Made Ads for Every Industry)",
-    "cover": "/classroom/module-16.webp",
+    "cover": "/classroom/cover-16.webp",
     "lessons": [
       {
         "title": "16.1 Perfume Ad Blueprint",

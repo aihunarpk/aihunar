@@ -24,6 +24,7 @@ import {
   Zap,
 } from "lucide-react";
 import { Accordion } from "@/components/Accordion";
+import { ClassroomGrid } from "@/components/ClassroomGrid";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -354,6 +355,27 @@ export default function HomePage() {
               subtitle="No camera, no actors, no studio. Every clip below was created with AI. Tap any video to hear it."
             />
             <MadeWithAiVideos />
+          </div>
+        </section>
+
+        {/* Classroom preview (same cards as /classroom) */}
+        <section
+          id="classroom"
+          className="scroll-mt-16 border-y border-[#e4e4e4] bg-[#f8f7f5] px-4 py-16 sm:px-6 sm:py-20"
+        >
+          <div className="mx-auto max-w-[1052px] text-center">
+            <h2 className="text-balance font-display text-3xl font-bold tracking-tight sm:text-4xl">
+              {SITE_CONFIG.bootcampName}
+            </h2>
+            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-[#5f6368] sm:text-lg">
+              {SITE_CONFIG.moduleCount} modules,{" "}
+              {SITE_CONFIG.courseDuration.toLowerCase()} of lessons in Urdu.
+              <br />
+              Open any module to see what&apos;s inside.
+            </p>
+            <div className="mt-8 sm:mt-10">
+              <ClassroomGrid titleAs="h3" />
+            </div>
           </div>
         </section>
 
