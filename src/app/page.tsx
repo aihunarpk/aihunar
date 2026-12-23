@@ -380,6 +380,50 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* Student Feedback */}
+        <section
+          id="student-feedback"
+          className="scroll-mt-16 px-4 py-16 sm:px-6 sm:py-20"
+        >
+          <div className="mx-auto max-w-6xl">
+            <SectionHeading
+              eyebrow="Student Spotlight"
+              title="Hear it straight from our students"
+              subtitle="Seekha, practice ki, aur result khud share kiya. Unke apne alfaaz mein."
+            />
+
+            <article className="mx-auto mt-10 max-w-4xl rounded-3xl border border-primary/20 bg-white p-4 shadow-glow sm:p-6">
+              <div className="flex items-start justify-between gap-3">
+                <h3 className="font-display text-lg font-bold leading-snug sm:text-2xl">
+                  Special Thanks to Sir Haris{" "}
+                  <span className="ml-1 inline-block rounded-full bg-gradient-to-r from-orange-500 to-amber-400 px-2.5 py-1 align-middle font-sans text-[10px] font-bold uppercase leading-none tracking-wide text-white">
+                    Latest
+                  </span>
+                </h3>
+                <span className="mt-1 shrink-0 rounded-full bg-secondary px-2.5 py-1 text-[11px] font-semibold text-muted-foreground">
+                  Student Result
+                </span>
+              </div>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
+                Jawed Bashir ka feedback: kaafi arsay se AI videos bana rahe
+                thay, lekin results theek nahi aa rahe thay. Ab free tools se
+                bhi pehle se behtar kaam le rahe hain, aur aik do projects bhi
+                mil chuke hain. Alhamdulillah!
+              </p>
+              <div className="mt-5 overflow-hidden rounded-2xl border border-border bg-white p-2 sm:p-4">
+                <Image
+                  src="/proof/reviews/jawed-bashir.webp"
+                  alt="Community post by Jawed Bashir titled Special Thanks To Sir Haris, saying he now gets better AI video results with free tools and has picked up one or two projects"
+                  width={766}
+                  height={472}
+                  sizes="(min-width: 896px) 814px, 100vw"
+                  className="h-auto w-full"
+                />
+              </div>
+            </article>
+          </div>
+        </section>
+
         {/* What You Get */}
         <section
           id="what-you-get"
