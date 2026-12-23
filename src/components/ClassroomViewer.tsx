@@ -71,7 +71,7 @@ export function ClassroomViewer() {
   };
 
   return (
-    <div className="grid items-start gap-4 lg:grid-cols-[320px_minmax(0,1fr)] lg:gap-6">
+    <div className="grid grid-cols-1 items-start gap-4 lg:grid-cols-[320px_minmax(0,1fr)] lg:gap-6">
       {/* Lecture panel */}
       <section
         ref={panelRef}
