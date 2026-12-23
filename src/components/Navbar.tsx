@@ -39,12 +39,20 @@ export function Navbar({
               {SLOTS_FILLED_TEXT} of {SLOTS_TOTAL_TEXT} seats taken
             </div>
 
-            <Link
-              href="/ai-videos-training"
-              className="gradient-brand inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold text-white shadow-glow transition-transform hover:scale-[1.03] sm:px-4 sm:py-2 sm:text-sm"
-            >
-              Join Now <ArrowRight className="h-4 w-4" />
-            </Link>
+            <div className="flex items-center gap-1 sm:gap-3">
+              <Link
+                href="/classroom"
+                className="rounded-full px-3 py-1.5 text-xs font-semibold text-foreground transition-colors hover:bg-secondary sm:py-2 sm:text-sm"
+              >
+                Classroom
+              </Link>
+              <Link
+                href="/ai-videos-training"
+                className="gradient-brand inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold text-white shadow-glow transition-transform hover:scale-[1.03] sm:px-4 sm:py-2 sm:text-sm"
+              >
+                Join Now <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
           </>
         ) : (
           <Link

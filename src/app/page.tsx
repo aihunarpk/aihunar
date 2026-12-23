@@ -571,6 +571,16 @@ export default function HomePage() {
               <Accordion items={moduleAccordionItems} />
             </div>
 
+            <div className="mt-6 text-center">
+              <Link
+                href="/classroom"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-border bg-white px-6 py-3 text-base font-semibold text-foreground transition-colors hover:bg-secondary sm:w-auto"
+              >
+                <MonitorPlay className="h-5 w-5 text-primary" /> Look inside the
+                classroom
+              </Link>
+            </div>
+
             <div className="gradient-brand mt-8 overflow-hidden rounded-2xl p-[1.5px] shadow-glow">
               <div className="flex flex-col items-start justify-between gap-4 rounded-[14px] bg-white p-6 sm:flex-row sm:items-center">
                 <div>
