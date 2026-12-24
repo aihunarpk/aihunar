@@ -1,6 +1,7 @@
 import { after, NextResponse } from "next/server";
 import { sendCapiEvent } from "@/lib/meta-capi";
 import { createLead } from "@/lib/enroll-store";
+import { SITE_CONFIG } from "@/lib/site-config";
 
 export async function POST(req: Request) {
   const body = (await req.json().catch(() => null)) as {
@@ -53,6 +54,9 @@ export async function POST(req: Request) {
         phone: whatsapp,
         fullName: name,
         externalId: lead.id,
+        // Same value/currency as the browser pixel Lead, so Meta sees identical copies.
+        value: SITE_CONFIG.pricePkr,
+        currency: "PKR",
       })
     );
     return NextResponse.json({
