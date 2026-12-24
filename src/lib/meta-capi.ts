@@ -96,7 +96,7 @@ export async function sendCapiEvent(input: CapiEventInput): Promise<void> {
         event_time: Math.floor(Date.now() / 1000),
         event_id: input.eventId,
         action_source: "website",
-        event_source_url: req.headers.get("referer") ?? "https://www.aihunar.pk/enroll",
+        event_source_url: req.headers.get("referer") ?? "https://aihunar.pk/enroll",
         user_data: userData,
         custom_data: customData,
       },
