@@ -579,52 +579,6 @@ export default function HomePage() {
           <EnrollSteps />
         </section>
 
-        {/* 5. Batch Success Highlights */}
-        <section className="px-4 py-12 sm:px-6 sm:py-16">
-          <div className="mx-auto max-w-5xl">
-            <SectionHeading
-              eyebrow="Proof, Not Promises"
-              title="Real results from our last batch"
-            />
-
-            <div className="mt-10 grid gap-6 sm:grid-cols-2 sm:gap-8">
-              <figure className="mx-auto flex w-full max-w-sm flex-col items-center">
-                <div className="w-full overflow-hidden rounded-2xl border border-border bg-black shadow-lg ring-1 ring-black/5">
-                  <Image
-                    src="/proof/student-earnings.webp"
-                    alt="Student WhatsApp message showing $194.02 Facebook creator earnings from extra bonus"
-                    width={853}
-                    height={1844}
-                    sizes="(min-width: 640px) 384px, 100vw"
-                    className="h-auto max-h-[560px] w-full object-cover object-top"
-                  />
-                </div>
-                <figcaption className="mt-4 text-center text-sm leading-relaxed text-muted-foreground">
-                  $194 from Facebook&apos;s Extra Bonus program, earned with
-                  nothing but AI-made content.
-                </figcaption>
-              </figure>
-
-              <figure className="mx-auto flex w-full max-w-sm flex-col items-center">
-                <div className="w-full overflow-hidden rounded-2xl border border-border bg-black shadow-lg ring-1 ring-black/5">
-                  <Image
-                    src="/proof/student-viral.webp"
-                    alt="Student WhatsApp message showing an AI podcast reel with 2,824,240 views"
-                    width={853}
-                    height={1844}
-                    sizes="(min-width: 640px) 384px, 100vw"
-                    className="h-auto max-h-[560px] w-full object-cover object-top"
-                  />
-                </div>
-                <figcaption className="mt-4 text-center text-sm leading-relaxed text-muted-foreground">
-                  2.8 million views on a single AI podcast clip, in a niche
-                  that never goes out of style.
-                </figcaption>
-              </figure>
-            </div>
-          </div>
-        </section>
-
         {/* 6. 16-Module Curriculum */}
         <section id="modules" className="bg-secondary/40 px-4 py-20 sm:px-6">
           <div className="mx-auto max-w-4xl">
