@@ -1,5 +1,5 @@
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
-const WA = "https://wa.me/923446808763?text=";
+const WA = "https://wa.me/923068187063?text=";
 const mem = { get(k) { try { return sessionStorage.getItem(k); } catch { return null; } }, set(k, v) { try { sessionStorage.setItem(k, v); } catch {} } };
 const day = c => (c % 2 ? "Friday" : "Sunday");
 const list = m => (m.c.length > 1 ? "Lessons " : "Lesson ") + m.c.join(" and ") + ", " + m.c.map(day).join(" and ");
