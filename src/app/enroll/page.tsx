@@ -7,7 +7,7 @@ import { SITE_CONFIG } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: `Enroll — ${SITE_CONFIG.bootcampName}`,
-  description: `Claim your seat in ${SITE_CONFIG.bootcampName} at the launch price of ${SITE_CONFIG.pricePkrFormatted}. ${SITE_CONFIG.moduleCount} modules, ${SITE_CONFIG.courseDuration.toLowerCase()} in Urdu, 2-day full refund.`,
+  description: `Claim your seat in ${SITE_CONFIG.bootcampName} at the launch price of ${SITE_CONFIG.pricePkrFormatted}. ${SITE_CONFIG.moduleCount} modules, ${SITE_CONFIG.courseDuration.toLowerCase()} in Urdu, 2-day full refund. ${SITE_CONFIG.previousStudents} ${SITE_CONFIG.previousStudentsLabel}.`,
 };
 
 export default function EnrollPage() {

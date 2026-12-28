@@ -20,8 +20,10 @@ export const SITE_CONFIG = {
   tagline: "AI Video Skills, Made for Pakistan",
   copyrightYear: 2026,
 
-  // Status line shown everywhere on the site instead of a student count
-  enrollmentStatus: "Enrollment Open",
+  // Students taught in the previous course (not enrollments in this bootcamp).
+  // Always show it with the "previous course" label.
+  previousStudents: "6,539",
+  previousStudentsLabel: "students taught in our previous course",
 
   // Course length (shown everywhere on the site)
   courseDuration: "20+ Hours",

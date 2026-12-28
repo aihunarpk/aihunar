@@ -37,10 +37,10 @@ const MODULE_COUNT = SITE_CONFIG.moduleCount;
 
 export const metadata: Metadata = {
   title: `AI Videos Training — Create Professional AI Videos | ${SITE_CONFIG.brandName}`,
-  description: `Create professional AI videos for ads, social media and YouTube using free tools. ${DURATION} of recorded training, ${MODULE_COUNT} modules, lifetime access and mentor support. 2-day full refund. Launch price ${SITE_CONFIG.pricePkrCode}.`,
+  description: `Create professional AI videos for ads, social media and YouTube using free tools. ${DURATION} of recorded training, ${MODULE_COUNT} modules, lifetime access and mentor support. ${SITE_CONFIG.previousStudents} ${SITE_CONFIG.previousStudentsLabel}. Launch price ${SITE_CONFIG.pricePkrCode}.`,
   openGraph: {
     title: "AI Videos Training — Create Professional AI Videos With Free Tools",
-    description: `${DURATION} of step-by-step training in Urdu. 2-day full refund. Launch price ${SITE_CONFIG.pricePkrCode}.`,
+    description: `${DURATION} of step-by-step training in Urdu. ${SITE_CONFIG.previousStudents} ${SITE_CONFIG.previousStudentsLabel}. Launch price ${SITE_CONFIG.pricePkrCode}.`,
   },
 };
 
@@ -129,6 +129,22 @@ function EnrollButton({
   );
 }
 
+function PreviousStudents({ dark = false }: { dark?: boolean }) {
+  return (
+    <div className="flex items-center justify-center gap-2 text-sm">
+      <Users
+        className={`h-5 w-5 shrink-0 ${dark ? "text-white" : "text-primary"}`}
+      />
+      <span className={dark ? "text-white/80" : "text-muted-foreground"}>
+        <strong className={dark ? "text-white" : "text-foreground"}>
+          {SITE_CONFIG.previousStudents}
+        </strong>{" "}
+        {SITE_CONFIG.previousStudentsLabel}
+      </span>
+    </div>
+  );
+}
+
 function SectionTitle({
   eyebrow,
   title,
@@ -197,6 +213,10 @@ export default function AiVideosTrainingNewPage() {
               camera, no studio, no experience needed.
             </p>
 
+            <div className="mt-4">
+              <PreviousStudents />
+            </div>
+
             <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/5 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-primary sm:text-xs">
               <CirclePlay className="h-3.5 w-3.5" /> Watch This Video First
             </div>
@@ -258,7 +278,10 @@ export default function AiVideosTrainingNewPage() {
             {[
               { value: DURATION, label: "Of Training" },
               { value: `${MODULE_COUNT}`, label: "Step-by-Step Modules" },
-              { value: "2-Day", label: "Full Refund" },
+              {
+                value: SITE_CONFIG.previousStudents,
+                label: "Taught in Previous Course",
+              },
               { value: "Lifetime", label: "Access & Updates" },
             ].map((stat) => (
               <div key={stat.label} className="px-3 py-4 text-center sm:py-5">
@@ -503,6 +526,9 @@ export default function AiVideosTrainingNewPage() {
                   Launch price · Next price {SITE_CONFIG.nextPricePkrFormatted}
                 </p>
 
+                <div className="mt-6">
+                  <PreviousStudents dark />
+                </div>
               </div>
             </div>
           </div>

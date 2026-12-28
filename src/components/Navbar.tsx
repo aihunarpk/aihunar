@@ -32,7 +32,7 @@ export function Navbar({
             <div className="hidden items-center gap-2 rounded-full border border-orange-200 bg-orange-50 px-3 py-1.5 text-xs font-semibold text-orange-700 md:flex">
               <Flame className="h-3.5 w-3.5" />
               <span className="animate-pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-orange-500" />
-              {SITE_CONFIG.enrollmentStatus} · 2-day full refund
+              {SITE_CONFIG.previousStudents} {SITE_CONFIG.previousStudentsLabel}
             </div>
 
             <div className="flex items-center gap-1 sm:gap-3">

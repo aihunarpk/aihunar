@@ -88,6 +88,7 @@ export default function HomePage() {
   const marqueeItems = [
     `Launch price ${SITE_CONFIG.pricePkrFormatted}`,
     `${SITE_CONFIG.moduleCount} modules, ${SITE_CONFIG.courseDuration.toLowerCase()} in Urdu`,
+    `${SITE_CONFIG.previousStudents} ${SITE_CONFIG.previousStudentsLabel}`,
     "2-day full refund",
     `Price goes up to ${SITE_CONFIG.nextPricePkrFormatted} soon`,
     "Free bonus: premium AI tools without the monthly bill",
@@ -212,8 +213,8 @@ export default function HomePage() {
             </h1>
 
             <p className="mx-auto mt-2.5 max-w-2xl text-balance text-center text-sm leading-snug text-muted-foreground sm:text-base">
-              {SITE_CONFIG.moduleCount} modules in Urdu, from zero to client-ready.
-              Pasand na aaye to 2 din mein full refund.
+              {SITE_CONFIG.previousStudents} {SITE_CONFIG.previousStudentsLabel}.
+              Ab aapki baari hai.
             </p>
 
             <div className="mt-3 flex justify-center">
@@ -300,9 +301,9 @@ export default function HomePage() {
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="font-display text-xl font-bold leading-tight text-foreground sm:text-2xl md:text-3xl">
               <span className="text-highlight">
-                Learn together.
+                {SITE_CONFIG.previousStudents} students
               </span>{" "}
-              <span className="whitespace-nowrap">One community.</span>
+              <span>taught in our previous course. Ab aapki baari.</span>
             </h2>
 
             <figure className="mt-6 overflow-hidden rounded-2xl border border-border bg-white shadow-lg ring-1 ring-black/5">
@@ -529,6 +530,13 @@ export default function HomePage() {
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
                   The full bootcamp, a lifetime community and mentor guidance.
                   Pay once, keep it forever.
+                </p>
+
+                <p className="mt-5 flex items-center gap-2 text-sm font-semibold text-foreground">
+                  <Users className="h-4 w-4 shrink-0 text-primary" />
+                  <span>
+                    {SITE_CONFIG.previousStudents} {SITE_CONFIG.previousStudentsLabel}
+                  </span>
                 </p>
 
                 <Link
