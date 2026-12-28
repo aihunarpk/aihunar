@@ -32,17 +32,15 @@ import { VideoShowcase } from "@/components/VideoShowcase";
 import { INCLUDED_BONUSES, MODULES, TRAINING_FAQS } from "@/data/bootcamp";
 import { SITE_CONFIG } from "@/lib/site-config";
 
-const STUDENTS_ENROLLED = SITE_CONFIG.trainingStudentsEnrolled.toLocaleString("en-US");
-
 const DURATION = SITE_CONFIG.courseDuration;
 const MODULE_COUNT = SITE_CONFIG.moduleCount;
 
 export const metadata: Metadata = {
   title: `AI Videos Training — Create Professional AI Videos | ${SITE_CONFIG.brandName}`,
-  description: `Create professional AI videos for ads, social media and YouTube using free tools. ${DURATION} of recorded training, ${MODULE_COUNT} modules, lifetime access and mentor support. ${STUDENTS_ENROLLED} students enrolled. Launch price ${SITE_CONFIG.pricePkrCode}.`,
+  description: `Create professional AI videos for ads, social media and YouTube using free tools. ${DURATION} of recorded training, ${MODULE_COUNT} modules, lifetime access and mentor support. 2-day full refund. Launch price ${SITE_CONFIG.pricePkrCode}.`,
   openGraph: {
     title: "AI Videos Training — Create Professional AI Videos With Free Tools",
-    description: `${DURATION} of step-by-step training in Urdu. ${STUDENTS_ENROLLED} students enrolled. Launch price ${SITE_CONFIG.pricePkrCode}.`,
+    description: `${DURATION} of step-by-step training in Urdu. 2-day full refund. Launch price ${SITE_CONFIG.pricePkrCode}.`,
   },
 };
 
@@ -113,8 +111,6 @@ const ENROLL_STEPS = [
   },
 ];
 
-const AVATAR_INITIALS = ["A", "F", "U", "S", "H"];
-
 function EnrollButton({
   label,
   className = "",
@@ -130,39 +126,6 @@ function EnrollButton({
       {label}
       <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-0.5" />
     </Link>
-  );
-}
-
-function StudentsEnrolled({ dark = false }: { dark?: boolean }) {
-  return (
-    <div className="flex items-center justify-center gap-2.5">
-      <div className="flex -space-x-2">
-        {AVATAR_INITIALS.map((letter, i) => (
-          <span
-            key={i}
-            className={`grid h-7 w-7 place-items-center rounded-full border-2 text-[11px] font-bold ${
-              dark
-                ? "border-navy bg-white text-primary"
-                : "border-white bg-primary text-white"
-            }`}
-          >
-            {letter}
-          </span>
-        ))}
-      </div>
-      <div className="text-left leading-tight">
-        <div
-          className={`text-sm font-bold ${dark ? "text-white" : "text-foreground"}`}
-        >
-          {STUDENTS_ENROLLED} students
-        </div>
-        <div
-          className={`text-[11px] ${dark ? "text-white/65" : "text-muted-foreground"}`}
-        >
-          already enrolled
-        </div>
-      </div>
-    </div>
   );
 }
 
@@ -234,10 +197,6 @@ export default function AiVideosTrainingNewPage() {
               camera, no studio, no experience needed.
             </p>
 
-            <div className="mt-4">
-              <StudentsEnrolled />
-            </div>
-
             <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/5 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-primary sm:text-xs">
               <CirclePlay className="h-3.5 w-3.5" /> Watch This Video First
             </div>
@@ -299,7 +258,7 @@ export default function AiVideosTrainingNewPage() {
             {[
               { value: DURATION, label: "Of Training" },
               { value: `${MODULE_COUNT}`, label: "Step-by-Step Modules" },
-              { value: STUDENTS_ENROLLED, label: "Students Enrolled" },
+              { value: "2-Day", label: "Full Refund" },
               { value: "Lifetime", label: "Access & Updates" },
             ].map((stat) => (
               <div key={stat.label} className="px-3 py-4 text-center sm:py-5">
@@ -544,9 +503,6 @@ export default function AiVideosTrainingNewPage() {
                   Launch price · Next price {SITE_CONFIG.nextPricePkrFormatted}
                 </p>
 
-                <div className="mt-6">
-                  <StudentsEnrolled dark />
-                </div>
               </div>
             </div>
           </div>

@@ -20,16 +20,12 @@ export const SITE_CONFIG = {
   tagline: "AI Video Skills, Made for Pakistan",
   copyrightYear: 2026,
 
-  // Scarcity & Cohort Numbers
-  slotsFilled: 6539,
-  slotsTotal: 7000,
+  // Status line shown everywhere on the site instead of a student count
+  enrollmentStatus: "Enrollment Open",
 
   // Course length (shown everywhere on the site)
   courseDuration: "20+ Hours",
   moduleCount: 16,
-
-  // Students enrolled figure shown on the /ai-videos-training page only
-  trainingStudentsEnrolled: 5692,
 
   // Pricing
   pricePkr: 2800,
@@ -85,10 +81,3 @@ export const SITE_CONFIG = {
     },
   ] as readonly PaymentMethod[],
 } as const;
-
-export const SLOTS_REMAINING = SITE_CONFIG.slotsTotal - SITE_CONFIG.slotsFilled;
-export const SLOTS_FILLED_TEXT = SITE_CONFIG.slotsFilled.toLocaleString("en-US");
-export const SLOTS_TOTAL_TEXT = SITE_CONFIG.slotsTotal.toLocaleString("en-US");
-export const SLOTS_PERCENT = Math.round(
-  (SITE_CONFIG.slotsFilled / SITE_CONFIG.slotsTotal) * 100
-);

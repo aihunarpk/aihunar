@@ -3,16 +3,11 @@ import { EnrollFaq } from "@/components/EnrollFaq";
 import { EnrollWizard } from "@/components/EnrollWizard";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
-import {
-  SITE_CONFIG,
-  SLOTS_FILLED_TEXT,
-  SLOTS_REMAINING,
-  SLOTS_TOTAL_TEXT,
-} from "@/lib/site-config";
+import { SITE_CONFIG } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: `Enroll — ${SITE_CONFIG.bootcampName}`,
-  description: `Claim your seat in ${SITE_CONFIG.bootcampName} at the launch price of ${SITE_CONFIG.pricePkrFormatted}. ${SLOTS_FILLED_TEXT} of ${SLOTS_TOTAL_TEXT} seats taken, only ${SLOTS_REMAINING} left.`,
+  description: `Claim your seat in ${SITE_CONFIG.bootcampName} at the launch price of ${SITE_CONFIG.pricePkrFormatted}. ${SITE_CONFIG.moduleCount} modules, ${SITE_CONFIG.courseDuration.toLowerCase()} in Urdu, 2-day full refund.`,
 };
 
 export default function EnrollPage() {

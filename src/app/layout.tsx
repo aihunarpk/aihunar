@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { Inter, Plus_Jakarta_Sans, Sora } from "next/font/google";
-import { SocialProofToast } from "@/components/SocialProofToast";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
 import { MetaPixelEvents } from "@/components/MetaPixelEvents";
 import { META_PIXEL_ID, SITE_CONFIG } from "@/lib/site-config";
@@ -80,7 +79,6 @@ fbq('track', 'PageView');`}
         {/* End Meta Pixel Code */}
         <MetaPixelEvents />
         {children}
-        <SocialProofToast />
         <WhatsAppFab />
       </body>
     </html>

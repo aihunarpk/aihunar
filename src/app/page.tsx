@@ -40,13 +40,7 @@ import {
   OUTCOMES,
   ROADMAP_STEPS,
 } from "@/data/bootcamp";
-import {
-  SITE_CONFIG,
-  SLOTS_FILLED_TEXT,
-  SLOTS_PERCENT,
-  SLOTS_REMAINING,
-  SLOTS_TOTAL_TEXT,
-} from "@/lib/site-config";
+import { SITE_CONFIG } from "@/lib/site-config";
 
 const INCOME_ICONS = {
   camera: Camera,
@@ -93,8 +87,8 @@ const WITH_AI_HUNAR = [
 export default function HomePage() {
   const marqueeItems = [
     `Launch price ${SITE_CONFIG.pricePkrFormatted}`,
-    `Only ${SLOTS_REMAINING} of ${SLOTS_TOTAL_TEXT} seats left`,
-    `${SLOTS_FILLED_TEXT} creators already inside`,
+    `${SITE_CONFIG.moduleCount} modules, ${SITE_CONFIG.courseDuration.toLowerCase()} in Urdu`,
+    "2-day full refund",
     `Price goes up to ${SITE_CONFIG.nextPricePkrFormatted} soon`,
     "Free bonus: premium AI tools without the monthly bill",
   ];
@@ -218,8 +212,8 @@ export default function HomePage() {
             </h1>
 
             <p className="mx-auto mt-2.5 max-w-2xl text-balance text-center text-sm leading-snug text-muted-foreground sm:text-base">
-              Join 6,500+ students already turning AI videos into income from
-              home.
+              {SITE_CONFIG.moduleCount} modules in Urdu, from zero to client-ready.
+              Pasand na aaye to 2 din mein full refund.
             </p>
 
             <div className="mt-3 flex justify-center">
@@ -306,7 +300,7 @@ export default function HomePage() {
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="font-display text-xl font-bold leading-tight text-foreground sm:text-2xl md:text-3xl">
               <span className="text-highlight">
-                {SLOTS_FILLED_TEXT} AI creators.
+                Learn together.
               </span>{" "}
               <span className="whitespace-nowrap">One community.</span>
             </h2>
@@ -327,7 +321,7 @@ export default function HomePage() {
                 href="/ai-videos-training"
                 className="gradient-brand inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02] sm:w-auto"
               >
-                Join Them – {SITE_CONFIG.pricePkrCode}{" "}
+                Join Now – {SITE_CONFIG.pricePkrCode}{" "}
                 <ArrowRight className="h-5 w-5" />
               </Link>
             </div>
@@ -536,23 +530,6 @@ export default function HomePage() {
                   The full bootcamp, a lifetime community and mentor guidance.
                   Pay once, keep it forever.
                 </p>
-
-                <div className="mt-6">
-                  <div className="mb-2 flex items-center justify-between text-sm font-medium">
-                    <span>
-                      {SLOTS_FILLED_TEXT} of {SLOTS_TOTAL_TEXT} seats taken
-                    </span>
-                    <span className="text-muted-foreground">
-                      Only {SLOTS_REMAINING} left
-                    </span>
-                  </div>
-                  <div className="h-3 overflow-hidden rounded-full bg-secondary">
-                    <div
-                      className="gradient-brand h-full rounded-full transition-all"
-                      style={{ width: `${SLOTS_PERCENT}%` }}
-                    />
-                  </div>
-                </div>
 
                 <Link
                   href="/ai-videos-training"
