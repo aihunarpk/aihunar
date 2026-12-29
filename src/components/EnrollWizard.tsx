@@ -469,18 +469,20 @@ function StepTwoPayment({
   );
 }
 
-function StepThreeUpload({
+export function StepThreeUpload({
   leadId,
   uploadToken,
   leadEmail,
   leadName,
   onBack,
+  onComplete,
 }: {
   leadId: string;
   uploadToken: string;
   leadEmail: string;
   leadName: string;
   onBack: () => void;
+  onComplete?: () => void;
 }) {
   const [file, setFile] = useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
@@ -653,6 +655,7 @@ function StepThreeUpload({
         `registration-${leadId}`
       );
       setCompleted(true);
+      onComplete?.();
     } catch (err) {
       setError(
         err instanceof Error

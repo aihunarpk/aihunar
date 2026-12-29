@@ -25,6 +25,10 @@ export const SITE_CONFIG = {
   previousStudents: "6,539",
   previousStudentsLabel: "students taught in our previous course",
 
+  // Average student rating across all of the owner's courses, as given by the owner.
+  studentRating: "4.8",
+  studentRatingLabel: "student rating across all our courses",
+
   // Course length (shown everywhere on the site)
   courseDuration: "20+ Hours",
   moduleCount: 16,
@@ -49,6 +53,10 @@ export const SITE_CONFIG = {
   heroYoutubeId: "CsMH32EaZqw",
   // Older 3-minute intro, still used on the /ai-videos-training page
   trainingYoutubeId: "TK2RdTudO2c",
+
+  // Card checkout link from a payment gateway. While this is empty, the home page
+  // join form shows EasyPaisa only; add a link and the Card option appears.
+  cardCheckoutUrl: "",
 
   // Manual Payment Accounts
   paymentMethods: [

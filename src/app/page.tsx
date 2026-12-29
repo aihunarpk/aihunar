@@ -30,7 +30,7 @@ import { Navbar } from "@/components/Navbar";
 import { SectionHeading } from "@/components/SectionHeading";
 import { VideoShowcase } from "@/components/VideoShowcase";
 import { MadeWithAiVideos } from "@/components/MadeWithAiVideos";
-import { EnrollSteps } from "@/components/EnrollSteps";
+import { JoinForm } from "@/components/JoinForm";
 import {
   FULL_FAQS,
   HOME_FAQS,
@@ -235,12 +235,12 @@ export default function HomePage() {
             </div>
 
             <div className="mt-4 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <Link
-                href="/ai-videos-training"
+              <a
+                href="#join"
                 className="gradient-brand inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-2.5 text-sm font-semibold text-white shadow-glow transition-transform hover:scale-[1.03] sm:w-auto sm:text-base"
               >
                 Start Learning Today <ArrowRight className="h-5 w-5" />
-              </Link>
+              </a>
               <a
                 href="#modules"
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-border bg-white px-6 py-2.5 text-sm font-semibold text-foreground transition-colors hover:bg-secondary sm:w-auto sm:text-base"
@@ -296,6 +296,14 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* Join form: details, payment and screenshot on this page */}
+        <section
+          id="join"
+          className="scroll-mt-16 border-y border-border bg-secondary/40 px-4 py-10 sm:px-6 sm:py-14"
+        >
+          <JoinForm />
+        </section>
+
         {/* 2. Community Proof */}
         <section className="px-4 pb-6 pt-4 sm:px-6 sm:pb-10">
           <div className="mx-auto max-w-3xl text-center">
@@ -318,13 +326,13 @@ export default function HomePage() {
             </figure>
 
             <div className="mt-5 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <Link
-                href="/ai-videos-training"
+              <a
+                href="#join"
                 className="gradient-brand inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02] sm:w-auto"
               >
                 Join Now – {SITE_CONFIG.pricePkrCode}{" "}
                 <ArrowRight className="h-5 w-5" />
-              </Link>
+              </a>
             </div>
           </div>
         </section>
@@ -539,13 +547,13 @@ export default function HomePage() {
                   </span>
                 </p>
 
-                <Link
-                  href="/ai-videos-training"
+                <a
+                  href="#join"
                   className="gradient-brand mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full px-8 py-4 text-base font-semibold text-white shadow-glow transition-transform hover:scale-[1.02]"
                 >
                   Join {SITE_CONFIG.brandName} Today{" "}
                   <ArrowRight className="h-5 w-5" />
-                </Link>
+                </a>
 
                 <p className="mt-3 flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
                   <Lock className="h-3.5 w-3.5" /> One-time payment · No monthly
@@ -554,14 +562,6 @@ export default function HomePage() {
               </div>
             </div>
           </div>
-        </section>
-
-        {/* Enroll In 3 Simple Steps */}
-        <section
-          id="how-to-enroll"
-          className="bg-secondary/40 px-4 py-16 sm:px-6 sm:py-20"
-        >
-          <EnrollSteps />
         </section>
 
         {/* 6. 16-Module Curriculum */}
@@ -796,12 +796,12 @@ export default function HomePage() {
               <span className="text-gold">someone else</span> is landing
               your client.
             </h2>
-            <Link
-              href="/ai-videos-training"
+            <a
+              href="#join"
               className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-base font-semibold text-navy shadow-lg transition-transform hover:scale-[1.03]"
             >
               Haan, Mujhe Seekhna Hai <ArrowRight className="h-5 w-5" />
-            </Link>
+            </a>
           </div>
         </section>
 
@@ -821,12 +821,12 @@ export default function HomePage() {
               And if it&apos;s not for you, ask within 2 days for a full
               refund. No questions asked.
             </p>
-            <Link
-              href="/ai-videos-training"
+            <a
+              href="#join"
               className="gradient-brand mt-8 inline-flex items-center gap-2 rounded-full px-10 py-4 text-lg font-semibold text-white shadow-glow transition-transform hover:scale-[1.03]"
             >
               Claim My Seat <ArrowRight className="h-5 w-5" />
-            </Link>
+            </a>
           </div>
         </section>
       </main>

@@ -814,7 +814,7 @@ const FAQ = {
   paymentMethods: {
     question: "Which payment methods can I use?",
     answer:
-      "EasyPaisa, JazzCash or a bank transfer to our Allied Bank account. No credit card or international account needed. Send the fee, fill the short form on the Enroll page and upload your payment screenshot. All account details are on that page with copy buttons.",
+      "EasyPaisa, right in the join form on our home page. If you would rather use JazzCash or a bank transfer to our Allied Bank account, those details are on the Enroll page. Either way, you send the fee and upload your payment screenshot. No credit card or international account needed.",
   },
   refund: {
     question: "What if the course isn't right for me?",
